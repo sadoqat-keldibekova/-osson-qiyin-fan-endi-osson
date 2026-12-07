@@ -1,0 +1,22 @@
+[
+  {
+    "id": "biologiya",
+    "name": "Biologiya",
+    "shortDescription": "Tirik organizmlar, hujayra, anatomiya va ekotizimlar dunyosi",
+    "accentColor": "#10B981",
+    "badgeBg": "bg-emerald-50",
+    "badgeText": "text-emerald-700",
+    "icon": "Dna",
+    "grades": [5, 6, 7, 8, 9, 10, 11]
+  },
+  {
+    "id": "kimyo",
+    "name": "Kimyo",
+    "shortDescription": "Atomlar, molekulalar, reaksiyalar va moddalar tuzilishi",
+    "accentColor": "#2563EB",
+    "badgeBg": "bg-blue-50",
+    "badgeText": "text-blue-700",
+    "icon": "FlaskConical",
+    "grades": [5, 6, 7, 8, 9, 10, 11]
+  }
+]

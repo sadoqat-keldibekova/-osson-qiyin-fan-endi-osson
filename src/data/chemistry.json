@@ -1,0 +1,3041 @@
+[
+  {
+    "id": "chemistry-5-1",
+    "subject": "kimyo",
+    "grade": 5,
+    "title": "Moddaning qattiq, suyuq va gaz holatlari",
+    "introduction": "Tabiatda moddalar uch asosiy agregat holatda uchraydi: qattiq, suyuq va gaz. Ularning xossalari zarrachalar orasidagi masofa va bog'lanish kuchiga bog'liq.",
+    "objectives": [
+      "Qattiq, suyuq va gaz holatlarning shakl va hajm xususiyatlarini bilish",
+      "Har bir holatdagi zarrachalar joylashuvini tasavvur qilish",
+      "Agregat holatlarning o'zaro o'tishlarini (erish, qaynash) tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Qattiq holat", "definition": "Zarrachalari zich va tartibli joylashgan, o'z shaklini saqlovchi holat." },
+      { "term": "Suyuq holat", "definition": "Oqish xususiyatiga ega, idish shaklini oluvchi, hajmini saqlovchi holat." },
+      { "term": "Gaz holat", "definition": "Zarrachalari orasidagi masofa katta, butun idishni egallovchi holat." }
+    ],
+    "wikipediaQuery": { "uz": "Agregat holat", "en": "State of matter" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Qattiq jismlar",
+          "content": "Qattiq moddalarda zarrachalar (atom yoki molekulalar) bir-biriga juda yaqin va tartibli joylashib, faqat o'z o'rni atrofida tebranadi. Shu sababli qattiq jismlar o'z shakli va hajmini saqlaydi.",
+          "keyPoints": [
+            "Muz, temir va osh tuzi qattiq holatga misoldir",
+            "Qattiq jismlarni siqish juda qiyin"
+          ]
+        },
+        {
+          "heading": "Suyuqliklar",
+          "content": "Suyuq holatda zarrachalar bir-biriga yaqin bo'lsa-da, bemalol sirpanib harakatlana oladi. Shuning uchun suyuqliklar oquvchan bo'lib, quyilgan idish shaklini oladi, lekin hajmini o'zgartirmaydi.",
+          "keyPoints": [
+            "Suv, yog' va simob xona haroratida suyuq moddalardir",
+            "Suyuqliklar deyarli siqilmaydi"
+          ]
+        },
+        {
+          "heading": "Gazlar va holat o'zgarishlari",
+          "content": "Gazlarda zarrachalar orasidagi masofa ularning o'lchamidan o'nlab marta katta bo'ladi va ular tartibsiz tez harakatlanadi. Qizdirilganda qattiq modda suyuqlikka (erish), suyuqlik esa gazga (bug'lanish) aylanadi.",
+          "keyPoints": [
+            "Gazlar aniq shakl va hajmga ega emas, oson siqiladi",
+            "Suv tabiatda uchala holatda ham uchraydi: muz, suv, bug'"
+          ]
+        }
+      ],
+      "summary": "Moddaning qattiq, suyuq va gaz holatlari zarrachalar joylashuvi, harakat tezligi va o'zaro tortishish kuchiga ko'ra farqlanadi."
+    },
+    "model3D": {
+      "type": "states-of-matter",
+      "title": "Qattiq, suyuq va gaz holatlari 3D modeli",
+      "description": "Uchta shaffof idishda qattiq kristall panjara, suyuq oquvchan zarrachalar va erkin uchuvchi gaz molekulalari.",
+      "components": [
+        { "id": "solid", "name": "Qattiq holat (Tartibli)", "color": "#2563EB", "description": "Zich va qat'iy tartibda tebranuvchi zarrachalar." },
+        { "id": "liquid", "name": "Suyuq holat (Oquvchan)", "color": "#06B6D4", "description": "Yaqin, lekin bir-biri ustidan sirpanuvchi zarrachalar." },
+        { "id": "gas", "name": "Gaz holat (Erkin)", "color": "#F97316", "description": "Katta tezlikda har tomonga uchuvchi zarrachalar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Qaysi agregat holatdagi modda o'z shakli va hajmini saqlaydi?",
+        "options": ["Gaz", "Suyuq", "Qattiq", "Plazma"],
+        "correctAnswer": 2,
+        "explanation": "Qattiq jismlarda zarrachalar kuchli bog'langan bo'lib, shakl va hajmni saqlaydi."
+      },
+      {
+        "question": "Suyuqliklar qaysi xususiyati bilan gazlardan farq qiladi?",
+        "options": ["Doimiy hajmga egaligi va deyarli siqilmasligi", "Rangsizligi", "Havo bilan aralashishi", "Aniq shaklga egaligi"],
+        "correctAnswer": 0,
+        "explanation": "Suyuqliklar oquvchan bo'lib idish shaklini oladi, lekin hajmi o'zgarmaydi."
+      },
+      {
+        "question": "Qaysi holatda zarrachalar orasidagi masofa eng katta bo'ladi?",
+        "options": ["Qattiq", "Suyuq", "Gaz", "Kristall"],
+        "correctAnswer": 2,
+        "explanation": "Gazlarda molekulalar orasidagi masofa juda katta va tortishish kuchi kuchsiz bo'ladi."
+      },
+      {
+        "question": "Muzning qizdirilganda suyuq suvga aylanishi qanday jarayon?",
+        "options": ["Kondensatsiya", "Erish", "Muzlash", "Sublimatsiya"],
+        "correctAnswer": 1,
+        "explanation": "Moddaning qattiq holatdan suyuq holatga o'tishi erish deyiladi."
+      },
+      {
+        "question": "Suv bug'ining sovib tomchiga aylanishi nima deb ataladi?",
+        "options": ["Qaynash", "Kondensatsiya", "Erish", "Diffuziya"],
+        "correctAnswer": 1,
+        "explanation": "Gazning suyuqlikka aylanish jarayoni kondensatsiyadir."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-5-2",
+    "subject": "kimyo",
+    "grade": 5,
+    "title": "Zarrachalarning harakati va diffuziya",
+    "introduction": "Barcha moddalar tinimsiz harakatdagi mayda zarrachalardan iborat. Zarrachalarning o'z-o'zidan bir-birining orasiga kirib aralashishi diffuziya deyiladi.",
+    "objectives": [
+      "Moddalarning diskret (zarrachali) tuzilishini tushunish",
+      "Diffuziya hodisasiga hayotiy misollar keltirish",
+      "Haroratning zarrachalar harakat tezligiga ta'sirini bilish"
+    ],
+    "keyTerms": [
+      { "term": "Diffuziya", "definition": "Turli modda zarrachalarining o'z-o'zidan bir-biriga aralashish hodisasi." },
+      { "term": "Issiqlik harakati", "definition": "Zarrachalarning haroratga bog'liq betartib harakati." },
+      { "term": "Bo'shliqlar", "definition": "Zarrachalar orasidagi mikroskopik oraliq masofalar." }
+    ],
+    "wikipediaQuery": { "uz": "Diffuziya", "en": "Diffusion" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Zarrachalar doimiy harakatda",
+          "content": "Tinch turgan xonada atir sepilsa, uning hidi bir necha soniyada butun xonaga tarqaladi. Stakandagi toza suvga bir tomchi siyoh tomizilsa, aralashtirmasdan ham suv bir tekis bo'yaladi. Bu zarrachalarning tinimsiz harakatidan dalolat beradi.",
+          "keyPoints": [
+            "Zarrachalar orasida bo'shliq mavjud",
+            "Harakat hech qachon to'xtamaydi"
+          ]
+        },
+        {
+          "heading": "Diffuziyaning agregat holatga bog'liqligi",
+          "content": "Diffuziya gazlarda eng tez (sekundlarda), suyuqliklarda o'rtacha tezlikda (daqiqa-soatlarda), qattiq jismlarda esa juda sekin (oylar va yillar davomida) kechadi.",
+          "keyPoints": [
+            "Gazlarda bo'shliqlar katta bo'lgani uchun diffuziya juda tez kechadi",
+            "Qattiq oltin va qo'rg'oshin plastinkalar yillar davomida bir-biriga singadi"
+          ]
+        },
+        {
+          "heading": "Haroratning ta'siri",
+          "content": "Harorat qanchalik yuqori bo'lsa, zarrachalar shunchalik tez harakatlanadi va diffuziya tezlashadi. Masalan, issiq choyda shakar sovuq suvdagidan ancha tez eriydi.",
+          "keyPoints": [
+            "Issiqlik zarrachalarning kinetik energiyasini oshiradi",
+            "Tiriklik jarayonlarida (o'pkada gaz almashinuvi) diffuziya muhim rol o'ynaydi"
+          ]
+        }
+      ],
+      "summary": "Zarrachalarning issiqlik harakati tufayli sodir bo'ladigan diffuziya gazlarda eng tez, qattiq jismlarda esa eng sekin kechadi va harorat ortishi bilan tezlashadi."
+    },
+    "model3D": {
+      "type": "particle-movement",
+      "title": "Diffuziya va zarrachalar harakati 3D modeli",
+      "description": "Ikki xil rangdagi zarrachalarning to'siq olib tashlangach o'zaro aralashib ketishining real vaqtdagi 3D simulyatsiyasi.",
+      "components": [
+        { "id": "type-a", "name": "A modda zarrachalari", "color": "#2563EB", "description": "Chap tomondan o'ngga tarqalayotgan molekulalar." },
+        { "id": "type-b", "name": "B modda zarrachalari", "color": "#F97316", "description": "O'ng tomondan chapga aralashayotgan molekulalar." },
+        { "id": "mixed", "name": "Diffuziya zonasi", "color": "#8B5CF6", "description": "Har ikkala modda bir tekis aralashgan markaziy soha." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Modda zarrachalarining o'z-o'zidan bir-birining orasiga kirib aralashishi nima deyiladi?",
+        "options": ["Erish", "Diffuziya", "Bug'lanish", "Filtrlash"],
+        "correctAnswer": 1,
+        "explanation": "Bu hodisa diffuziya deb ataladi va zarrachalarning harakatini isbotlaydi."
+      },
+      {
+        "question": "Diffuziya qaysi muhitda eng tez sodir bo'ladi?",
+        "options": ["Qattiq jismlarda", "Suyuqliklarda", "Gazlarda", "Barchasida bir xil"],
+        "correctAnswer": 2,
+        "explanation": "Gaz zarrachalari katta tezlikka va katta oraliqlarga ega."
+      },
+      {
+        "question": "Harorat oshirilganda diffuziya tezligi qanday o'zgaradi?",
+        "options": ["Sekinlashadi", "O'zgarmaydi", "Tezlashadi", "To'xtaydi"],
+        "correctAnswer": 2,
+        "explanation": "Harorat ko'tarilishi bilan zarrachalarning harakat tezligi ortadi."
+      },
+      {
+        "question": "Nima uchun shakar issiq choyda sovuq suvdagiga qaraganda tezroq eriydi?",
+        "options": ["Issiq choyda zarrachalar tezroq harakatlanadi", "Shakar issiqda yumshaydi", "Sovuq suv zichroq", "Idish kattaroq"],
+        "correctAnswer": 0,
+        "explanation": "Yuqori harorat suv va shakar molekulalari diffuziyasini tezlashtiradi."
+      },
+      {
+        "question": "Atir hidining xonaga tarqalishi qaysi hodisaga misol?",
+        "options": ["Muzlash", "Gazlardagi diffuziya", "Cho'kish", "Qaynash"],
+        "correctAnswer": 1,
+        "explanation": "Atir bug'lari havo molekulalari orasiga diffuziya orqali tarqaladi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-5-3",
+    "subject": "kimyo",
+    "grade": 5,
+    "title": "Moddalarning fizik xossalari",
+    "introduction": "Har bir moddani rangi, hidi, zichligi, erish va qaynash harorati, elektr o'tkazuvchanligi kabi fizik xossalari orqali bir-biridan ajratish mumkin.",
+    "objectives": [
+      "Moddalarning asosiy fizik xossalarini sanab o'tish",
+      "Zichlik, erish harorati va elektr o'tkazuvchanlikni tushunish",
+      "Moddalarni fizik xossalariga ko'ra aniqlash"
+    ],
+    "keyTerms": [
+      { "term": "Zichlik", "definition": "Moddaning birlik hajmiga to'g'ri keladigan massasi (ρ = m / V)." },
+      { "term": "Qaynash harorati", "definition": "Suyuqlikning butun hajmi bo'ylab bug'ga aylanish harorati." },
+      { "term": "Elektr o'tkazuvchanlik", "definition": "Moddaning elektr tokini o'tkaza olish qobiliyati." }
+    ],
+    "wikipediaQuery": { "uz": "Modda", "en": "Physical property" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Tashqi belgilar: rang, hid, shaffoflik",
+          "content": "Masalan, oltin sariq, mis qizg'ish, oltingugurt esa sariq kukun ko'rinishida. Suv rangsiz va hidsiz bo'lsa, sirka o'tkir hidli suyuqlikdir. Ammo noma'lum moddalarning ta'mini tatib ko'rish qat'iyan man etiladi!",
+          "keyPoints": [
+            "Fizik xossalar yangi modda hosil bo'lmagan holda kuzatiladi",
+            "Laboratoriyada xavfsizlik qoidalariga amal qilish shart"
+          ]
+        },
+        {
+          "heading": "Zichlik va issiqlik o'tkazuvchanlik",
+          "content": "Bir xil hajmdagi temir kubik yog'och kubikdan ancha og'ir, chunki temirning zichligi (7,8 g/sm³) yog'ochnikidan (~0,6 g/sm³) katta. Metallar issiqlik va elektr tokini yaxshi o'tkazadi, plastmassa va rezina esa izolyator hisoblanadi.",
+          "keyPoints": [
+            "Suvning zichligi 1 g/sm³ ga teng",
+            "Zichligi suvnikidan kichik jismlar suv yuzasida suzadi"
+          ]
+        },
+        {
+          "heading": "Erish va qaynash harorati",
+          "content": "Sof suv normal bosimda 0 °C da muzlaydi va 100 °C da qaynaydi. Temir esa 1538 °C da eriydi. Bu doimiy kattaliklar moddaning tozaligini tekshirishda qo'llaniladi.",
+          "keyPoints": [
+            "Har bir sof modda o'ziga xos erish va qaynash haroratiga ega",
+            "Simob — xona haroratida suyuq bo'lgan yagona metall (-39 °C da eriydi)"
+          ]
+        }
+      ],
+      "summary": "Fizik xossalar (zichlik, agregat holat, rang, erish-qaynash harorati, o'tkazuvchanlik) moddani tarkibini o'zgartirmasdan tavsiflaydi."
+    },
+    "model3D": {
+      "type": "physical-properties",
+      "title": "Fizik xossalar va zichlik taqqoslash 3D modeli",
+      "description": "Bir xil hajmdagi alyuminiy, mis, yog'och va suv namunalarining zichlik, yaltiroqlik va issiqlik o'tkazuvchanlik bo'yicha 3D taqqoslanishi.",
+      "components": [
+        { "id": "metal-dense", "name": "Mis kubi (8,9 g/sm³)", "color": "#EA580C", "description": "Yuqori zichlik, metall yaltiroqligi va elektr o'tkazuvchanlik." },
+        { "id": "metal-light", "name": "Alyuminiy (2,7 g/sm³)", "color": "#94A3B8", "description": "Yengil, kumushrang va issiqlikni yaxshi o'tkazuvchi metall." },
+        { "id": "water-ref", "name": "Suv etaloni (1,0 g/sm³)", "color": "#06B6D4", "description": "Shaffof suyuqlik, zichlik uchun asosiy o'lchov." },
+        { "id": "wood-light", "name": "Yog'och (0,6 g/sm³)", "color": "#A16207", "description": "Past zichlikka ega, suvda suzuvchi izolyator." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Qaysi kattalik moddaning birlik hajmiga to'g'ri keladigan massasini bildiradi?",
+        "options": ["Harorat", "Zichlik", "Bosim", "Elektr toki"],
+        "correctAnswer": 1,
+        "explanation": "Zichlik massa va hajm nisbatiga (ρ = m / V) teng."
+      },
+      {
+        "question": "Sof suv normal atmosfera bosimida necha gradusda qaynaydi?",
+        "options": ["0 °C", "50 °C", "100 °C", "120 °C"],
+        "correctAnswer": 2,
+        "explanation": "Sof suv 0 °C da muzlab, 100 °C da qaynaydi."
+      },
+      {
+        "question": "Quyidagilardan qaysi biri elektr tokini yaxshi o'tkazadi?",
+        "options": ["Shisha", "Mis", "Rezina", "Quruq yog'och"],
+        "correctAnswer": 1,
+        "explanation": "Mis — elektr tokini a'lo darajada o'tkazuvchi metall."
+      },
+      {
+        "question": "Zichligi 0,6 g/sm³ bo'lgan jism suvga (zichligi 1 g/sm³) solinsa nima bo'ladi?",
+        "options": ["Tubiga cho'kadi", "Suv yuzasida suzadi", "Erib ketadi", "Bug'lanadi"],
+        "correctAnswer": 1,
+        "explanation": "Zichligi suvnikidan kichik jismlar suv yuzasiga qalqib chiqadi."
+      },
+      {
+        "question": "Qaysi xossa moddaning fizik xossasiga kirmaydi?",
+        "options": ["Rangi", "Erish harorati", "Yonish qobiliyati", "Zichligi"],
+        "correctAnswer": 2,
+        "explanation": "Yonish paytida yangi modda hosil bo'ladi, shuning uchun u kimyoviy xossadir."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-6-1",
+    "subject": "kimyo",
+    "grade": 6,
+    "title": "Sof moddalar va aralashmalar",
+    "introduction": "Tabiatda mutlaqo sof moddalar kam uchraydi; ko'pincha biz bir jinsli (gomogen) va har xil jinsli (geterogen) aralashmalar bilan ishlaymiz.",
+    "objectives": [
+      "Sof modda va aralashma tushunchalarini farqlash",
+      "Bir jinsli (gomogen) va har xil jinsli (geterogen) aralashmalarga misollar keltirish",
+      "Aralashmalarni ajratishning umumiy prinsiplarini bilish"
+    ],
+    "keyTerms": [
+      { "term": "Sof modda", "definition": "Faqat bir xil turdagi zarrachalardan iborat, doimiy xossali modda." },
+      { "term": "Gomogen aralashma", "definition": "Tarkibiy qismlari ko'z bilan ham, mikroskopda ham ajralmaydigan bir jinsli aralashma." },
+      { "term": "Geterogen aralashma", "definition": "Tarkibiy qismlari ko'zga ko'rinadigan har xil jinsli aralashma." }
+    ],
+    "wikipediaQuery": { "uz": "Aralashma", "en": "Mixture" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Sof moddalar xususiyati",
+          "content": "Distillangan suv, sof oltin yoki kislorod — sof moddalardir. Sof moddaning tarkibi va fizik doimiylari (zichlik, erish va qaynash harorati) doimo o'zgarmas bo'ladi.",
+          "keyPoints": [
+            "Sof modda bitta turdagi atom yoki molekulalardan tashkil topgan",
+            "Dengiz suvi emas, distillangan suv sof moddadir"
+          ]
+        },
+        {
+          "heading": "Bir jinsli (gomogen) aralashmalar",
+          "content": "Shakarli choy, tuzli suv yoki toza havo — bir jinsli aralashmalardir. Ularda aralashgan zarrachalar shu qadar maydaki, chegara ko'rinmaydi.",
+          "keyPoints": [
+            "Eritmalar gomogen aralashmalarga kiradi",
+            "Havo asosan azot (78%) va kislorod (21%) aralashmasidir"
+          ]
+        },
+        {
+          "heading": "Har xil jinsli (geterogen) aralashmalar",
+          "content": "Suv va qum, yog' va suv, temir qipig'i va oltingugurt kukuni — geterogen aralashmalardir. Aralashmada har bir komponent o'zining dastlabki xossalarini saqlab qoladi (masalan, temir qipig'i magnitga tortilaveradi).",
+          "keyPoints": [
+            "Aralashmalar fizik usullar (magnit, filtr, bug'latish) bilan ajratiladi",
+            "Aralashma komponentlari istalgan nisbatda bo'lishi mumkin"
+          ]
+        }
+      ],
+      "summary": "Sof moddalar o'zgarmas tarkibga ega bo'lsa, aralashmalar ikki yoki undan ortiq moddaning o'z xossalarini saqlagan holdagi yig'indisidir."
+    },
+    "model3D": {
+      "type": "pure-and-mixtures",
+      "title": "Sof modda, gomogen va geterogen aralashma 3D modeli",
+      "description": "Uchta laboratoriya kolbasida sof modda, bir jinsli eritma va cho'kmali har xil jinsli aralashma.",
+      "components": [
+        { "id": "pure", "name": "Sof modda (Distillangan suv)", "color": "#38BDF8", "description": "Faqat bir xil H₂O molekulalaridan iborat." },
+        { "id": "homogeneous", "name": "Gomogen (Tuz eritmasi)", "color": "#8B5CF6", "description": "Bir tekis taqsimlangan ionlar va suv molekulalari." },
+        { "id": "heterogeneous", "name": "Geterogen (Qum + Suv)", "color": "#F59E0B", "description": "Aniq ajralib turuvchi qum zarrachalari va suv." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Quyidagilardan qaysi biri sof modda hisoblanadi?",
+        "options": ["Sut", "Havo", "Distillangan suv", "Dengiz suvi"],
+        "correctAnswer": 2,
+        "explanation": "Distillangan suv faqat suv molekulalaridan iborat sof moddadir."
+      },
+      {
+        "question": "Shakar va suvdan tayyorlangan eritma qaysi aralashma turiga kiradi?",
+        "options": ["Geterogen", "Gomogen (bir jinsli)", "Sof modda", "Suspenziya"],
+        "correctAnswer": 1,
+        "explanation": "Shakar suvda to'liq erib, ko'zga ko'rinmaydigan bir jinsli aralashma hosil qiladi."
+      },
+      {
+        "question": "Temir qipig'i va oltingugurt kukunini qaysi oddiy usul bilan ajratish mumkin?",
+        "options": ["Filtrlash", "Magnit yordamida", "Bug'latish", "Qaynatish"],
+        "correctAnswer": 1,
+        "explanation": "Aralashmada temir o'zining magnitlanish xossasini saqlab qoladi."
+      },
+      {
+        "question": "Suv va o'simlik yog'i aralashmasi qanday aralashma?",
+        "options": ["Gomogen", "Geterogen (emulsiya)", "Sof modda", "Qotishma"],
+        "correctAnswer": 1,
+        "explanation": "Yog' suvda erimaydi va alohida qatlam bo'lib ajraladi."
+      },
+      {
+        "question": "Aralashmadagi moddalar o'z xossalarini qanday tutadi?",
+        "options": ["Butunlay yo'qotadi", "Saqlab qoladi", "Yangi elementga aylanadi", "Barchasi eriydi"],
+        "correctAnswer": 1,
+        "explanation": "Fizik aralashmada kimyoviy reaksiya ketmaydi, har bir modda o'z xossasini saqlaydi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-6-2",
+    "subject": "kimyo",
+    "grade": 6,
+    "title": "Filtrlash va tindirish usullari",
+    "introduction": "Suvda erimaydigan qattiq zarrachalarni yoki aralashmaydigan suyuqliklarni ajratish uchun laboratoriya va kundalik hayotda tindirish hamda filtrlash usullaridan keng foydalaniladi.",
+    "objectives": [
+      "Tindirish va dekantatsiya (quyib olish) usulini bilish",
+      "Filtrlash qurilmasini (voronka, filtr qog'oz, shisha tayoqcha) tushunish",
+      "Ajratgich voronka yordamida aralashmaydigan suyuqliklarni ajratish"
+    ],
+    "keyTerms": [
+      { "term": "Filtrat", "definition": "Filtr qog'ozdan o'tib tozalangan tiniq suyuqlik." },
+      { "term": "Cho'kma", "definition": "Tindirilganda tubiga cho'kkan yoki filtrda qolgan erimaydigan modda." },
+      { "term": "Ajratgich voronka", "definition": "Suv va yog' kabi aralashmaydigan suyuqliklarni ajratuvchi asbob." }
+    ],
+    "wikipediaQuery": { "uz": "Filtrlash", "en": "Filtration" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Tindirish usuli",
+          "content": "Loyqa suv tindirilsa, og'ir qum va loy zarrachalari gravitatsiya ta'sirida idish tubiga cho'kadi. Ustidagi tiniq suvni ehtiyotkorlik bilan boshqa idishga quyib olish mumkin. Zichligi turlicha aralashmaydigan suyuqliklar (yog' va suv) esa ajratgich voronkada qatlamlarga ajratiladi.",
+          "keyPoints": [
+            "Tindirish zichliklar farqiga asoslanadi",
+            "Ajratgich voronkada pastki og'ir qatlam kran orqali tushiriladi"
+          ]
+        },
+        {
+          "heading": "Filtrlash mexanizmi",
+          "content": "Mayda bo'r yoki ko'mir zarrachalari juda sekin cho'kadi. Ularni tez ajratish uchun g'ovakli to'siq — filtr qog'ozi, qum qatlami yoki dokadan o'tkaziladi. Suyuqlik (filtrat) teshikchalardan o'tadi, qattiq zarrachalar esa filtrda ushlanib qoladi.",
+          "keyPoints": [
+            "Suyuqlik shisha tayoqcha bo'ylab voronka devoriga quyiladi",
+            "Filtr qog'oz cheti voronka chetidan biroz pastroq bo'lishi kerak"
+          ]
+        },
+        {
+          "heading": "Hayotiy va sanoat qo'llanilishi",
+          "content": "Ichimlik suvini tozalash stansiyalarida suv katta tindirgich havzalardan va qum-ko'mir filtrlaridan o'tkaziladi. Avtomobillarda havo va moy filtrlari dvigatelni changdan asraydi.",
+          "keyPoints": [
+            "Faollashtirilgan ko'mir zararli hid va moddalarni yutadi",
+            "Choy damlagich ham oddiy maishiy filtrdir"
+          ]
+        }
+      ],
+      "summary": "Tindirish zichlik farqi orqali, filtrlash esa g'ovakli to'siq yordamida erimaydigan moddalarni suyuqlikdan tozalaydi."
+    },
+    "model3D": {
+      "type": "filtration",
+      "title": "Laboratoriya filtrlash qurilmasi 3D modeli",
+      "description": "Shtativ, voronka, filtr qog'oz, stakandagi loyqa aralashma va pastdagi kolbaga tomchilayotgan toza filtrat.",
+      "components": [
+        { "id": "funnel", "name": "Voronka va filtr qog'oz", "color": "#F8FAFC", "description": "Qattiq zarrachalarni ushlab qoluvchi g'ovak to'siq." },
+        { "id": "mixture", "name": "Loyqa aralashma", "color": "#B45309", "description": "Suv va erimaydigan qattiq zarrachalar suspenziyasi." },
+        { "id": "filtrate", "name": "Tiniq filtrat", "color": "#38BDF8", "description": "Filtrdan o'tib tozalangan suyuqlik." },
+        { "id": "stand", "name": "Laboratoriya shtativi", "color": "#475569", "description": "Voronkani mahkam ushlab turuvchi tayanch." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Filtr qog'ozdan o'tib stakan yoki kolbaga yig'ilgan toza suyuqlik nima deyiladi?",
+        "options": ["Cho'kma", "Filtrat", "Distillat", "Emulsiya"],
+        "correctAnswer": 1,
+        "explanation": "Filtrdan o'tgan tiniq suyuqlik filtrat deb ataladi."
+      },
+      {
+        "question": "Suv va bo'r kukunidan iborat aralashmani ajratishning eng qulay usuli qaysi?",
+        "options": ["Magnit bilan", "Filtrlash", "Bug'latish", "Muzlatish"],
+        "correctAnswer": 1,
+        "explanation": "Bo'r suvda erimaydigan mayda kukun bo'lgani uchun filtrda ushlanib qoladi."
+      },
+      {
+        "question": "Aralashmaydigan ikki suyuqlikni (masalan, kerosin va suv) ajratishda qaysi asbob ishlatiladi?",
+        "options": ["Termometr", "Ajratgich voronka", "Tarozi", "Pipetka"],
+        "correctAnswer": 1,
+        "explanation": "Ajratgich voronkada suyuqliklar zichligiga ko'ra qatlamlarga ajraladi."
+      },
+      {
+        "question": "Tindirish usuli moddalarning qaysi xossasiga asoslanadi?",
+        "options": ["Rangi", "Zichliklar farqiga", "Elektr o'tkazuvchanligiga", "Hidi"],
+        "correctAnswer": 1,
+        "explanation": "Zichligi katta modda pastga cho'kadi, yengili yuqorida qoladi."
+      },
+      {
+        "question": "Filtrlash vaqtida aralashmani voronkaga nima bo'ylab quyish kerak?",
+        "options": ["Shisha tayoqcha bo'ylab", "To'g'ridan-to'g'ri balanddan", "Qo'l bilan", "Metall qoshiqdan"],
+        "correctAnswer": 0,
+        "explanation": "Shisha tayoqcha suyuqlik sachramasligi va filtr qog'oz yirtilmasligi uchun qo'llaniladi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-6-3",
+    "subject": "kimyo",
+    "grade": 6,
+    "title": "Bug'latish va kristallash",
+    "introduction": "Suvda to'liq erigan moddani (masalan, osh tuzini) filtrlab ajratib bo'lmaydi. Bunday bir jinsli eritmalardan qattiq moddani olish uchun bug'latish va kristallash qo'llaniladi.",
+    "objectives": [
+      "Bug'latish va kristallash usullari mohiyatini bilish",
+      "Chinni kosachada tuz eritmasini bug'latish jarayonini tushunish",
+      "Distillash (haydash) va bug'latish o'rtasidagi farqni ajratish"
+    ],
+    "keyTerms": [
+      { "term": "Bug'latish", "definition": "Eritmani qizdirib, erituvchini (suvni) bug'ga aylantirish." },
+      { "term": "Kristallash", "definition": "To'yingan eritmani sovutish yoki bug'latish orqali toza kristallar olish." },
+      { "term": "Distillash", "definition": "Bug'ni sovutib qayta kondensatsiyalash orqali toza suyuqlik olish." }
+    ],
+    "wikipediaQuery": { "uz": "Kristallanish", "en": "Evaporation" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Eritmalarni bug'latish",
+          "content": "Tuzli suv chinni kosachada spirt lampasi ustida qizdirilganda suv molekulalari bug'ga aylanib uchib ketadi, kosacha tubida esa oq osh tuzi kristallari qoladi. Bu usul qadimdan ko'llardan tuz olishda ishlatiladi.",
+          "keyPoints": [
+            "Bug'latish erigan qattiq moddani ajratib olish uchun ishlatiladi",
+            "Suv uchib ketib, qattiq qoldiq qoladi"
+          ]
+        },
+        {
+          "heading": "Kristallash orqali tozalash",
+          "content": "Issiq suvda ko'proq tuz yoki shakar eriydi. Bunday to'yingan issiq eritma sekin sovutilganda ortiqcha modda to'g'ri geometrik shakldagi toza kristallar bo'lib ajralib chiqadi.",
+          "keyPoints": [
+            "Kristallash moddalarni qo'shimchalardan tozalashning eng yaxshi usulidir",
+            "Sekin sovutganda yirik va chiroyli kristallar o'sadi"
+          ]
+        },
+        {
+          "heading": "Distillash (Haydash)",
+          "content": "Agar eritmadan erigan tuzni emas, balki toza suvning o'zini olish kerak bo'lsa, bug'ni maxsus sovutgichdan o'tkazib yig'ib olinadi — bu distillash deyiladi. Qaynash harorati turlicha bo'lgan suyuqliklar (spirt va suv) ham shu usulda ajratiladi.",
+          "keyPoints": [
+            "Distillangan suv tarkibida tuzlar bo'lmaydi",
+            "Neftni qayta ishlash ham qaynash haroratiga asoslangan haydashdir"
+          ]
+        }
+      ],
+      "summary": "Bug'latish va kristallash erigan qattiq moddalarni ajratib olishda, distillash esa sof suyuq erituvchini yig'ib olishda qo'llaniladi."
+    },
+    "model3D": {
+      "type": "evaporation",
+      "title": "Bug'latish va kristall o'sishi 3D modeli",
+      "description": "Spirt lampasi alangasi, chinni kosachadagi qiziyotgan eritma, ko'tarilayotgan bug' molekulalari va hosil bo'layotgan kubik tuz kristallari.",
+      "components": [
+        { "id": "flame", "name": "Spirt lampasi alangasi", "color": "#F97316", "description": "Bug'lanishni tezlashtiruvchi issiqlik manbai." },
+        { "id": "dish", "name": "Chinni kosacha va eritma", "color": "#F8FAFC", "description": "Qizdirishga chidamli laboratoriya idishi." },
+        { "id": "vapor", "name": "Suv bug'i", "color": "#BAE6FD", "description": "Eritmadan uchib chiqayotgan H₂O molekulalari." },
+        { "id": "crystals", "name": "Tuz kristallari", "color": "#A78BFA", "description": "Bug'lanishdan keyin qolgan tartibli kubik kristallar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Osh tuzi eritmasidan tuzni ajratib olishning eng to'g'ri usuli qaysi?",
+        "options": ["Filtrlash", "Bug'latish", "Tindirish", "Magnitlash"],
+        "correctAnswer": 1,
+        "explanation": "Tuz suvda to'liq eriganligi uchun filtrdan o'tib ketadi; uni faqat suvni bug'latib olish mumkin."
+      },
+      {
+        "question": "Qaynash harorati har xil bo'lgan ikki suyuqlikni (masalan, spirt va suv) qanday ajratishadi?",
+        "options": ["Filtrlash", "Distillash (haydash)", "Tindirish", "Elash"],
+        "correctAnswer": 1,
+        "explanation": "Past haroratda qaynaydigan suyuqlik birinchi bug'lanib, sovutgichda yig'iladi."
+      },
+      {
+        "question": "Yirik va toza kristallar olish uchun to'yingan issiq eritmani qanday sovutish kerak?",
+        "options": ["Juda tez muzlatib", "Sekin va tinch holatda", "Qaynatib", "Chayqatib"],
+        "correctAnswer": 1,
+        "explanation": "Sekin sovutishda zarrachalar kristall panjaraga tartibli joylashishga ulguradi."
+      },
+      {
+        "question": "Bug'latish paytida suv qanday o'zgarishga uchraydi?",
+        "options": ["Suyuqdan gazga (bug'ga) o'tadi", "Qattiq holatga o'tadi", "Parchalanib ketadi", "Tuzga aylanadi"],
+        "correctAnswer": 0,
+        "explanation": "Qizdirish natijasida suyuq suv bug'lanadi."
+      },
+      {
+        "question": "Laboratoriyada bug'latish uchun odatda qaysi idish ishlatiladi?",
+        "options": ["Yog'och kosa", "Chinni kosacha", "Plastik stakan", "Qog'oz voronka"],
+        "correctAnswer": 1,
+        "explanation": "Chinni kosacha yuqori haroratga chidamli va keng yuzali idishdir."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-6-4",
+    "subject": "kimyo",
+    "grade": 6,
+    "title": "Fizik va kimyoviy hodisalar",
+    "introduction": "Atrofimizdagi barcha o'zgarishlar ikki turga bo'linadi: moddaning tarkibi o'zgarmaydigan fizik hodisalar va yangi modda hosil bo'ladigan kimyoviy hodisalar (reaksiyalar).",
+    "objectives": [
+      "Fizik va kimyoviy hodisalarni aniq belgilari bo'yicha ajratish",
+      "Kimyoviy reaksiyaning asosiy alomatlarini (rang, gaz, cho'kma, issiqlik) bilish",
+      "Kundalik hayotdagi jarayonlarni tahlil qilish"
+    ],
+    "keyTerms": [
+      { "term": "Fizik hodisa", "definition": "Moddaning shakli yoki agregat holati o'zgarib, tarkibi saqlanadigan hodisa." },
+      { "term": "Kimyoviy hodisa", "definition": "Bir moddadan boshqa xossali yangi modda hosil bo'lishi (kimyoviy reaksiya)." },
+      { "term": "Reaksiya alomatlari", "definition": "Rang o'zgarishi, gaz chiqishi, cho'kma tushishi, issiqlik/yorug'lik ajralishi." }
+    ],
+    "wikipediaQuery": { "uz": "Kimyoviy reaksiya", "en": "Chemical change" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Fizik hodisalar",
+          "content": "Muzning erishi, shishaning sinishi, mis simning egilishi yoki lampochka tolasining qizishi — fizik hodisalardir. Chunki muz eriganda ham H₂O ligicha qoladi, faqat molekulalar joylashuvi o'zgaradi.",
+          "keyPoints": [
+            "Fizik hodisada yangi molekula hosil bo'lmaydi",
+            "Agregat holat o'zgarishi ham fizik hodisadir"
+          ]
+        },
+        {
+          "heading": "Kimyoviy hodisalar",
+          "content": "O'tinning yonishi, temirning zanglashi, sutning achishi yoki osh sodasiga sirka quyilganda gaz chiqishi — kimyoviy hodisalardir. Bunda dastlabki moddalar atomlari qayta birikib, yangi moddalar yaratadi.",
+          "keyPoints": [
+            "Zanglagan temirni oddiy fizik usul bilan qaytarib bo'lmaydi",
+            "Tiriklikdagi ovqat hazm bo'lishi va fotosintez ham kimyoviy hodisadir"
+          ]
+        },
+        {
+          "heading": "Kimyoviy reaksiya belgilari",
+          "content": "Kimyoviy reaksiya borayotganini quyidagi tashqi alomatlardan bilish mumkin: 1) rang o'zgarishi; 2) cho'kma tushishi; 3) gaz pufakchalari chiqishi; 4) hid paydo bo'lishi; 5) issiqlik va yorug'lik ajralishi (yoki yutilishi).",
+          "keyPoints": [
+            "Yonishda ham issiqlik, ham yorug'lik ajraladi",
+            "Soda + sirka reaksiyasida CO₂ gazi ajraladi"
+          ]
+        }
+      ],
+      "summary": "Fizik hodisada moddaning faqat shakli yoki holati o'zgaradi, kimyoviy hodisada esa albatta yangi modda hosil bo'ladi."
+    },
+    "model3D": {
+      "type": "physical-chemical-changes",
+      "title": "Fizik va kimyoviy hodisalar taqqoslama 3D modeli",
+      "description": "Chapda muz kubining erishi (fizik hodisa — H₂O saqlanadi), o'ngda esa kolbada gaz va cho'kma beruvchi kimyoviy reaksiya.",
+      "components": [
+        { "id": "physical", "name": "Fizik hodisa (Muz erishi)", "color": "#38BDF8", "description": "Molekula tarkibi o'zgarmaydi, faqat holat o'zgaradi." },
+        { "id": "chemical", "name": "Kimyoviy reaksiya (Gaz + Issiqlik)", "color": "#F97316", "description": "Yangi modda va gaz pufakchalari hosil bo'ladi." },
+        { "id": "precipitate", "name": "Cho'kma va rang o'zgarishi", "color": "#10B981", "description": "Kimyoviy o'zgarishning yaqqol laboratoriya belgisi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Quyidagilardan qaysi biri kimyoviy hodisaga misol bo'ladi?",
+        "options": ["Suvning qaynashi", "Temirning zanglashi", "Shishaning sinishi", "Tuzning suvda erishi"],
+        "correctAnswer": 1,
+        "explanation": "Temir kislorod va namlik bilan reaksiyaga kirishib, yangi modda — zang hosil qiladi."
+      },
+      {
+        "question": "Fizik hodisaning asosiy belgisi nimada?",
+        "options": ["Yangi modda hosil bo'lmaydi", "Har doim gaz chiqadi", "Modda yonadi", "Atomlar yo'qoladi"],
+        "correctAnswer": 0,
+        "explanation": "Fizik hodisada modda o'z kimyoviy tarkibini saqlab qoladi."
+      },
+      {
+        "question": "Osh sodasi ustiga sirka quyilganda pufakchalar ajralishi nimani anglatadi?",
+        "options": ["Suv qaynashini", "Kimyoviy reaksiya natijasida gaz chiqishini", "Fizik erishni", "Muzlashni"],
+        "correctAnswer": 1,
+        "explanation": "Gaz ajralishi kimyoviy reaksiyaning asosiy belgilaridan biridir."
+      },
+      {
+        "question": "Qaysi jarayon fizik hodisadir?",
+        "options": ["Ko'mirning yonishi", "Sutning qatiqqa aylanishi", "Muzning erishi", "Mevalarning chirishi"],
+        "correctAnswer": 2,
+        "explanation": "Muz eriganda ham, suv muzlaganda ham H₂O molekulasi o'zgarmaydi."
+      },
+      {
+        "question": "Sham yonganda qanday hodisalar kuzatiladi?",
+        "options": ["Faqat fizik", "Parafin erishi — fizik, yonishi esa kimyoviy hodisa", "Faqat mexanik", "Hech qanday o'zgarish yo'q"],
+        "correctAnswer": 1,
+        "explanation": "Shamda bir vaqtda parafin suyuqlanadi (fizik) va bug'i yonib CO₂ beradi (kimyoviy)."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-7-1",
+    "subject": "kimyo",
+    "grade": 7,
+    "title": "Atom — kimyoviy elementning eng kichik zarrachasi",
+    "introduction": "Atom — kimyoviy jihatdan bo'linmaydigan, elementning barcha kimyoviy xossalarini o'zida saqlovchi eng kichik elektroneytral zarrachadir.",
+    "objectives": [
+      "Atom va molekula o'rtasidagi farqni tushunish",
+      "Atomning markazida yadro va uning atrofida elektronlar borligini bilish",
+      "Atomning elektroneytral ekanligini tushuntirish"
+    ],
+    "keyTerms": [
+      { "term": "Atom", "definition": "Yunoncha «atomos» — bo'linmas, kimyoviy elementning eng kichik zarrachasi." },
+      { "term": "Atom yadrosi", "definition": "Atom markazidagi musbat zaryadli og'ir qism." },
+      { "term": "Elektron", "definition": "Yadro atrofida harakatlanuvchi manfiy zaryadli zarracha." }
+    ],
+    "wikipediaQuery": { "uz": "Atom", "en": "Atom" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Atomizm tarixi va zamonaviy tushuncha",
+          "content": "Qadimgi yunon olimi Demokrit barcha jismlar ko'zga ko'rinmas mayda zarrachalar — atomlardan tuzilganini taxmin qilgan. Jon Dalton va keyingi olimlar kimyoviy reaksiyalarda atomlar yo'qolmasligi, balki qayta guruhlanishini isbotladilar.",
+          "keyPoints": [
+            "Atomning o'lchami taxminan 10⁻¹⁰ metr (0,1 nanometr)",
+            "Kimyoviy reaksiyalarda atomlar saqlanib qoladi"
+          ]
+        },
+        {
+          "heading": "Atomning planetar modeli",
+          "content": "Rezerford tajribalari atomning markazida juda kichik, lekin deyarli butun massani o'zida jamlagan musbat yadro borligini ko'rsatdi. Yadro atrofida manfiy zaryadli elektronlar aylanadi.",
+          "keyPoints": [
+            "Yadro zaryadi va elektronlar soni teng bo'lgani uchun atom neytraldir",
+            "Atomning katta qismi bo'sh fazodan iborat"
+          ]
+        },
+        {
+          "heading": "Kimyoviy element tushunchasi",
+          "content": "Yadro zaryadi (protonlar soni) bir xil bo'lgan atomlar turi kimyoviy element deyiladi. Masalan, barcha uglerod atomlarining yadro zaryadi +6 ga teng.",
+          "keyPoints": [
+            "Hozirda 118 ta kimyoviy element ma'lum",
+            "Har bir element o'z nomi va kimyoviy belgisiga ega"
+          ]
+        }
+      ],
+      "summary": "Atom musbat yadro va uning atrofidagi manfiy elektronlardan tuzilgan elektroneytral zarracha bo'lib, elementning kimyoviy birligidir."
+    },
+    "model3D": {
+      "type": "atom-basic",
+      "title": "Atomning planetar 3D modeli",
+      "description": "Markaziy musbat yadro va uchta orbital tekislikda harakatlanuvchi manfiy elektronlar.",
+      "components": [
+        { "id": "nucleus", "name": "Musbat yadro", "color": "#EF4444", "description": "Atomning massasini jamlovchi markaziy qism." },
+        { "id": "electrons", "name": "Elektronlar", "color": "#38BDF8", "description": "Yadro atrofida orbitalar bo'ylab uchuvchi manfiy zarrachalar." },
+        { "id": "orbits", "name": "Elektron orbitalar", "color": "#94A3B8", "description": "Elektronlar harakatlanadigan fazoviy yo'laklar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Yunoncha «atomos» so'zi qanday ma'noni anglatadi?",
+        "options": ["Ko'rinadigan", "Bo'linmas", "Eng og'ir", "Suyuq"],
+        "correctAnswer": 1,
+        "explanation": "Demokrit eng kichik bo'linmas zarrachani «atomos» deb atagan."
+      },
+      {
+        "question": "Atomning markazida qanday zaryadli yadro joylashgan?",
+        "options": ["Manfiy", "Musbat", "Zaryadsiz", "O'zgaruvchan"],
+        "correctAnswer": 1,
+        "explanation": "Yadro musbat zaryadli protonlar hisobiga musbat zaryadga ega."
+      },
+      {
+        "question": "Nima uchun butun atom elektroneytral (zaryadsiz) hisoblanadi?",
+        "options": ["Yadrosi yo'qligi uchun", "Musbat yadro zaryadi manfiy elektronlar soniga teng bo'lgani uchun", "Faqat neytronlardan tuzilgani uchun", "Elektronlar harakatsizligi uchun"],
+        "correctAnswer": 1,
+        "explanation": "Musbat va manfiy zaryadlar bir-birini muvozanatlashtiradi."
+      },
+      {
+        "question": "Yadro zaryadi bir xil bo'lgan atomlar turi nima deyiladi?",
+        "options": ["Molekula", "Kimyoviy element", "Aralashma", "Kristall"],
+        "correctAnswer": 1,
+        "explanation": "Bir xil yadro zaryadiga ega atomlar muayyan kimyoviy elementni tashkil etadi."
+      },
+      {
+        "question": "Kimyoviy reaksiyalar davomida atomlar bilan nima sodir bo'ladi?",
+        "options": ["Yo'qolib ketadi", "Qayta guruhlanib yangi molekulalar hosil qiladi", "Boshqa element atomiga aylanadi", "Erib ketadi"],
+        "correctAnswer": 1,
+        "explanation": "Oddiy kimyoviy reaksiyalarda atomlar o'zgarmaydi, faqat ular orasidagi bog'lar qayta tuziladi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-7-2",
+    "subject": "kimyo",
+    "grade": 7,
+    "title": "Molekula va moddaning tarkibi",
+    "introduction": "Molekula — moddaning kimyoviy xossalarini saqlovchi eng kichik zarrachasi bo'lib, o'zaro bog'langan ikki yoki undan ortiq atomlardan tashkil topadi.",
+    "objectives": [
+      "Oddiy va murakkab moddalar molekulalarini farqlash",
+      "Kimyoviy formula, indeks va koeffitsiyent ma'nosini bilish",
+      "Nisbiy molekulyar massa (Mr) ni hisoblash"
+    ],
+    "keyTerms": [
+      { "term": "Molekula", "definition": "Kimyoviy bog'lar bilan birikkan atomlar guruhi." },
+      { "term": "Indeks", "definition": "Element belgisining o'ng pastki qismidagi atomlar sonini ko'rsatuvchi raqam." },
+      { "term": "Koeffitsiyent", "definition": "Formula oldida turib molekulalar sonini bildiruvchi son." }
+    ],
+    "wikipediaQuery": { "uz": "Molekula", "en": "Molecule" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Oddiy va murakkab moddalar",
+          "content": "Bir xil element atomlaridan tuzilgan moddalar oddiy modda deyiladi (masalan, kislorod O₂, ozon O₃, vodorod H₂). Har xil element atomlaridan tuzilgan moddalar esa murakkab modda (kimyoviy birikma) deyiladi (CO₂, H₂O, NaCl).",
+          "keyPoints": [
+            "Oddiy modda bitta elementdan, murakkab modda esa kamida ikki elementdan tuziladi",
+            "Kislorod (O₂) va ozon (O₃) bitta elementning ikki xil oddiy moddasidir"
+          ]
+        },
+        {
+          "heading": "Kimyoviy formulalarni o'qish",
+          "content": "Masalan, 3H₂SO₄ yozuvi 3 ta sulfat kislota molekulasini bildiradi. Har bir molekulada 2 ta vodorod (H), 1 ta oltingugurt (S) va 4 ta kislorod (O) atomi bor.",
+          "keyPoints": [
+            "Indeks 1 bo'lganda yozilmaydi",
+            "Koeffitsiyent butun formulaga tegishli"
+          ]
+        },
+        {
+          "heading": "Nisbiy molekulyar massa (Mr)",
+          "content": "Molekulaning nisbiy massasi (Mr) tarkibidagi barcha atomlarning nisbiy atom massalari (Ar) yig'indisiga teng. Masalan, CO₂ uchun: Mr(CO₂) = 12 + 2×16 = 44.",
+          "keyPoints": [
+            "Mr o'lchov birligiga ega emas",
+            "Tarkibiy elementlarning massa ulushini Mr yordamida topish mumkin"
+          ]
+        }
+      ],
+      "summary": "Molekulalar atomlardan kimyoviy formulalar bo'yicha birikib, oddiy va murakkab moddalarni hosil qiladi."
+    },
+    "model3D": {
+      "type": "molecule-basic",
+      "title": "Oddiy va murakkab molekulalar 3D modeli",
+      "description": "Kislorod (O₂), karbonat angidrid (CO₂) va metan (CH₄) molekulalarining fazoviy shar-sterjen modellari.",
+      "components": [
+        { "id": "carbon", "name": "Uglerod atomi (C)", "color": "#334155", "description": "Markaziy to'rt valentli atom (Ar = 12)." },
+        { "id": "oxygen", "name": "Kislorod atomlari (O)", "color": "#EF4444", "description": "O₂ va CO₂ tarkibidagi ikki valentli atomlar (Ar = 16)." },
+        { "id": "hydrogen", "name": "Vodorod atomlari (H)", "color": "#F8FAFC", "description": "Eng yengil bir valentli atomlar (Ar = 1)." },
+        { "id": "bonds", "name": "Kimyoviy bog'lar", "color": "#94A3B8", "description": "Atomlarni molekulaga birlashtiruvchi kuchlar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Quyidagilardan qaysi biri murakkab modda hisoblanadi?",
+        "options": ["O₂ (Kislorod)", "N₂ (Azot)", "CO₂ (Karbonat angidrid)", "O₃ (Ozon)"],
+        "correctAnswer": 2,
+        "explanation": "CO₂ ikki xil element (uglerod va kislorod) atomlaridan tuzilgan."
+      },
+      {
+        "question": "5H₂O yozuvida jami nechta vodorod (H) atomi bor?",
+        "options": ["2 ta", "5 ta", "10 ta", "7 ta"],
+        "correctAnswer": 2,
+        "explanation": "Koeffitsiyent 5 ni indeks 2 ga ko'paytiramiz: 5 × 2 = 10 ta H atomi."
+      },
+      {
+        "question": "Karbonat angidrid (CO₂) ning nisbiy molekulyar massasi (Mr) nechaga teng? (Ar(C)=12, Ar(O)=16)",
+        "options": ["28", "32", "44", "60"],
+        "correctAnswer": 2,
+        "explanation": "Mr(CO₂) = 12 + 16 × 2 = 44."
+      },
+      {
+        "question": "Molekula tarkibidagi atomlar sonini ko'rsatuvchi kichik raqam qanday ataladi?",
+        "options": ["Koeffitsiyent", "Indeks", "Valentlik", "Zaryad"],
+        "correctAnswer": 1,
+        "explanation": "Element belgisining o'ng pastiga yoziladigan raqam indeks deyiladi."
+      },
+      {
+        "question": "Oddiy moddaga misol toping:",
+        "options": ["Suv (H₂O)", "Osh tuzi (NaCl)", "Ozon (O₃)", "Metan (CH₄)"],
+        "correctAnswer": 2,
+        "explanation": "Ozon faqat kislorod atomlaridan tashkil topgan oddiy moddadir."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-7-3",
+    "subject": "kimyo",
+    "grade": 7,
+    "title": "Kimyoviy elementlar va ularning belgilari",
+    "introduction": "Shved olimi Yens Berselius taklif etgan xalqaro kimyoviy belgilar tizimi butun dunyo kimyogarlariga bir tilda — lotincha ramzlar tilida muloqot qilish imkonini berdi.",
+    "objectives": [
+      "Asosiy kimyoviy elementlarning (H, O, C, N, Fe, Cu, Na, Cl, Ca) belgilarini bilish",
+      "Nisbiy atom massa (Ar) tushunchasini o'zlashtirish",
+      "Metall va nometall elementlarni farqlash"
+    ],
+    "keyTerms": [
+      { "term": "Kimyoviy belgi", "definition": "Element lotincha nomining birinchi yoki dastlabki ikki harfidan tuzilgan ramz." },
+      { "term": "Nisbiy atom massa (Ar)", "definition": "Element atomi massasining uglerod atomi massasining 1/12 qismidan necha marta kattaligini ko'rsatuvchi son." },
+      { "term": "Valentlik", "definition": "Element atomining boshqa element atomlarini biriktirib olish qobiliyati." }
+    ],
+    "wikipediaQuery": { "uz": "Kimyoviy element", "en": "Chemical element" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Kimyoviy belgilarning kelib chiqishi",
+          "content": "1814-yilda Y. Berselius elementlarni lotincha nomining bosh harfi bilan belgilashni taklif qildi: Hydrogenium — H (vodorod), Oxygenium — O (kislorod), Carboneum — C (uglerod), Ferrum — Fe (temir), Aurum — Au (oltin).",
+          "keyPoints": [
+            "Birinchi harf doimo bosh harf, ikkinchisi esa kichik harf bilan yoziladi",
+            "Kimyoviy belgi ham elementni, ham uning bitta atomini bildiradi"
+          ]
+        },
+        {
+          "heading": "Nisbiy atom massa (Ar)",
+          "content": "Atomlar massasi juda kichik (10⁻²⁴ g) bo'lgani uchun hisoblashlarda nisbiy atom massa (Ar) ishlatiladi. Masalan: Ar(H) = 1, Ar(C) = 12, Ar(N) = 14, Ar(O) = 16, Ar(Fe) = 56.",
+          "keyPoints": [
+            "Etalon sifatida uglerod-12 atomi massasining 1/12 qismi (1 u.b.) olingan",
+            "Eng yengil element — Vodorod (H)"
+          ]
+        },
+        {
+          "heading": "Elementlarning tarqalishi",
+          "content": "Yer qobig'ida eng ko'p tarqalgan element — kislorod (~47%) va kremniy (~28%), metallar orasida esa alyuminiy (~8%) hamda temir (~5%) yetakchilik qiladi. Koinotda esa vodorod va geliy ustunlik qiladi.",
+          "keyPoints": [
+            "Tirik organizmlar asosini C, H, O, N elementlari tashkil etadi",
+            "Davriy tizim elementlarni tizimli o'rganish imkonini beradi"
+          ]
+        }
+      ],
+      "summary": "Lotincha kimyoviy belgilar va nisbiy atom massalar kimyoviy formulalar tuzish va hisoblashlarning xalqaro alifbosidir."
+    },
+    "model3D": {
+      "type": "chemical-elements",
+      "title": "Asosiy kimyoviy elementlar 3D plitkalari",
+      "description": "H, C, N, O, Na, Fe elementlarining atom massasi va modeli tushirilgan interaktiv 3D element bloklari.",
+      "components": [
+        { "id": "el-h", "name": "H — Vodorod (Ar = 1)", "color": "#F8FAFC", "description": "Koinotdagi eng keng tarqalgan eng yengil element." },
+        { "id": "el-c", "name": "C — Uglerod (Ar = 12)", "color": "#334155", "description": "Barcha organik hayot asosini tashkil etuvchi element." },
+        { "id": "el-o", "name": "O — Kislorod (Ar = 16)", "color": "#EF4444", "description": "Nafas olish va yonishni ta'minlovchi Yer qobig'i yetakchisi." },
+        { "id": "el-fe", "name": "Fe — Temir (Ar = 56)", "color": "#F59E0B", "description": "Muhim metall va qondagi gemoglobin tarkibiy qismi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Temir elementining xalqaro kimyoviy belgisi qaysi?",
+        "options": ["Te", "Fe", "Au", "Cu"],
+        "correctAnswer": 1,
+        "explanation": "Temirning lotincha nomi Ferrum bo'lgani uchun Fe deb belgilanadi."
+      },
+      {
+        "question": "Xalqaro kimyoviy belgilar tizimini qaysi olim taklif qilgan?",
+        "options": ["D. Mendeleyev", "Y. Berselius", "M. Lomonosov", "A. Lavuazye"],
+        "correctAnswer": 1,
+        "explanation": "Shved kimyogari Yens Yakob Berselius 1814-yilda zamonaviy belgilarni kiritgan."
+      },
+      {
+        "question": "Oltin (Aurum) va Mis (Cuprum) elementlarining belgilarini toping:",
+        "options": ["Ol va Mi", "Au va Cu", "Ag va Co", "Al va Ca"],
+        "correctAnswer": 1,
+        "explanation": "Aurum — Au, Cuprum — Cu."
+      },
+      {
+        "question": "Yer qobig'ida massa jihatidan eng ko'p tarqalgan element qaysi?",
+        "options": ["Temir", "Kislorod", "Oltin", "Vodorod"],
+        "correctAnswer": 1,
+        "explanation": "Yer qobig'ining qariyb 47 foizini kislorod tashkil etadi."
+      },
+      {
+        "question": "Nisbiy atom massa (Ar) uchun qaysi element atomi etalon qilib olingan?",
+        "options": ["Vodorod", "Uglerod-12", "Kislorod-16", "Azot-14"],
+        "correctAnswer": 1,
+        "explanation": "1961-yildan beri uglerod-12 izotopi massasining 1/12 qismi atom massa birligi hisoblanadi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-7-4",
+    "subject": "kimyo",
+    "grade": 7,
+    "title": "Suv molekulasi (H₂O) tuzilishi",
+    "introduction": "Suv (H₂O) — Yer yuzidagi eng noyob va hayot uchun zarur modda. Uning burchakli shakli va qutbliligi suvga ajoyib erituvchanlik va anomaliya xususiyatlarini beradi.",
+    "objectives": [
+      "Suv molekulasining tarkibi (2 ta H, 1 ta O) va 104,5° burchakli shaklini bilish",
+      "Suvning qutbli molekula ekanligini tushunish",
+      "Suvning tabiat va tirik organizmlardagi ahamiyatini izohlash"
+    ],
+    "keyTerms": [
+      { "term": "H₂O formulasi", "definition": "Ikkita vodorod va bitta kislorod atomidan iborat suv molekulasi." },
+      { "term": "104,5° burchak", "definition": "H–O–H bog'lari orasidagi burchakli fazoviy tuzilish." },
+      { "term": "Qutbli molekula", "definition": "Bir tomoni qisman manfiy (O), ikkinchi tomoni qisman musbat (H) zaryadli dipol." }
+    ],
+    "wikipediaQuery": { "uz": "Suv", "en": "Water" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Suv molekulasining fazoviy tuzilishi",
+          "content": "Suv molekulasi to'g'ri chiziqli emas, balki burchakli tuzilishga ega: markazda kislorod atomi, undan 104,5° burchak ostida ikkita vodorod atomi joylashgan. Kislorod elektronlarni o'ziga kuchliroq tortgani uchun kislorod tomonida manfiy (δ⁻), vodorodlarda esa musbat (δ⁺) qutb hosil bo'ladi.",
+          "keyPoints": [
+            "Nisbiy molekulyar massasi Mr(H₂O) = 18",
+            "Massa tarkibi: 11,1% vodorod va 88,9% kislorod"
+          ]
+        },
+        {
+          "heading": "Vodorod bog'lari va suvning noyob xossalari",
+          "content": "Bir suv molekulasining musbat vodorodi qo'shni molekulaning manfiy kislorodiga tortilib, vodorod bog'ini hosil qiladi. Shu tufayli suv boshqa shunga o'xshash gazlardan (H₂S) farqli o'laroq xona haroratida suyuq holda bo'ladi va muzlaganda kengayadi.",
+          "keyPoints": [
+            "Muzning zichligi suyuq suvnikidan kichik bo'lgani uchun suv yuzasida suzadi",
+            "Bu qishda ko'l va daryolardagi baliqlarning tirik qolishini ta'minlaydi"
+          ]
+        },
+        {
+          "heading": "Universal erituvchi",
+          "content": "Qutbli tuzilishi tufayli suv ko'plab tuzlar, kislotalar va shakarni a'lo darajada eritadi. Odam tanasining ~65–70% i suvdan iborat.",
+          "keyPoints": [
+            "Qutbsiz yog'lar va benzin suvda erimaydi",
+            "Toza ichimlik suvini tejash global ekologik vazifadir"
+          ]
+        }
+      ],
+      "summary": "104,5° burchakli qutbli H₂O molekulalari vodorod bog'lari tufayli suvga hayotbaxsh fizik va erituvchanlik xossalarini beradi."
+    },
+    "model3D": {
+      "type": "water-molecule",
+      "title": "Suv molekulasi (H₂O) 3D modeli",
+      "description": "Markaziy qizil kislorod (δ⁻) va 104,5° burchak ostidagi ikkita oq vodorod (δ⁺) atomlari hamda vodorod bog'lari.",
+      "components": [
+        { "id": "oxygen", "name": "Kislorod atomi (O, δ⁻)", "color": "#EF4444", "description": "Elektronlarni o'ziga tortuvchi qisman manfiy markaz." },
+        { "id": "hydrogen", "name": "Vodorod atomlari (2×H, δ⁺)", "color": "#F8FAFC", "description": "104,5° burchak ostida birikkan qisman musbat atomlar." },
+        { "id": "covalent", "name": "Qutbli kovalent bog'lar", "color": "#38BDF8", "description": "O va H atomlarini mustahkam ushlab turuvchi bog'lar." },
+        { "id": "h-bond", "name": "Vodorod bog'i ko'prigi", "color": "#FACC15", "description": "Qo'shni H₂O molekulalari orasidagi tortishish." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Suv molekulasidagi H–O–H bog'lari orasidagi burchak taxminan nechaga teng?",
+        "options": ["180°", "90°", "104,5°", "60°"],
+        "correctAnswer": 2,
+        "explanation": "Kisloroddagi erkin elektron juftlari tufayli suv molekulasi 104,5° burchakli shaklga ega."
+      },
+      {
+        "question": "Suvning nisbiy molekulyar massasi (Mr) nechaga teng? (Ar(H)=1, Ar(O)=16)",
+        "options": ["17", "18", "20", "34"],
+        "correctAnswer": 1,
+        "explanation": "Mr(H₂O) = 2×1 + 16 = 18."
+      },
+      {
+        "question": "Nima uchun muz suv yuzasida suzadi?",
+        "options": ["Muz issiqroq", "Muzlaganda vodorod bog'lari bo'shliq hosil qilib zichlik kamayadi", "Muzda havo pufaklari bor", "Suv og'ir tuzli"],
+        "correctAnswer": 1,
+        "explanation": "Muz kristall panjarasida molekulalar siyrakroq joylashadi, shuning uchun zichligi ~0,92 g/sm³ bo'ladi."
+      },
+      {
+        "question": "Suv molekulasining qaysi tomoni qisman manfiy (δ⁻) zaryadga ega?",
+        "options": ["Vodorod tomoni", "Kislorod tomoni", "Ikkalasi ham", "Qutblari yo'q"],
+        "correctAnswer": 1,
+        "explanation": "Kislorod vodorodga nisbatan elektromanfiyroq bo'lgani uchun elektron zichlikni o'ziga tortadi."
+      },
+      {
+        "question": "Suv quyidagi qaysi moddani yaxshi eritadi?",
+        "options": ["O'simlik yog'i", "Osh tuzi (NaCl)", "Benzin", "Parafin"],
+        "correctAnswer": 1,
+        "explanation": "Qutbli suv molekulalari ionli va qutbli moddalarni (tuz, shakar) yaxshi eritadi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-7-5",
+    "subject": "kimyo",
+    "grade": 7,
+    "title": "Kimyoviy reaksiyalar va tenglamalar",
+    "introduction": "Kimyoviy reaksiya — dastlabki moddalarning (reagentlarning) yangi moddalarga (mahsulotlarga) aylanish jarayoni. M. Lomonosov va A. Lavuazye kashf etgan massa saqlanish qonuniga ko'ra reaksiyada atomlar soni o'zgarmaydi.",
+    "objectives": [
+      "Massa saqlanish qonunini tushunish",
+      "Kimyoviy tenglamalarni koeffitsiyentlar qo'yib tenglashtirish",
+      "Birikish, parchalanish, o'rin olish va almashinish reaksiyalarini farqlash"
+    ],
+    "keyTerms": [
+      { "term": "Massa saqlanish qonuni", "definition": "Reaksiyaga kirishgan moddalar massasi hosil bo'lgan moddalar massasiga teng." },
+      { "term": "Reagentlar", "definition": "Kimyoviy reaksiyaga kirishuvchi boshlang'ich moddalar." },
+      { "term": "Mahsulotlar", "definition": "Reaksiya natijasida hosil bo'ladigan yangi moddalar." }
+    ],
+    "wikipediaQuery": { "uz": "Kimyoviy tenglama", "en": "Chemical equation" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Massa saqlanish qonuni",
+          "content": "Yopiq idishda qancha gramm modda reaksiyaga kirishsa, reaksiya tugagach ham xuddi shuncha gramm mahsulot olinadi. Chunki atomlar yo'qdan bor bo'lmaydi va yo'qolib ketmaydi, faqat qayta birikadi.",
+          "keyPoints": [
+            "Tenglama chap va o'ng tomonidagi har bir element atomlari soni teng bo'lishi shart",
+            "Tenglashtirishda faqat koeffitsiyentlar qo'yiladi, indekslarni o'zgartirish mumkin emas!"
+          ]
+        },
+        {
+          "heading": "Tenglamalarni tenglashtirish",
+          "content": "Masalan, vodorod yonib suv hosil qilishi: H₂ + O₂ → H₂O. Chapda 2 ta kislorod, o'ngda 1 ta. O'ngga 2 koeffitsiyent qo'ysak: H₂ + O₂ → 2H₂O. Endi vodorod chapda 2, o'ngda 4 ta bo'ldi; chapdagi H₂ oldiga 2 qo'yamiz: 2H₂ + O₂ = 2H₂O.",
+          "keyPoints": [
+            "Avval metall yoki asosiy elementlar, keyin vodorod, oxirida kislorod tenglashtiriladi",
+            "Tenglashtirilgan yozuv «=» belgisi bilan yoziladi"
+          ]
+        },
+        {
+          "heading": "Reaksiyalarning 4 asosiy turi",
+          "content": "1) Birikish: A + B → AB (2H₂ + O₂ = 2H₂O). 2) Parchalanish: AB → A + B (2H₂O → 2H₂ + O₂). 3) O'rin olish: A + BC → AC + B (Zn + 2HCl = ZnCl₂ + H₂). 4) Almashinish: AB + CD → AD + CB.",
+          "keyPoints": [
+            "Birikishda bir nechta moddadan bitta murakkab modda olinadi",
+            "Almashinishda ikki murakkab modda tarkibiy qismlarini almashtiradi"
+          ]
+        }
+      ],
+      "summary": "Kimyoviy tenglamalar massa saqlanish qonuniga asoslanib, koeffitsiyentlar yordamida tenglashtiriladi."
+    },
+    "model3D": {
+      "type": "chemical-reactions",
+      "title": "Kimyoviy reaksiya (2H₂ + O₂ = 2H₂O) 3D modeli",
+      "description": "Vodorod va kislorod molekulalarining to'qnashib, eski bog'larni uzishi va 2 ta suv molekulasini hosil qilishi.",
+      "components": [
+        { "id": "reactant-h2", "name": "Reagent: 2H₂ molekulasi", "color": "#F8FAFC", "description": "Ikkita ikki atomli vodorod molekulasi." },
+        { "id": "reactant-o2", "name": "Reagent: O₂ molekulasi", "color": "#EF4444", "description": "Qo'sh bog'li kislorod molekulasi." },
+        { "id": "product-h2o", "name": "Mahsulot: 2H₂O molekulasi", "color": "#38BDF8", "description": "Atomlar saqlangan holda hosil bo'lgan ikkita suv molekulasi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "2H₂ + O₂ = 2H₂O tenglamasi kimyoviy reaksiyaning qaysi turiga kiradi?",
+        "options": ["Parchalanish", "Birikish", "O'rin olish", "Almashinish"],
+        "correctAnswer": 1,
+        "explanation": "Ikkita oddiy moddadan bitta murakkab modda hosil bo'lishi birikish reaksiyasidir."
+      },
+      {
+        "question": "Kimyoviy tenglamani tenglashtirishda nimani o'zgartirish mumkin EMAS?",
+        "options": ["Koeffitsiyentlarni", "Modda formulasi ichidagi indekslarni", "O'lchov birligini", "Tartibni"],
+        "correctAnswer": 1,
+        "explanation": "Indekslarni o'zgartirish boshqa modda formulasiga aylantirib yuboradi; faqat koeffitsiyent qo'yiladi."
+      },
+      {
+        "question": "4Fe + 3O₂ = 2Fe₂O₃ tenglamasidagi barcha koeffitsiyentlar yig'indisi nechaga teng?",
+        "options": ["7", "9", "5", "10"],
+        "correctAnswer": 1,
+        "explanation": "4 + 3 + 2 = 9."
+      },
+      {
+        "question": "Zn + 2HCl = ZnCl₂ + H₂↑ reaksiyasi qaysi turga mansub?",
+        "options": ["Birikish", "Parchalanish", "O'rin olish", "Almashinish"],
+        "correctAnswer": 2,
+        "explanation": "Oddiy modda (Zn) murakkab modda (HCl) tarkibidagi vodorod o'rnini egalladi."
+      },
+      {
+        "question": "Massa saqlanish qonuniga ko'ra reaksiya paytida nima o'zgarmas qoladi?",
+        "options": ["Rang", "Harorat", "Har bir element atomlarining umumiy soni va massasi", "Agregat holat"],
+        "correctAnswer": 2,
+        "explanation": "Reagentlar umumiy massasi mahsulotlar umumiy massasiga teng bo'ladi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-8-1",
+    "subject": "kimyo",
+    "grade": 8,
+    "title": "Atom tuzilishi: yadro va elektronlar",
+    "introduction": "Atom murakkab tuzilishga ega: uning markazidagi yadro musbat protonlar (p⁺) va zaryadsiz neytronlardan (n⁰) iborat, atrofida esa manfiy elektronlar (e⁻) harakatlanadi.",
+    "objectives": [
+      "Proton, neytron va elektronning zaryadi hamda massasini bilish",
+      "Element tartib raqami (Z) va massa soni (A) orqali zarrachalar sonini hisoblash",
+      "Izotoplar nima ekanligini tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Proton (p⁺)", "definition": "Yadrodagi +1 zaryadli va massasi ~1 u.b. bo'lgan zarracha." },
+      { "term": "Neytron (n⁰)", "definition": "Yadrodagi zaryadsiz (0) va massasi ~1 u.b. bo'lgan zarracha." },
+      { "term": "Izotoplar", "definition": "Protonlar soni bir xil, neytronlar soni turlicha bo'lgan bir element atomlari." }
+    ],
+    "wikipediaQuery": { "uz": "Atom tuzilishi", "en": "Atomic nucleus" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Subatom zarrachalar",
+          "content": "Atom uchta asosiy zarrachadan iborat: proton (zaryadi +1, massasi 1), neytron (zaryadi 0, massasi 1) va elektron (zaryadi -1, massasi protondan 1836 marta kichik). Proton va neytronlar yig'indisi nuklonlar deyiladi.",
+          "keyPoints": [
+            "Protonlar soni = Elektronlar soni = Tartib raqami (Z)",
+            "Atomning deyarli butun massasi yadroda to'plangan"
+          ]
+        },
+        {
+          "heading": "Massa soni va neytronlarni topish",
+          "content": "Massa soni (A) protonlar (Z) va neytronlar (N) yig'indisiga teng: A = Z + N. Demak, neytronlar sonini topish uchun nisbiy atom massadan tartib raqamini ayiramiz: N = A − Z. Masalan, Natriy (²³₁₁Na): 11 ta proton, 11 ta elektron, 23 − 11 = 12 ta neytron.",
+          "keyPoints": [
+            "Tartib raqami atomning kimyoviy tabiatini belgilaydi",
+            "Yadro zaryadi +Z ga teng"
+          ]
+        },
+        {
+          "heading": "Izotoplar",
+          "content": "Bir elementning yadro zaryadi bir xil, ammo neytronlar soni (va massasi) turlicha atomlari izotoplar deyiladi. Masalan, vodorodning 3 ta izotopi bor: protiy (¹H), deyteriy (²H), tritiy (³H). Xlor elementining ³⁵Cl (75%) va ³⁷Cl (25%) izotoplari tufayli uning o'rtacha Ar = 35,5 bo'ladi.",
+          "keyPoints": [
+            "Izotoplarning kimyoviy xossalari bir xil bo'ladi",
+            "Radioaktiv izotoplar tibbiyot va arxeologiyada qo'llaniladi"
+          ]
+        }
+      ],
+      "summary": "Atom yadrosi Z ta proton va A−Z ta neytrondan, qobig'i esa Z ta elektrondan tuzilgan; izotoplar neytronlar soni bilan farq qiladi."
+    },
+    "model3D": {
+      "type": "atomic-structure",
+      "title": "Uglerod-12 (¹²₆C) atom tuzilishi 3D modeli",
+      "description": "6 ta qizil proton va 6 ta kulrang neytrondan iborat markaziy yadro hamda 2 ta energetik pog'onadagi 6 ta elektron.",
+      "components": [
+        { "id": "protons", "name": "Protonlar (6 ta, +1)", "color": "#EF4444", "description": "Element tartib raqamini belgilovchi musbat nuklonlar." },
+        { "id": "neutrons", "name": "Neytronlar (6 ta, 0)", "color": "#94A3B8", "description": "Yadro barqarorligini ta'minlovchi zaryadsiz nuklonlar." },
+        { "id": "electrons", "name": "Elektronlar (6 ta, -1)", "color": "#38BDF8", "description": "Ichki (2) va tashqi (4) pog'onada aylanuvchi zarrachalar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Alyuminiy (²⁷₁₃Al) atomi yadrosida nechta neytron bor?",
+        "options": ["13 ta", "14 ta", "27 ta", "40 ta"],
+        "correctAnswer": 1,
+        "explanation": "N = A − Z = 27 − 13 = 14 ta neytron."
+      },
+      {
+        "question": "Elementning davriy jadvaldagi tartib raqami nimani bildiradi?",
+        "options": ["Neytronlar sonini", "Protonlar soni va yadro zaryadini", "Valentlikni", "Zichlikni"],
+        "correctAnswer": 1,
+        "explanation": "Tartib raqami (Z) protonlar soni va neytral atomdagi elektronlar soniga teng."
+      },
+      {
+        "question": "Protonlar soni bir xil, lekin neytronlar soni turlicha bo'lgan atomlar nima deyiladi?",
+        "options": ["Izomerlar", "Izotoplar", "Allotroplar", "Ionlar"],
+        "correctAnswer": 1,
+        "explanation": "Izotoplar bir elementning har xil massali turlaridir."
+      },
+      {
+        "question": "Atomdagi qaysi zarrachaning massasi eng kichik?",
+        "options": ["Proton", "Neytron", "Elektron", "Yadro"],
+        "correctAnswer": 2,
+        "explanation": "Elektron massasi protonnikidan ~1836 marta kichik."
+      },
+      {
+        "question": "Kislorod (¹⁶₈O) atomida jami nechta elektron bor?",
+        "options": ["16 ta", "8 ta", "24 ta", "6 ta"],
+        "correctAnswer": 1,
+        "explanation": "Kislorodning tartib raqami 8, demak elektronlari ham 8 ta."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-8-2",
+    "subject": "kimyo",
+    "grade": 8,
+    "title": "Elektron qobiqlar va energetik pog'onalar",
+    "introduction": "Elektronlar yadro atrofida tartibsiz emas, balki aniq energetik pog'onalar (qobiqlar) va s, p, d, f orbitallarda joylashadi. Tashqi qobiqdagi elektronlar atomning kimyoviy xossalarini belgilaydi.",
+    "objectives": [
+      "Energetik pog'onadagi maksimal elektronlar sonini (N = 2n²) hisoblash",
+      "s- va p-orbitallarning fazoviy shaklini bilish",
+      "Valent elektronlar va oktet qoidasini tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Energetik pog'ona", "definition": "Yadrodan ma'lum masofadagi o'xshash energiyali elektron qavati (n=1, 2, 3...)." },
+      { "term": "Orbital", "definition": "Elektron bo'lish ehtimoli eng katta (90%) bo'lgan fazo sohasi." },
+      { "term": "Valent elektronlar", "definition": "Kimyoviy bog' hosil qilishda qatnashuvchi tashqi qobiq elektronlari." }
+    ],
+    "wikipediaQuery": { "uz": "Elektron konfiguratsiya", "en": "Electron shell" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Energetik pog'onalar va 2n² qoidasi",
+          "content": "Atomdagi energetik pog'onalar soni element joylashgan davr raqamiga teng. n-pog'onadagi maksimal elektronlar soni N = 2n² formula bilan topiladi: 1-pog'onada 2 ta, 2-pog'onada 8 ta, 3-pog'onada 18 ta, 4-pog'onada 32 tagacha elektron sig'adi.",
+          "keyPoints": [
+            "Yadroga eng yaqin 1-pog'ona eng kam energiyaga ega",
+            "Tashqi pog'onada 8 tadan ortiq elektron bo'lmaydi (oktet)"
+          ]
+        },
+        {
+          "heading": "s, p, d orbitallar shakli",
+          "content": "1-pog'ona faqat 1 ta s-orbitaldan (sharsimon), 2-pog'ona 1 ta s- va 3 ta p-orbitaldan (gantel yoki sakkizsimon shakl: px, py, pz) iborat. Har bir orbitalda qarama-qarshi spinli ko'pi bilan 2 ta elektron joylashadi (Pauli prinsipi).",
+          "keyPoints": [
+            "s-pog'onachada max 2 ta elektron",
+            "p-pog'onachada 3 ta orbital va max 6 ta elektron bo'ladi"
+          ]
+        },
+        {
+          "heading": "Tashqi qobiq va kimyoviy faollik",
+          "content": "Tashqi qobig'i to'lgan elementlar (He — 2, Ne — 8, Ar — 8) inert (asl) gazlar bo'lib, reaksiyaga deyarli kirishmaydi. Metallarda tashqi qobiqda 1–3 ta, nometallarda esa 4–7 ta elektron bo'ladi.",
+          "keyPoints": [
+            "Natriy (2, 8, 1) bitta elektron berib oktetga erishadi",
+            "Xlor (2, 8, 7) bitta elektron olib tashqi qobig'ini 8 ga to'ldiradi"
+          ]
+        }
+      ],
+      "summary": "Elektronlar pog'onalar (2n²) va s, p, d orbitallar bo'ylab taqsimlanib, elementning davriy xossalarini belgilaydi."
+    },
+    "model3D": {
+      "type": "electron-shells",
+      "title": "Elektron qobiqlar va s/p-orbitallar 3D modeli",
+      "description": "3-davr elementi (Natriy/Magniy) misolida K (2), L (8), M (1–2) elektron qobiqlari va p-orbital shakllari.",
+      "components": [
+        { "id": "nucleus", "name": "Atom yadrosi", "color": "#EF4444", "description": "Musbat markaziy yadro." },
+        { "id": "shell-k", "name": "1-pog'ona (K: 2e⁻)", "color": "#22C55E", "description": "Ichki s-orbital qobig'i." },
+        { "id": "shell-l", "name": "2-pog'ona (L: 8e⁻)", "color": "#38BDF8", "description": "To'lgan s va p-orbitallar okteti." },
+        { "id": "shell-m", "name": "3-pog'ona (M: valent e⁻)", "color": "#FACC15", "description": "Kimyoviy reaksiyalarda qatnashuvchi tashqi elektronlar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "3-energetik pog'onada (n=3) maksimal nechta elektron joylasha oladi?",
+        "options": ["2 ta", "8 ta", "18 ta", "32 ta"],
+        "correctAnswer": 2,
+        "explanation": "N = 2n² = 2 × 3² = 18 ta."
+      },
+      {
+        "question": "p-orbitallarning fazoviy shakli qanday?",
+        "options": ["Sharsimon", "Gantel (sakkiz) shaklida", "Kubik", "Yassi uchburchak"],
+        "correctAnswer": 1,
+        "explanation": "s-orbital sharsimon, p-orbitallar esa uch o'q bo'ylab yo'nalgan gantel shaklidagi orbitallardir."
+      },
+      {
+        "question": "Bitta atom orbitalida ko'pi bilan nechta elektron bo'lishi mumkin?",
+        "options": ["1 ta", "2 ta", "6 ta", "8 ta"],
+        "correctAnswer": 1,
+        "explanation": "Pauli prinsipiga ko'ra bir orbitalda qarama-qarshi spinli 2 ta elektron bo'ladi."
+      },
+      {
+        "question": "Xlor atomi (Z=17) elektronlarining pog'onalar bo'yicha taqsimlanishi qaysi?",
+        "options": ["2, 8, 7", "2, 7, 8", "2, 8, 8", "2, 8, 1"],
+        "correctAnswer": 0,
+        "explanation": "17 ta elektron: 1-qobiqda 2, 2-qobiqda 8, 3-qobiqda 7 ta."
+      },
+      {
+        "question": "Element atomidagi energetik pog'onalar soni nimaga teng?",
+        "options": ["Guruh raqamiga", "Davr raqamiga", "Neytronlar soniga", "Valentlikka"],
+        "correctAnswer": 1,
+        "explanation": "Davr raqami atomdagi elektron qobiqlar sonini ko'rsatadi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-8-3",
+    "subject": "kimyo",
+    "grade": 8,
+    "title": "Kimyoviy elementlar davriy jadvali",
+    "introduction": "1869-yilda D.I. Mendeleyev kashf etgan Davriy qonun va Davriy jadval barcha kimyoviy elementlarni yadro zaryadi ortib borishi tartibida yagona tizimga birlashtirdi.",
+    "objectives": [
+      "Davriy jadvaldagi davrlar (gorizontal) va guruhlar (vertikal) tuzilishini bilish",
+      "Davr va guruh bo'ylab metallik hamda nometallik xossalarning o'zgarishini tushunish",
+      "Elementning jadvaldagi o'rniga qarab xossasini bashorat qilish"
+    ],
+    "keyTerms": [
+      { "term": "Davr", "definition": "Ishqoriy metalldan boshlanib inert gaz bilan tugaydigan gorizontal qator." },
+      { "term": "Guruh", "definition": "Tashqi pog'onasida o'xshash elektronlar soniga ega vertikal ustun." },
+      { "term": "Elektromanfiylik", "definition": "Atomning kimyoviy bog'da elektronlarni o'ziga tortish qobiliyati." }
+    ],
+    "wikipediaQuery": { "uz": "Kimyoviy elementlar davriy sistemasi", "en": "Periodic table" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Davriy qonunning zamonaviy ta'rifi",
+          "content": "Kimyoviy elementlar va ular hosil qilgan birikmalarning xossalari element atomlari yadro zaryadining (tartib raqamining) ortib borishiga davriy ravishda bog'liq. Jadvalda 7 ta davr va 18 ta ustun (8 ta asosiy va qo'shimcha guruh) mavjud.",
+          "keyPoints": [
+            "1, 2, 3-davrlar kichik davrlar; 4–7-davrlar katta davrlardir",
+            "Asosiy guruh raqami tashqi qobiqdagi valent elektronlar soniga teng"
+          ]
+        },
+        {
+          "heading": "Davr bo'ylab xossalar o'zgarishi",
+          "content": "Davrda chapdan o'ngga qarab yadro zaryadi ortadi, elektronlar yadroga kuchliroq tortilgani uchun atom radiusi kichrayadi. Natijada metallik xossa kamayib, nometallik xossa va elektromanfiylik kuchayadi.",
+          "keyPoints": [
+            "Masalan, 3-davrda Na (kuchli metall) → Al (amfoter) → Cl (kuchli nometall)",
+            "Ftor (F) — eng yuqori elektromanfiylikka ega element"
+          ]
+        },
+        {
+          "heading": "Guruh bo'ylab xossalar o'zgarishi",
+          "content": "Asosiy guruhlarda yuqoridan pastga qarab energetik pog'onalar soni va atom radiusi kattalashadi. Shu sababli tashqi elektronni berish osonlashadi: metallik xossa kuchayadi (Li → Na → K → Cs), nometallik esa susayadi (F → Cl → Br → I).",
+          "keyPoints": [
+            "I-A guruh — ishqoriy metallar, VII-A guruh — galogenlardir",
+            "VIII-A guruh — kimyoviy inert asl gazlar"
+          ]
+        }
+      ],
+      "summary": "Davriy jadvalda atom radiusi va metallik xossa yuqoridan pastga va o'ngdan chapga ortadi, elektromanfiylik va nometallik esa chapdan o'ngga va pastdan yuqoriga kuchayadi."
+    },
+    "model3D": {
+      "type": "periodic-table",
+      "title": "Davriy jadval 3D bloklari modeli",
+      "description": "s-, p-, d-blok elementlari, metallar, yarimmetallar va nometallarning balandligi atom radiusini aks ettiruvchi 3D davriy jadvali.",
+      "components": [
+        { "id": "s-block", "name": "s-blok (Ishqoriy va ishqoriy-yer)", "color": "#EF4444", "description": "Faol metallar (I-A va II-A guruhlar)." },
+        { "id": "d-block", "name": "d-blok (O'tish metallari)", "color": "#F59E0B", "description": "Temir, mis, oltin kabi konstruksion va rangli metallar." },
+        { "id": "p-nonmetal", "name": "p-blok (Nometallar)", "color": "#22C55E", "description": "C, N, O, F, Cl kabi nometallar." },
+        { "id": "noble", "name": "Inert gazlar (VIII-A)", "color": "#8B5CF6", "description": "Tashqi qobig'i to'lgan He, Ne, Ar gazlari." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Davr bo'ylab chapdan o'ngga o'tgan sari atom radiusi qanday o'zgaradi?",
+        "options": ["Kattalashadi", "Kichrayadi", "O'zgarmaydi", "Avval ortib keyin kamayadi"],
+        "correctAnswer": 1,
+        "explanation": "Pog'onalar soni o'zgarmasdan yadro zaryadi ortgani uchun elektronlar yadroga yaqinroq tortiladi."
+      },
+      {
+        "question": "Davriy jadvaldagi eng kuchli elektromanfiy element qaysi?",
+        "options": ["Kislorod (O)", "Ftor (F)", "Seziy (Cs)", "Uglerod (C)"],
+        "correctAnswer": 1,
+        "explanation": "Ftor (F) barcha elementlar ichida eng yuqori elektromanfiylikka (4,0) ega."
+      },
+      {
+        "question": "Asosiy guruhlarda yuqoridan pastga qarab metallik xossa qanday o'zgaradi?",
+        "options": ["Kuchayadi", "Kuchsizlanadi", "Yo'qoladi", "O'zgarmaydi"],
+        "correctAnswer": 0,
+        "explanation": "Atom radiusi ortishi bilan tashqi elektronni uzib olish osonlashadi va metallik kuchayadi."
+      },
+      {
+        "question": "VII-A guruh elementlari (F, Cl, Br, I) qanday umumiy nom bilan ataladi?",
+        "options": ["Ishqoriy metallar", "Galogenlar", "Xalkogenlar", "Inert gazlar"],
+        "correctAnswer": 1,
+        "explanation": "VII-A guruh nometallari «tuz hosil qiluvchilar» — galogenlar deyiladi."
+      },
+      {
+        "question": "Davriy qonunni 1869-yilda kim kashf etgan?",
+        "options": ["A. Butlerov", "D.I. Mendeleyev", "M. Faradey", "N. Bor"],
+        "correctAnswer": 1,
+        "explanation": "Dmitriy Ivanovich Mendeleyev 1869-yilda Davriy qonunni yaratgan."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-8-4",
+    "subject": "kimyo",
+    "grade": 8,
+    "title": "Kimyoviy bog'lanish turlari",
+    "introduction": "Atomlar barqaror 8 elektronli (oktet) qobiqqa erishish uchun elektron almashadi yoki umumlashtiradi. Shu tariqa kovalent, ion va metall bog'lanishlar yuzaga keladi.",
+    "objectives": [
+      "Qutbsiz va qutbli kovalent bog'lanishni farqlash",
+      "Ion bog'lanish qanday hosil bo'lishini (NaCl misolida) tushunish",
+      "Metall bog'lanish xususiyatlarini bilish"
+    ],
+    "keyTerms": [
+      { "term": "Kovalent bog'", "definition": "Umumiy elektron juftlar hisobiga hosil bo'ladigan bog'lanish." },
+      { "term": "Ion bog'", "definition": "Qarama-qarshi zaryadli kation (+) va anion (−) larning elektrostatik tortishishi." },
+      { "term": "Metall bog'", "definition": "Metall kationlari va umumlashgan erkin elektronlar gazi orasidagi bog'." }
+    ],
+    "wikipediaQuery": { "uz": "Kimyoviy bogʻlanish", "en": "Chemical bond" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Kovalent qutbsiz va qutbli bog'lanish",
+          "content": "Bir xil nometall atomlari (H₂, Cl₂, N₂) elektron juftni teng bo'lishganda kovalent qutbsiz bog' hosil bo'ladi. Turli nometall atomlari (HCl, H₂O, NH₃) birikkanda elektron juft elektromanfiyligi kattaroq atomga siljiydi — bu kovalent qutbli bog'dir.",
+          "keyPoints": [
+            "N₂ molekulasida uch karrali bog' (N≡N) mavjud",
+            "Kovalent bog' nometallar orasida hosil bo'ladi"
+          ]
+        },
+        {
+          "heading": "Ion bog'lanish",
+          "content": "Kuchli metall (Na) va kuchli nometall (Cl) uchrashganda elektron to'liq ko'chadi: Na bitta elektronini berib Na⁺ kationiga, Cl esa uni olib Cl⁻ anioniga aylanadi. Qarama-qarshi zaryadlar tortishib ion bog'ni hosil qiladi.",
+          "keyPoints": [
+            "Ion bog' elektromanfiyliklar farqi katta bo'lganda (>1,7) hosil bo'ladi",
+            "Tuzlar, ishqorlar va asosiy oksidlarda ion bog'lanish bor"
+          ]
+        },
+        {
+          "heading": "Metall bog'lanish",
+          "content": "Metallarda valent elektronlar atomlardan oson ajralib, butun kristall bo'ylab erkin harakatlanadi («elektron gazi»). Shu sababli metallar bolg'alanuvchan, yaltiroq hamda elektr va issiqlikni yaxshi o'tkazadi.",
+          "keyPoints": [
+            "Metall bog' sof metallar va qotishmalarga xos",
+            "Erkin elektronlar elektr tokini tashiydi"
+          ]
+        }
+      ],
+      "summary": "Kimyoviy bog'lanish atomlar orasida elektronlarning umumlashishi (kovalent), ko'chishi (ion) yoki erkin elektron gazi (metall) hisobiga yuzaga keladi."
+    },
+    "model3D": {
+      "type": "chemical-bonds",
+      "title": "Kovalent va ion bog'lanish 3D modeli",
+      "description": "Chapda H₂ / HCl dagi umumlashgan kovalent elektron buluti, o'ngda Na⁺ va Cl⁻ ionlarining elektrostatik bog'lanishi.",
+      "components": [
+        { "id": "covalent-cloud", "name": "Kovalent elektron juft", "color": "#38BDF8", "description": "Ikki nometall atomi orasida umumlashtirilgan elektronlar." },
+        { "id": "cation", "name": "Kation (Na⁺)", "color": "#8B5CF6", "description": "Elektron bergan musbat zaryadli metall ioni." },
+        { "id": "anion", "name": "Anion (Cl⁻)", "color": "#22C55E", "description": "Elektron biriktirib olgan manfiy nometall ioni." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Qaysi modda tarkibida ion bog'lanish mavjud?",
+        "options": ["H₂", "CH₄", "KCl (Kaliy xlorid)", "CO₂"],
+        "correctAnswer": 2,
+        "explanation": "Kaliy (kuchli metall) va Xlor (kuchli nometall) orasida elektron ko'chib ion bog' hosil bo'ladi."
+      },
+      {
+        "question": "Cl₂ molekulasidagi kimyoviy bog'lanish turini aniqlang:",
+        "options": ["Ion", "Kovalent qutbsiz", "Kovalent qutbli", "Metall"],
+        "correctAnswer": 1,
+        "explanation": "Bir xil nometall atomlari orasida elektron juft simmetrik joylashadi (qutbsiz)."
+      },
+      {
+        "question": "HCl molekulasida qanday kimyoviy bog' mavjud?",
+        "options": ["Kovalent qutbli", "Kovalent qutbsiz", "Ion", "Metall"],
+        "correctAnswer": 0,
+        "explanation": "H va Cl har xil nometallar bo'lib, elektron juft Cl tomonga siljiydi."
+      },
+      {
+        "question": "Metallarning elektr tokini yaxshi o'tkazishi qaysi bog'lanish bilan bog'liq?",
+        "options": ["Ion bog'", "Vodorod bog'", "Metall bog'dagi erkin elektronlar", "Qutbli bog'"],
+        "correctAnswer": 2,
+        "explanation": "Metall panjarasidagi erkin harakatlanuvchi elektronlar tok tashiydi."
+      },
+      {
+        "question": "Musbat zaryadli ion qanday nomlanadi?",
+        "options": ["Anion", "Kation", "Proton", "Izotop"],
+        "correctAnswer": 1,
+        "explanation": "Elektron yo'qotgan atom musbat zaryadli kationga aylanadi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-8-5",
+    "subject": "kimyo",
+    "grade": 8,
+    "title": "Kristall panjaralar turlari",
+    "introduction": "Qattiq moddalarning qattiqligi, erish harorati va mo'rtligi ularning kristall panjara tugunlarida qanday zarrachalar (ionlar, atomlar, molekulalar) joylashganiga bog'liq.",
+    "objectives": [
+      "Ion, atom, molekulyar va metall kristall panjaralarni farqlash",
+      "Kristall panjara turi bilan modda xossalari orasidagi bog'liqlikni tushunish",
+      "Olmos va grafit panjaralarini taqqoslash"
+    ],
+    "keyTerms": [
+      { "term": "Ion panjara", "definition": "Tugunlarida navbatlashgan kation va anionlar joylashgan qattiq va qiyin eriydigan panjara (NaCl)." },
+      { "term": "Atom panjara", "definition": "Atomlar mustahkam kovalent bog'lar bilan bog'langan o'ta qattiq panjara (olmos, SiO₂)." },
+      { "term": "Molekulyar panjara", "definition": "Tugunlarida molekulalar bo'lgan, oson eriydigan va uchuvchan panjara (muz, yod, quruq muz)." }
+    ],
+    "wikipediaQuery": { "uz": "Kristall panjara", "en": "Crystal structure" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Ion va metall kristall panjaralar",
+          "content": "Osh tuzi (NaCl) ion panjarasida har bir Na⁺ ioni 6 ta Cl⁻ ioni bilan o'ralgan. Ion moddalar yuqori haroratda eriydi, qattiq lekin mo'rt, eritmasi esa tok o'tkazadi. Metall panjarada esa kationlar orasida erkin elektronlar harakatlanadi.",
+          "keyPoints": [
+            "NaCl 801 °C da eriydi",
+            "Ion kristallariga bolg'a bilan urilsa maydalanib sinadi"
+          ]
+        },
+        {
+          "heading": "Atom kristall panjara",
+          "content": "Olmos, kremniy (Si) va kvars (SiO₂) atom kristall panjaraga ega. Tugunlardagi atomlar o'ta mustahkam kovalent bog'lar bilan tutashgan. Shuning uchun ular tabiatdagi eng qattiq va eng qiyin suyuqlanuvchi moddalardir.",
+          "keyPoints": [
+            "Olmosning erish harorati 3500 °C dan yuqori",
+            "Suvda ham, organik erituvchilarda ham erimaydi"
+          ]
+        },
+        {
+          "heading": "Molekulyar kristall panjara",
+          "content": "Muz (H₂O), yod (I₂), oltingugurt (S₈) va quruq muz (CO₂) tugunlarida tayyor molekulalar turadi. Molekulalar orasidagi tortishish kuchsiz bo'lgani uchun bunday moddalar past haroratda eriydi, uchuvchan va ko'pincha hidli bo'ladi.",
+          "keyPoints": [
+            "Yod va naftalin qizdirilganda suyuqlanmasdan to'g'ridan-to'g'ri bug'lanadi (sublimatsiya)",
+            "Organik moddalarning ko'pchiligi molekulyar panjarali"
+          ]
+        }
+      ],
+      "summary": "Kristall panjara turi (ion, atom, molekulyar, metall) qattiq moddaning qattiqligi, erish nuqtasi va elektr o'tkazuvchanligini oldindan aytib beradi."
+    },
+    "model3D": {
+      "type": "crystal-lattices",
+      "title": "NaCl Ion kristall panjarasi 3D modeli",
+      "description": "3×3×3 kubik panjara tugunlarida navbatlashib joylashgan Na⁺ kationlari va Cl⁻ anionlari hamda koordinatsion bog'lar.",
+      "components": [
+        { "id": "na-ion", "name": "Natriy kationi (Na⁺)", "color": "#8B5CF6", "description": "Kichik radiusli musbat ionlar." },
+        { "id": "cl-ion", "name": "Xlor anioni (Cl⁻)", "color": "#22C55E", "description": "Kattaroq radiusli manfiy ionlar." },
+        { "id": "lattice-bars", "name": "Kristall bog'lari", "color": "#CBD5E1", "description": "Kubik simmetriyani saqlovchi elektrostatik o'qlar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Tabiatdagi eng qattiq modda — olmos qanday kristall panjaraga ega?",
+        "options": ["Molekulyar", "Ion", "Atom", "Metall"],
+        "correctAnswer": 2,
+        "explanation": "Olmosda barcha uglerod atomlari uch o'lchamli kovalent bog'lar bilan atom panjara hosil qiladi."
+      },
+      {
+        "question": "Past haroratda eriydigan va tez bug'lanadigan moddalar (muz, yod, CO₂) qaysi panjaraga ega?",
+        "options": ["Ion", "Atom", "Molekulyar", "Metall"],
+        "correctAnswer": 2,
+        "explanation": "Molekulyar panjarada molekulalararo kuchlar kuchsiz bo'ladi."
+      },
+      {
+        "question": "Osh tuzi (NaCl) kristall panjarasi tugunlarida nimalar joylashadi?",
+        "options": ["Neytral atomlar", "Molekulalar", "Na⁺ va Cl⁻ ionlari", "Erkin elektronlar"],
+        "correctAnswer": 2,
+        "explanation": "NaCl tipik ion kristall panjarali moddadir."
+      },
+      {
+        "question": "Qaysi modda suvda erimaydi va juda yuqori haroratda (~1700 °C) eriydi?",
+        "options": ["Shakar", "Kvars qumi (SiO₂)", "Osh tuzi", "Yod"],
+        "correctAnswer": 1,
+        "explanation": "SiO₂ atom kristall panjarali bo'lgani uchun juda qiyin eriydi va suvda erimaydi."
+      },
+      {
+        "question": "Ion panjarali moddalar uchun qaysi xossa xos?",
+        "options": ["Yumshoq va uchuvchan", "Qattiq, qiyin eriydigan, eritmasi tok o'tkazadi", "Har doim gaz holatda", "Elektr o'tkazmaydigan eritma beradi"],
+        "correctAnswer": 1,
+        "explanation": "Ion moddalar suvda eriganda erkin ionlarga ajralib elektr tokini o'tkazadi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-8-6",
+    "subject": "kimyo",
+    "grade": 8,
+    "title": "Eritmalar va eruvchanlik",
+    "introduction": "Eritma — erituvchi va erigan modda zarrachalaridan tashkil topgan bir jinsli (gomogen) tizim. Eritma konsentratsiyasini massa ulushi orqali hisoblash kimyo va tibbiyotda juda muhim.",
+    "objectives": [
+      "Eritma, erituvchi va erigan modda tushunchalarini bilish",
+      "To'yinmagan, to'yingan va o'ta to'yingan eritmalarni farqlash",
+      "Erigan moddaning massa ulushi (w = m_modda / m_eritma × 100%) ni hisoblash"
+    ],
+    "keyTerms": [
+      { "term": "To'yingan eritma", "definition": "Berilgan haroratda ortiqcha modda boshqa erimaydigan eritma." },
+      { "term": "Massa ulushi (w)", "definition": "Erigan modda massasining umumiy eritma massasiga nisbati (%)." },
+      { "term": "Gidratlanish", "definition": "Erigan modda zarrachalarining suv molekulalari bilan o'ralishi." }
+    ],
+    "wikipediaQuery": { "uz": "Eritma", "en": "Solution (chemistry)" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Eruvchanlik va unga ta'sir etuvchi omillar",
+          "content": "Qattiq moddalarning suvda eruvchanligi odatda harorat ko'tarilganda ortadi (masalan, shakar, selitra). Gazlarning eruvchanligi esa aksincha — harorat oshganda kamayadi, bosim ortganda esa ko'payadi (gazli suv).",
+          "keyPoints": [
+            "100 g suvda eriydigan maksimal modda massasi eruvchanlik koeffitsiyenti deyiladi",
+            "«O'xshash o'xshashda eriydi» qoidasi amal qiladi"
+          ]
+        },
+        {
+          "heading": "To'yingan va to'yinmagan eritmalar",
+          "content": "Agar bir stakan suvda 1 choy qoshiq tuz eritilsa — bu to'yinmagan eritma (yana tuz eritish mumkin). Tuz ortiqcha solinib, tubida cho'kma qola boshlasa — ustidagi eritma to'yingan hisoblanadi.",
+          "keyPoints": [
+            "Konsentratsiyasiga ko'ra suyultirilgan va konsentrlangan eritmalar ham ajratiladi",
+            "Fiziologik eritma (0,9% NaCl) tibbiyotda keng qo'llaniladi"
+          ]
+        },
+        {
+          "heading": "Massa ulushini hisoblash",
+          "content": "Eritma massasi erituvchi va erigan modda massalari yig'indisiga teng: m(eritma) = m(modda) + m(suv). Massa ulushi: w = (m(modda) / m(eritma)) × 100%. Masalan, 20 g tuzni 180 g suvda eritsak: w = 20 / (20 + 180) × 100% = 10%.",
+          "keyPoints": [
+            "Massa ulushi 0 dan 1 gacha yoki 0% dan 100% gacha bo'ladi",
+            "Eritmaga suv qo'shilsa konsentratsiya kamayadi"
+          ]
+        }
+      ],
+      "summary": "Eruvchanlik modda tabiati, harorat va bosimga bog'liq; eritma konsentratsiyasi esa massa ulushi (w) orqali aniq o'lchanadi."
+    },
+    "model3D": {
+      "type": "solutions",
+      "title": "Eritma hosil bo'lishi va gidratlanish 3D modeli",
+      "description": "Kristalldan ajralayotgan Na⁺ va Cl⁻ ionlarining suv dipollari (gidrat qobiq) bilan o'ralish jarayoni.",
+      "components": [
+        { "id": "crystal", "name": "Eriyotgan tuz kristalli", "color": "#CBD5E1", "description": "Suv molekulalari ta'sirida parchalanayotgan kristall." },
+        { "id": "hydrated-na", "name": "Gidratlangan Na⁺", "color": "#8B5CF6", "description": "Suv molekulalarining kislorod tomoni bilan o'ralgan kation." },
+        { "id": "hydrated-cl", "name": "Gidratlangan Cl⁻", "color": "#22C55E", "description": "Suv molekulalarining vodorod tomoni bilan o'ralgan anion." },
+        { "id": "solvent", "name": "Erkin suv molekulalari", "color": "#38BDF8", "description": "Erituvchi muhitni tashkil etuvchi H₂O dipollari." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "25 g shakar 75 g suvda eritildi. Hosil bo'lgan eritmadagi shakarning massa ulushi necha foiz?",
+        "options": ["20%", "25%", "33,3%", "75%"],
+        "correctAnswer": 1,
+        "explanation": "m(eritma) = 25 + 75 = 100 g. w = (25 / 100) × 100% = 25%."
+      },
+      {
+        "question": "Gazlarning suvda eruvchanligi harorat oshirilganda qanday o'zgaradi?",
+        "options": ["Ortadi", "Kamayadi", "O'zgarmaydi", "Cheksiz bo'ladi"],
+        "correctAnswer": 1,
+        "explanation": "Suv isitilganda gaz molekulalarining kinetik energiyasi ortib, suvdan uchib chiqadi."
+      },
+      {
+        "question": "Berilgan haroratda qo'shimcha moddani boshqa erita olmaydigan eritma qanday ataladi?",
+        "options": ["To'yinmagan", "To'yingan", "Suyultirilgan", "Geterogen"],
+        "correctAnswer": 1,
+        "explanation": "To'yingan eritmada erish va kristallanish jarayonlari muvozanatda bo'ladi."
+      },
+      {
+        "question": "10% li 200 g tuz eritmasini tayyorlash uchun necha gramm tuz kerak?",
+        "options": ["10 g", "20 g", "40 g", "180 g"],
+        "correctAnswer": 1,
+        "explanation": "m(tuz) = 200 × 0,10 = 20 g."
+      },
+      {
+        "question": "Ionlarning suv molekulalari bilan o'ralish jarayoni nima deyiladi?",
+        "options": ["Sublimatsiya", "Gidratlanish", "Oksidlanish", "Polimerlanish"],
+        "correctAnswer": 1,
+        "explanation": "Suvdagi erishda ionlar suv dipollari bilan o'ralib gidrat qobiq hosil qiladi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-9-1",
+    "subject": "kimyo",
+    "grade": 9,
+    "title": "Metallarning tuzilishi va xossalari",
+    "introduction": "Davriy jadvaldagi elementlarning 80 foizdan ortig'i metallardir. Ularning umumiy xossalari atomlarining tashqi qobig'ida 1–3 ta elektron borligi va metall bog'lanish bilan izohlanadi.",
+    "objectives": [
+      "Metallarning fizik va kimyoviy xossalarini bilish",
+      "Metallarning elektrokimyoviy kuchlanish qatoridan (faollik qatori) foydalanish",
+      "Qotishmalar (po'lat, cho'yan, bronza) ahamiyatini tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Qaytaruvchi", "definition": "Kimyoviy reaksiyada elektron berib musbat ionga aylanuvchi metall atomi." },
+      { "term": "Kuchlanish qatori", "definition": "Metallarning suvdagi eritmalarda faolligi kamayib borishi tartibidagi qatori." },
+      { "term": "Korroziya", "definition": "Metallarning tashqi muhit (kislorod, namlik) ta'sirida yemirilishi." }
+    ],
+    "wikipediaQuery": { "uz": "Metallar", "en": "Metal" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Metallarning umumiy fizik xossalari",
+          "content": "Barcha metallar (simobdan tashqari) normal sharoitda qattiq, metall yaltiroqligiga ega, elektr va issiqlikni yaxshi o'tkazadi hamda plastik (bolg'alanuvchan) bo'ladi. Eng yaxshi tok o'tkazuvchi metallar — kumush (Ag) va mis (Cu), eng yengil metall — litiy (Li), eng qiyin eriydigani — volfram (W).",
+          "keyPoints": [
+            "Oltin shu qadar plastikki, undan mikron qalinlikdagi zarqog'oz olish mumkin",
+            "Volfram (3422 °C) cho'g'lanma lampa tolalarida ishlatiladi"
+          ]
+        },
+        {
+          "heading": "Kimyoviy xossalari va faollik qatori",
+          "content": "Metallar reaksiyalarda faqat elektron beradi (qaytaruvchilar). Metallarning kislotalar bilan reaksiyasida vodoroddan chapda turgan metallar (Mg, Zn, Fe) H₂ ni siqib chiqaradi, o'ngda turganlar (Cu, Ag, Au) esa suyultirilgan kislotalardan vodorodni siqib chiqara olmaydi.",
+          "keyPoints": [
+            "Ishqoriy metallar (Na, K) oddiy suv bilan ham shiddatli reaksiyaga kirishadi",
+            "Faolroq metall kuchsizroq metallni uning tuzi eritmasidan siqib chiqaradi (Fe + CuSO₄ → FeSO₄ + Cu)"
+          ]
+        },
+        {
+          "heading": "Qotishmalar va korroziyadan himoya",
+          "content": "Sof metallarga qaraganda qotishmalar (temir + uglerod = po'lat va cho'yan; mis + qalay = bronza) mustahkamroq va zanglashga chidamliroq bo'ladi. Bo'yash, ruxlash va legirlash temirni korroziyadan saqlaydi.",
+          "keyPoints": [
+            "Po'lat tarkibida 2% gacha uglerod bo'ladi",
+            "Zanglamas po'latga xrom va nikel qo'shiladi"
+          ]
+        }
+      ],
+      "summary": "Metallar kuchli qaytaruvchilar bo'lib, metall bog'lanish hisobiga plastiklik va yuqori o'tkazuvchanlikka ega; faolligi kuchlanish qatori bilan aniqlanadi."
+    },
+    "model3D": {
+      "type": "metals",
+      "title": "Metall bog'lanish va faollik qatori 3D modeli",
+      "description": "Metall kationlari panjarasi ichida erkin suzuvchi elektron gazi hamda temir mixda mis cho'kish reaksiyasi modeli.",
+      "components": [
+        { "id": "metal-cations", "name": "Metall kationlari (Mⁿ⁺)", "color": "#F59E0B", "description": "Panjara tugunlarida tebranuvchi musbat metall atomlari." },
+        { "id": "electron-sea", "name": "Erkin elektron gazi", "color": "#38BDF8", "description": "Elektr va issiqlik o'tkazuvchanlikni ta'minlovchi elektronlar." },
+        { "id": "displacement", "name": "Siqib chiqarish (Fe → Cu)", "color": "#EA580C", "description": "Faol temirning mis tuzidan sof misni ajratishi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Quyidagi metallardan qaysi biri suyultirilgan xlorid kislotadan (HCl) vodorodni siqib chiqara olmaydi?",
+        "options": ["Rux (Zn)", "Temir (Fe)", "Mis (Cu)", "Magniy (Mg)"],
+        "correctAnswer": 2,
+        "explanation": "Mis kuchlanish qatorida vodoroddan keyin joylashgan."
+      },
+      {
+        "question": "Xona haroratida suyuq holatda bo'ladigan yagona metall qaysi?",
+        "options": ["Galliy", "Simob (Hg)", "Natriy", "Qo'rg'oshin"],
+        "correctAnswer": 1,
+        "explanation": "Simob -39 °C da suyuqlanadi, shuning uchun xona haroratida suyuq."
+      },
+      {
+        "question": "Kimyoviy reaksiyalarda metall atomlari qanday vazifani bajaradi?",
+        "options": ["Elektron berib oksidlanadi (qaytaruvchi)", "Elektron oladi (oksidlovchi)", "Reaksiyaga kirishmaydi", "Faqat neytron beradi"],
+        "correctAnswer": 0,
+        "explanation": "Metallar elektron berib kationlarga aylanadi, ya'ni qaytaruvchidir."
+      },
+      {
+        "question": "Po'lat qaysi elementlarning asosiy qotishmasidir?",
+        "options": ["Mis va rux", "Temir va uglerod (<2%)", "Alyuminiy va magniy", "Oltin va kumush"],
+        "correctAnswer": 1,
+        "explanation": "Po'lat temirning 2% gacha uglerod bilan hosil qilgan mustahkam qotishmasidir."
+      },
+      {
+        "question": "Elektr tokini eng yaxshi o'tkazuvchi metall qaysi?",
+        "options": ["Temir", "Kumush (Ag)", "Qo'rg'oshin", "Alyuminiy"],
+        "correctAnswer": 1,
+        "explanation": "Elektr o'tkazuvchanlik bo'yicha kumush birinchi, mis ikkinchi o'rinda turadi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-9-2",
+    "subject": "kimyo",
+    "grade": 9,
+    "title": "Nometallar va ularning birikmalari",
+    "introduction": "Nometallar son jihatdan kam (~22 ta element) bo'lsa-da, Yer yuzidagi havo, suv va tirik organizmlarning asosiy qismini tashkil etadi. Ular ko'pincha allotropik shakl o'zgarishlar beradi.",
+    "objectives": [
+      "Nometallarning elektron tuzilishi va oksidlovchi/qaytaruvchi xossalarini bilish",
+      "Allotropiya hodisasini (kislorod–ozon, olmos–grafit) tushunish",
+      "Nometall oksidlari va ularning kislotalari bilan bog'liqligini o'rganish"
+    ],
+    "keyTerms": [
+      { "term": "Allotropiya", "definition": "Bitta kimyoviy elementning bir nechta oddiy modda hosil qilish xususiyati." },
+      { "term": "Kislotali oksid", "definition": "Suv bilan yoki ishqor bilan kislota/tuz hosil qiluvchi nometall oksidi (CO₂, SO₃)." },
+      { "term": "Galogenidlar", "definition": "Ftor, xlor, brom va yodning vodorod yoki metallar bilan birikmalari." }
+    ],
+    "wikipediaQuery": { "uz": "Nometallar", "en": "Nonmetal" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Nometallarning o'ziga xosligi",
+          "content": "Nometall atomlarining tashqi pog'onasida 4 dan 8 tagacha elektron bo'ladi. Shuning uchun ular reaksiyalarda odatda elektron biriktirib (oksidlovchi) manfiy ionga yoki kovalent bog'lanishga kirishadi. Faqat ftor hech qachon elektron bermaydi.",
+          "keyPoints": [
+            "Nometallar qattiq (C, S, P), suyuq (Br₂) va gaz (H₂, O₂, N₂, Cl₂) holatda bo'ladi",
+            "Ular elektr va issiqlikni yomon o'tkazadi (grafitdan tashqari)"
+          ]
+        },
+        {
+          "heading": "Allotropiya hodisasi",
+          "content": "Kislorod elementi O₂ (nafas oladigan gaz) va O₃ (ozon — ko'kimtir gaz) hosil qiladi. Uglerodning esa olmos (o'ta qattiq shaffof) va grafit (yumshoq, qora, tok o'tkazuvchi) allotroplari bor. Fosfor oq va qizil shaklda uchraydi.",
+          "keyPoints": [
+            "Allotroplarning xossalaridagi farq atomlarning turlicha bog'lanishidan kelib chiqadi",
+            "Ozon bakteriyalarni o'ldiruvchi kuchli oksidlovchidir"
+          ]
+        },
+        {
+          "heading": "Nometall birikmalari: oksidlar va kislotalar",
+          "content": "Oltingugurt (VI) oksidi (SO₃) suv bilan sulfat kislota (H₂SO₄), azot (V) oksidi (N₂O₅) esa nitrat kislota (HNO₃) beradi. Ammiak (NH₃) va metan (CH₄) esa uchuvchan vodorodli birikmalardir.",
+          "keyPoints": [
+            "SO₂ + H₂O = H₂SO₃ (sulfit kislota)",
+            "Nometall oksidlari havodagi namlik bilan qo'shilib «kislotali yomg'ir» hosil qilishi mumkin"
+          ]
+        }
+      ],
+      "summary": "Nometallar qutbli kovalent bog'lar, allotropik shakllar va kislotali oksidlar hosil qilib, organik hamda anorganik dunyoda markaziy o'rin tutadi."
+    },
+    "model3D": {
+      "type": "nonmetals",
+      "title": "Uglerod allotroplari (Olmos va Grafit) 3D modeli",
+      "description": "Bir xil uglerod atomlarining tetraedrik (olmos) va qatlamli oltiburchak (grafit) tuzilishidagi keskin farq.",
+      "components": [
+        { "id": "diamond", "name": "Olmos (Tetraedrik)", "color": "#38BDF8", "description": "Har bir C atomi 4 ta qo'shni bilan bog'langan o'ta qattiq tuzilma." },
+        { "id": "graphite", "name": "Grafit (Qatlamli)", "color": "#475569", "description": "Bir-biri ustidan sirpanuvchi geksagonal qatlamlar." },
+        { "id": "ozone", "name": "Ozon (O₃) va Kislorod (O₂)", "color": "#60A5FA", "description": "Kislorod elementining allotropik shakllari." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Bitta kimyoviy elementning bir nechta oddiy modda hosil qilish hodisasi nima deyiladi?",
+        "options": ["Izotopiya", "Allotropiya", "Izomeriya", "Gidroliz"],
+        "correctAnswer": 1,
+        "explanation": "Olmos va grafit, O₂ va O₃ — allotropiyaning yorqin misollaridir."
+      },
+      {
+        "question": "Qaysi nometall normal sharoitda suyuq holatda bo'ladi?",
+        "options": ["Yod (I₂)", "Brom (Br₂)", "Xlor (Cl₂)", "Oltingugurt (S)"],
+        "correctAnswer": 1,
+        "explanation": "Brom — to'q qizil-qo'ng'ir rangli suyuq nometall."
+      },
+      {
+        "question": "SO₃ oksidi suv bilan reaksiyaga kirishganda qaysi kislota hosil bo'ladi?",
+        "options": ["Sulfit kislota (H₂SO₃)", "Sulfat kislota (H₂SO₄)", "Nitrat kislota (HNO₃)", "Xlorid kislota (HCl)"],
+        "correctAnswer": 1,
+        "explanation": "SO₃ + H₂O = H₂SO₄."
+      },
+      {
+        "question": "Qaysi nometall allotropi elektr tokini yaxshi o'tkazadi?",
+        "options": ["Olmos", "Grafit", "Oltingugurt", "Oq fosfor"],
+        "correctAnswer": 1,
+        "explanation": "Grafit qatlamlari orasidagi harakatchan elektronlar tufayli tok o'tkazadi."
+      },
+      {
+        "question": "Qaysi element hech qachon elektron bermaydi (doimo oksidlovchi)?",
+        "options": ["Xlor", "Ftor (F)", "Uglerod", "Azot"],
+        "correctAnswer": 1,
+        "explanation": "Ftorning elektromanfiyligi eng yuqori bo'lgani uchun u faqat elektron biriktiradi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-9-3",
+    "subject": "kimyo",
+    "grade": 9,
+    "title": "Kimyoviy kinetika va reaksiya tezligi",
+    "introduction": "Ba'zi reaksiyalar (portlash) soniyaning mingdan bir ulushida, boshqalari (temir zanglashi) yillar davomida boradi. Reaksiya tezligini boshqarish kimyo sanoati uchun hal qiluvchi ahamiyatga ega.",
+    "objectives": [
+      "Kimyoviy reaksiya tezligi tushunchasini bilish",
+      "Harorat (Vant-Goff qoidasi), konsentratsiya, sirt yuzasi va bosim ta'sirini tushunish",
+      "Katalizator va ingibitorlarning ishlash mexanizmini (faollanish energiyasi) izohlash"
+    ],
+    "keyTerms": [
+      { "term": "Reaksiya tezligi", "definition": "Vaqt birligida reagent yoki mahsulot konsentratsiyasining o'zgarishi." },
+      { "term": "Katalizator", "definition": "Faollanish energiyasini pasaytirib reaksiyani tezlashtiruvchi, o'zi sarflanmaydigan modda." },
+      { "term": "Ingibitor", "definition": "Kimyoviy reaksiyani sekinlashtiruvchi modda." }
+    ],
+    "wikipediaQuery": { "uz": "Kimyoviy kinetika", "en": "Chemical kinetics" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Reaksiya tezligiga ta'sir etuvchi omillar",
+          "content": "Reaksiya sodir bo'lishi uchun molekulalar yetarli energiya bilan to'qnashishi kerak. Konsentratsiya oshirilsa — to'qnashuvlar soni ortadi. Qattiq modda maydalansa — tegib turish yuzasi kengayadi va reaksiya tezlashadi. Gazlarda bosimni oshirish ham konsentratsiyani oshirib tezlikni ko'taradi.",
+          "keyPoints": [
+            "Maydalangan ko'mir bo'lak ko'mirdan tezroq yonadi",
+            "Geterogen reaksiyalar sirt yuzasiga bog'liq"
+          ]
+        },
+        {
+          "heading": "Harorat va Vant-Goff qoidasi",
+          "content": "Harorat har 10 °C ga ko'tarilganda ko'pchilik kimyoviy reaksiyalarning tezligi 2–4 marta ortadi (γ — harorat koeffitsiyenti). Sovutgichda ovqat aynimasligining sababi ham past haroratda buzilish reaksiyalari sekinlashishidir.",
+          "keyPoints": [
+            "v₂ = v₁ · γ^((t₂−t₁)/10)",
+            "Harorat oshishi faol to'qnashuvlar ulushini keskin oshiradi"
+          ]
+        },
+        {
+          "heading": "Katalizatorlar va biologik fermentlar",
+          "content": "Katalizator reaksiya yo'lini o'zgartirib, faollanish energiyasi to'sig'ini pasaytiradi, lekin reaksiya oxirida asl holicha qoladi. Tirik organizmlarda katalizator vazifasini oqsil fermentlar bajaradi.",
+          "keyPoints": [
+            "Marganets (IV) oksidi (MnO₂) vodorod peroksid parchalanishini tezlashtiradi",
+            "Ingibitorlar metallarni korroziyadan saqlashda ishlatiladi"
+          ]
+        }
+      ],
+      "summary": "Reaksiya tezligi moddalar tabiati, konsentratsiya, harorat, sirt yuzasi va katalizatorlar yordamida boshqariladi."
+    },
+    "model3D": {
+      "type": "chemical-kinetics",
+      "title": "Molekulyar to'qnashuvlar va katalizator 3D modeli",
+      "description": "Faollanish energiyasi to'sig'i, katalizator yuzasida molekulalarning tezlashgan to'qnashuvi va mahsulot hosil bo'lishi.",
+      "components": [
+        { "id": "reagents", "name": "Faol reagentlar", "color": "#3B82F6", "description": "Katta kinetik energiya bilan uchib to'qnashuvchi molekulalar." },
+        { "id": "catalyst", "name": "Katalizator yuzasi", "color": "#FACC15", "description": "Faollanish energiyasini pasaytiruvchi qattiq katalizator." },
+        { "id": "products", "name": "Hosil bo'lgan mahsulotlar", "color": "#22C55E", "description": "Samarali to'qnashuvlardan so'ng chiqqan yangi molekulalar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Reaksiyani tezlashtirib, lekin o'zi reaksiya yakunida sarflanmay qoladigan modda nima?",
+        "options": ["Ingibitor", "Katalizator", "Reagent", "Erituvchi"],
+        "correctAnswer": 1,
+        "explanation": "Katalizator faollanish energiyasini kamaytirib reaksiyani tezlashtiradi va tiklanadi."
+      },
+      {
+        "question": "Vant-Goff qoidasiga ko'ra harorat 10 °C ga oshganda reaksiya tezligi necha marta ortadi?",
+        "options": ["10 marta", "2–4 marta", "100 marta", "Kamayadi"],
+        "correctAnswer": 1,
+        "explanation": "Harorat koeffitsiyenti (γ) odatda 2 dan 4 gacha qiymatga ega."
+      },
+      {
+        "question": "Qattiq modda va suyuqlik orasidagi reaksiyani tezlashtirish uchun nima qilish kerak?",
+        "options": ["Qattiq moddani maydalab kukun holiga keltirish", "Idishni sovutish", "Suv qo'shish", "Bosimni kamaytirish"],
+        "correctAnswer": 0,
+        "explanation": "Maydalash zarrachalarning tegib turish sirt yuzasini keskin oshiradi."
+      },
+      {
+        "question": "Tirik organizmlardagi biologik katalizatorlar qanday ataladi?",
+        "options": ["Vitaminlar", "Fermentlar", "Minerallar", "Tuzlar"],
+        "correctAnswer": 1,
+        "explanation": "Fermentlar (enzimlar) hujayra ichidagi biokimyoviy reaksiyalarni minglab marta tezlashtiradi."
+      },
+      {
+        "question": "Agar harorat koeffitsiyenti γ = 2 bo'lsa, harorat 20 °C dan 40 °C gacha ko'tarilganda reaksiya tezligi necha marta ortadi?",
+        "options": ["2 marta", "4 marta", "8 marta", "16 marta"],
+        "correctAnswer": 1,
+        "explanation": "Harorat 20 °C ga oshgan: 2^(20/10) = 2² = 4 marta ortadi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-9-4",
+    "subject": "kimyo",
+    "grade": 9,
+    "title": "Kimyoviy muvozanat va Le-Shatelye prinsipi",
+    "introduction": "Qaytar reaksiyalarda to'g'ri va teskari reaksiyalar tezligi tenglashganda kimyoviy muvozanat qaror topadi. Le-Shatelye prinsipi bu muvozanatni kerakli tomonga siljitish yo'lini ko'rsatadi.",
+    "objectives": [
+      "Qaytmas va qaytar reaksiyalarni ajratish",
+      "Kimyoviy muvozanat holatining dinamik tabiatini tushunish",
+      "Le-Shatelye prinsipi bo'yicha konsentratsiya, harorat va bosim ta'sirini aniqlash"
+    ],
+    "keyTerms": [
+      { "term": "Qaytar reaksiya", "definition": "Bir vaqtda ham to'g'ri, ham teskari yo'nalishda boradigan reaksiya (⇌)." },
+      { "term": "Kimyoviy muvozanat", "definition": "To'g'ri reaksiya tezligi teskari reaksiya tezligiga teng bo'lgan holat (v₁ = v₂)." },
+      { "term": "Le-Shatelye prinsipi", "definition": "Muvozanatdagi tizimga tashqi ta'sir ko'rsatilsa, muvozanat shu ta'sirni kamaytiruvchi tomonga siljiydi." }
+    ],
+    "wikipediaQuery": { "uz": "Kimyoviy muvozanat", "en": "Chemical equilibrium" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Qaytar reaksiyalar va dinamik muvozanat",
+          "content": "Masalan, ammiak sintezi: N₂ + 3H₂ ⇌ 2NH₃ + Q. Boshida to'g'ri reaksiya tez boradi, mahsulot to'plangach teskari parchalanish boshlanadi. v(to'g'ri) = v(teskari) bo'lganda moddalar konsentratsiyasi o'zgarmay qoladi — bu dinamik muvozanatdir.",
+          "keyPoints": [
+            "Muvozanatda reaksiyalar to'xtamaydi, balki bir xil tezlikda davom etadi",
+            "Gaz chiqishi yoki cho'kma tushishi ko'pincha reaksiyani qaytmas qiladi"
+          ]
+        },
+        {
+          "heading": "Konsentratsiya va bosimning ta'siri",
+          "content": "Le-Shatelye prinsipiga ko'ra, boshlang'ich moddalar konsentratsiyasini oshirsak, muvozanat mahsulot hosil bo'lishi (o'ng) tomonga siljiydi. Bosim oshirilganda esa gaz molekulalari soni (hajmi) kamroq bo'lgan tomonga siljiydi (ammiak sintezida 4 hajm → 2 hajm, ya'ni o'ngga).",
+          "keyPoints": [
+            "Agar ikki tomonda gaz hajmlari teng bo'lsa (H₂ + I₂ ⇌ 2HI), bosim muvozanatga ta'sir qilmaydi",
+            "Mahsulotni tizimdan chiqarib turish muvozanatni o'ngga siljitadi"
+          ]
+        },
+        {
+          "heading": "Harorat va katalizatorning roli",
+          "content": "Harorat ko'tarilganda muvozanat issiqlik yutiladigan (endotermik, −Q) tomonga, sovutilganda esa issiqlik chiqadigan (ekzotermik, +Q) tomonga siljiydi. Katalizator to'g'ri va teskari tezlikni bir xil oshirgani uchun muvozanatni siljitmaydi, faqat unga tezroq yetishishni ta'minlaydi.",
+          "keyPoints": [
+            "Katalizator muvozanat unumini o'zgartirmaydi",
+            "Sanoatda ammiak olishda yuqori bosim va o'rtacha harorat + temir katalizator tanlanadi"
+          ]
+        }
+      ],
+      "summary": "Kimyoviy muvozanatda v₁ = v₂ bo'ladi; konsentratsiya, bosim va haroratni o'zgartirish orqali Le-Shatelye prinsipi asosida mahsulot unumini oshirish mumkin."
+    },
+    "model3D": {
+      "type": "chemical-equilibrium",
+      "title": "Dinamik muvozanat va Le-Shatelye 3D tarozisi",
+      "description": "N₂ + 3H₂ ⇌ 2NH₃ tizimida to'g'ri va teskari oqimlar tengligi hamda bosim/harorat ta'sirida muvozanat siljishi.",
+      "components": [
+        { "id": "forward", "name": "Reagentlar (N₂ + 3H₂)", "color": "#3B82F6", "description": "4 hajm gaz molekulalaridan iborat chap tomon." },
+        { "id": "balance", "name": "Dinamik muvozanat o'qi", "color": "#FACC15", "description": "v(to'g'ri) = v(teskari) tengligini saqlovchi mexanizm." },
+        { "id": "reverse", "name": "Mahsulot (2NH₃)", "color": "#10B981", "description": "2 hajm ammiak molekulalaridan iborat o'ng tomon." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Kimyoviy muvozanat holatida qaysi shart bajariladi?",
+        "options": ["Reaksiya butunlay to'xtaydi", "To'g'ri va teskari reaksiya tezliklari tenglashadi", "Barcha reagentlar tugaydi", "Faqat teskari reaksiya boradi"],
+        "correctAnswer": 1,
+        "explanation": "Dinamik muvozanatda to'g'ri va teskari jarayonlar bir xil tezlikda kechadi."
+      },
+      {
+        "question": "Katalizator qo'shilganda kimyoviy muvozanat qay tomonga siljiydi?",
+        "options": ["O'ngga", "Chapga", "Hech qayerga siljimaydi", "Reaksiyani to'xtatadi"],
+        "correctAnswer": 2,
+        "explanation": "Katalizator ikkala yo'nalish tezligini teng oshiradi, shuning uchun muvozanat o'zgarmaydi."
+      },
+      {
+        "question": "N₂ + 3H₂ ⇌ 2NH₃ + Q tizimida bosim oshirilsa muvozanat qay tomonga siljiydi?",
+        "options": ["O'ngga (ammiak hosil bo'lishiga)", "Chapga", "Siljimaydi", "Reaksiya to'xtaydi"],
+        "correctAnswer": 0,
+        "explanation": "Chapda 4 mol gaz, o'ngda 2 mol gaz bor; bosim oshsa hajmi kamroq o'ng tomonga siljiydi."
+      },
+      {
+        "question": "Ekzotermik (+Q) qaytar reaksiyada harorat ko'tarilsa muvozanat qayerga siljiydi?",
+        "options": ["O'ngga (+Q tomonga)", "Chapga (issiqlik yutiladigan tomonga)", "O'zgarmaydi", "Ikkala tomonga"],
+        "correctAnswer": 1,
+        "explanation": "Qizdirish issiqlik yutiladigan (endotermik) yo'nalishni qo'llab-quvvatlaydi."
+      },
+      {
+        "question": "Qaysi tizimda bosimni o'zgartirish muvozanatga ta'sir QILMAYDI?",
+        "options": ["2SO₂ + O₂ ⇌ 2SO₃", "H₂ + Cl₂ ⇌ 2HCl", "N₂ + 3H₂ ⇌ 2NH₃", "CaCO₃ ⇌ CaO + CO₂"],
+        "correctAnswer": 1,
+        "explanation": "H₂ + Cl₂ ⇌ 2HCl tenglamasida chapda ham 2 hajm, o'ngda ham 2 hajm gaz bor."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-9-5",
+    "subject": "kimyo",
+    "grade": 9,
+    "title": "Oksidlanish-qaytarilish reaksiyalari",
+    "introduction": "Elementlarning oksidlanish darajasi o'zgarishi bilan boradigan reaksiyalar oksidlanish-qaytarilish reaksiyalari (OQR) deyiladi. Yonish, zanglash, nafas olish va batareyalar ishi shu reaksiyalarga asoslanadi.",
+    "objectives": [
+      "Birikmalarda elementlarning oksidlanish darajasini aniqlash",
+      "Oksidlanish (elektron berish) va qaytarilish (elektron olish) jarayonlarini farqlash",
+      "Elektron balans usuli bilan OQR tenglamalarini tenglashtirish"
+    ],
+    "keyTerms": [
+      { "term": "Oksidlanish darajasi", "definition": "Barcha bog'lar ionli deb faraz qilinganda atomda paydo bo'ladigan shartli zaryad." },
+      { "term": "Oksidlovchi", "definition": "Elektron biriktirib olib, o'zi qaytariladigan modda." },
+      { "term": "Qaytaruvchi", "definition": "Elektron berib, o'zi oksidlanadigan modda." }
+    ],
+    "wikipediaQuery": { "uz": "Oksidlanish-qaytarilish reaksiyalari", "en": "Redox" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Oksidlanish darajasini hisoblash",
+          "content": "Oddiy moddalarda (O₂, Fe, H₂) oksidlanish darajasi 0 ga teng. Birikmalarda H odatda +1, O esa −2, ishqoriy metallar +1 bo'ladi. Neytral molekulada barcha elementlarning oksidlanish darajalari yig'indisi 0 ga teng (masalan, H₂SO₄ da: 2(+1) + x + 4(−2) = 0 → S = +6).",
+          "keyPoints": [
+            "Ftor (F) barcha birikmalarida faqat −1 daraja namoyon qiladi",
+            "Peroksidlarda (H₂O₂) kislorod −1 bo'ladi"
+          ]
+        },
+        {
+          "heading": "Oksidlanish va qaytarilish",
+          "content": "Atom elektron berganda oksidlanish darajasi ko'tariladi — bu oksidlanish jarayoni (masalan, Fe⁰ − 2e⁻ → Fe⁺²). Elektron biriktirganda daraja pasayadi — bu qaytarilish jarayoni (Cu⁺² + 2e⁻ → Cu⁰). Elektron bergan zarracha qaytaruvchi, olgan esa oksidlovchi bo'ladi.",
+          "keyPoints": [
+            "Berilgan va olingan elektronlar soni doimo teng bo'lishi kerak",
+            "Oksidlanishsiz qaytarilish sodir bo'lmaydi"
+          ]
+        },
+        {
+          "heading": "Elektron balans va muhim oksidlovchilar",
+          "content": "KMnO₄, K₂Cr₂O₇, konsentrlangan HNO₃, Cl₂ va O₂ kuchli oksidlovchilardir. Metallar (Na, Zn, Fe), C, CO va H₂ esa keng qo'llaniladigan qaytaruvchilardir. Metallurgiyada rudalardan sof metall olish OQR ga tayanadi.",
+          "keyPoints": [
+            "Almashinish reaksiyalarida oksidlanish darajasi o'zgarmaydi (OQR emas)",
+            "Fotosintez va nafas olish biologik OQR lardir"
+          ]
+        }
+      ],
+      "summary": "Oksidlanish-qaytarilish reaksiyalarida elektronlar qaytaruvchidan oksidlovchiga ko'chib, elementlarning oksidlanish darajasini o'zgartiradi."
+    },
+    "model3D": {
+      "type": "redox",
+      "title": "Elektron ko'chishi (OQR) 3D modeli",
+      "description": "Qaytaruvchi (Zn⁰) atomlaridan elektronlarning Mis kationlariga (Cu²⁺) o'tishi va metall mis hosil bo'lishi.",
+      "components": [
+        { "id": "reductant", "name": "Qaytaruvchi (Zn⁰ → Zn²⁺)", "color": "#94A3B8", "description": "2 ta elektron berib oksidlanuvchi rux atomi." },
+        { "id": "electrons", "name": "Ko'chayotgan elektronlar (2e⁻)", "color": "#FACC15", "description": "Qaytaruvchidan oksidlovchiga o'tayotgan oqim." },
+        { "id": "oxidant", "name": "Oksidlovchi (Cu²⁺ → Cu⁰)", "color": "#EA580C", "description": "Elektronlarni qabul qilib sof misga qaytariluvchi ion." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "KMnO₄ birikmasidagi marganets (Mn) ning oksidlanish darajasi nechaga teng?",
+        "options": ["+2", "+4", "+6", "+7"],
+        "correctAnswer": 3,
+        "explanation": "K(+1) + Mn(x) + 4×O(−2) = 0 → +1 + x − 8 = 0 → x = +7."
+      },
+      {
+        "question": "Atom elektron biriktirib olganda qaysi jarayon sodir bo'ladi?",
+        "options": ["Oksidlanish", "Qaytarilish", "Dissotsiatsiya", "Gidroliz"],
+        "correctAnswer": 1,
+        "explanation": "Elektron olish — qaytarilish jarayoni bo'lib, oksidlanish darajasi pasayadi."
+      },
+      {
+        "question": "Qaysi reaksiya oksidlanish-qaytarilish reaksiyasi HISOBLANADI?",
+        "options": ["NaOH + HCl = NaCl + H₂O", "CaO + CO₂ = CaCO₃", "2Mg + O₂ = 2MgO", "AgNO₃ + NaCl = AgCl + NaNO₃"],
+        "correctAnswer": 2,
+        "explanation": "2Mg⁰ + O₂⁰ = 2Mg⁺²O⁻² reaksiyasida Mg (0→+2) va O (0→−2) o'zgardi."
+      },
+      {
+        "question": "Oddiy moddalardagi atomlarning oksidlanish darajasi nechaga teng?",
+        "options": ["+1", "−1", "0", "+2"],
+        "correctAnswer": 2,
+        "explanation": "Bir xil atomlar orasida elektron siljimaydi, shuning uchun daraja 0 bo'ladi."
+      },
+      {
+        "question": "Fe⁰ − 3e⁻ → Fe⁺³ jarayonida temir atomi nima vazifasini bajardi?",
+        "options": ["Oksidlovchi", "Qaytaruvchi", "Katalizator", "Neytrallovchi"],
+        "correctAnswer": 1,
+        "explanation": "Elektron bergan zarracha qaytaruvchi bo'ladi va o'zi oksidlanadi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-10-1",
+    "subject": "kimyo",
+    "grade": 10,
+    "title": "Organik molekulalar va uglerod zanjiri",
+    "introduction": "Organik kimyo uglerod birikmalarini o'rganadi. A.M. Butlerovning kimyoviy tuzilish nazariyasi organik moddalarning milliardlab xilma-xilligini va izomeriya hodisasini tushuntirib berdi.",
+    "objectives": [
+      "Uglerodning organik birikmalarda doimo IV valentli bo'lishini bilish",
+      "Butlerov tuzilish nazariyasining asosiy qoidalarini tushunish",
+      "Strukturaviy izomeriya hodisasiga misollar keltirish"
+    ],
+    "keyTerms": [
+      { "term": "Organik kimyo", "definition": "Uglerod va uning birikmalari (karbonatlar va CO/CO₂ dan tashqari) kimyosi." },
+      { "term": "Izomerlar", "definition": "Tarkibi va molekulyar massasi bir xil, lekin kimyoviy tuzilishi va xossalari har xil moddalar." },
+      { "term": "Uglerod skeleti", "definition": "Uglerod atomlarining chiziqli, tarmoqlangan yoki halqasimon zanjirlari." }
+    ],
+    "wikipediaQuery": { "uz": "Organik kimyo", "en": "Organic chemistry" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Uglerodning noyob qobiliyati",
+          "content": "Uglerod atomi o'zaro birikib uzun chiziqli, tarmoqlangan va yopiq halqali barqaror zanjirlar hosil qila oladi. U bitta, ikkita (qo'sh) va uchta (uch karrali) bog'lar yarata oladi, lekin umumiy valentligi har doim IV ga teng.",
+          "keyPoints": [
+            "Uglerod zanjirlari millionlab organik birikmalar asosidir",
+            "Organik moddalar odatda yonuvchan va molekulyar panjarali bo'ladi"
+          ]
+        },
+        {
+          "heading": "Butlerov tuzilish nazariyasi",
+          "content": "1861-yilda A.M. Butlerov moddaning xossalari nafaqat uning tarkibiga, balki molekuladagi atomlarning o'zaro bog'lanish tartibiga (kimyoviy tuzilishiga) ham bog'liqligini isbotladi.",
+          "keyPoints": [
+            "Atomlar molekulada valentliklariga muvofiq tartibda bog'lanadi",
+            "Molekuladagi atomlar bir-biriga o'zaro ta'sir ko'rsatadi"
+          ]
+        },
+        {
+          "heading": "Izomeriya hodisasi",
+          "content": "Masalan, C₄H₁₀ tarkibiga ega ikki xil modda bor: chiziqli n-butan (qaynash harorati −0,5 °C) va tarmoqlangan izobutan (−11,7 °C). C₂H₆O formulaga esa etil spirti va dimetil efir mos keladi.",
+          "keyPoints": [
+            "Uglerod zanjiri uzunlashgan sari izomerlar soni keskin ortadi",
+            "Izomerlarning fizik va kimyoviy xossalari farq qiladi"
+          ]
+        }
+      ],
+      "summary": "Uglerodning to'rt valentliligi, zanjir hosil qilishi va izomeriya organik dunyoning cheksiz xilma-xilligini yaratadi."
+    },
+    "model3D": {
+      "type": "organic-molecules",
+      "title": "Uglerod zanjirlari va izomeriya 3D modeli",
+      "description": "Chiziqli uglerod zanjiri (n-butan), tarmoqlangan zanjir (izobutan) va halqali uglerod skeletining fazoviy modellari.",
+      "components": [
+        { "id": "linear", "name": "Chiziqli zanjir (n-butan)", "color": "#334155", "description": "To'rtta C atomi ketma-ket ulangan zigzag zanjir." },
+        { "id": "branched", "name": "Tarmoqlangan izomer (izobutan)", "color": "#8B5CF6", "description": "Markaziy C atomiga 3 ta CH₃ guruhi birikkan izomer." },
+        { "id": "hydrogens", "name": "Vodorod atomlari", "color": "#F8FAFC", "description": "Uglerodning qolgan valentliklarini to'ldiruvchi H atomlari." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Uglerod atomi barcha organik birikmalarda nechaga teng valentlik namoyon qiladi?",
+        "options": ["II", "III", "IV", "VI"],
+        "correctAnswer": 2,
+        "explanation": "Organik birikmalarda uglerod atomi har doim 4 ta bog' hosil qiladi (IV valentli)."
+      },
+      {
+        "question": "Tarkibi va molekulyar massasi bir xil, lekin tuzilishi turlicha bo'lgan moddalar nima deyiladi?",
+        "options": ["Izotoplar", "Izomerlar", "Gomologlar", "Allotroplar"],
+        "correctAnswer": 1,
+        "explanation": "Masalan, butan va izobutan bir xil C₄H₁₀ formulasiga ega izomerlardir."
+      },
+      {
+        "question": "Organik birikmalarning kimyoviy tuzilish nazariyasini qaysi olim yaratgan?",
+        "options": ["D. Mendeleyev", "A.M. Butlerov", "F. Kekule", "A. Avogadro"],
+        "correctAnswer": 1,
+        "explanation": "Aleksandr Mixaylovich Butlerov 1861-yilda kimyoviy tuzilish nazariyasini asoslagan."
+      },
+      {
+        "question": "Quyidagilardan qaysi biri organik moddalar uchun xos?",
+        "options": ["Juda yuqori haroratda eriydi", "Ko'pchiligi yonadi va uglerod saqlaydi", "Suvda doim eriydi", "Faqat ion bog'li bo'ladi"],
+        "correctAnswer": 1,
+        "explanation": "Organik moddalar uglerod asosli bo'lib, odatda yonuvchan va kovalent bog'lidir."
+      },
+      {
+        "question": "n-butan va izobutan qaysi izomeriya turiga misol?",
+        "options": ["Fazoviy", "Uglerod skeleti izomeriyasi", "Funksional guruh", "Optik"],
+        "correctAnswer": 1,
+        "explanation": "Ular uglerod atomlari zanjirining tarmoqlanishi bilan farq qiladi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-10-2",
+    "subject": "kimyo",
+    "grade": 10,
+    "title": "Alkanlar: metan va gomologik qator",
+    "introduction": "Alkanlar (to'yingan uglevodorodlar) — uglerod atomlari orasida faqat yakka (sigma) bog'lar bo'lgan, umumiy formulasi CₙH₂ₙ₊₂ uglevodorodlardir. Tabiiy gazning asosini metan (CH₄) tashkil etadi.",
+    "objectives": [
+      "Alkanlarning umumiy formulasini (CₙH₂ₙ₊₂) va dastlabki 10 vakilini bilish",
+      "Metanning tetraedrik (109,5°, sp³) tuzilishini tushunish",
+      "Alkanlarning yonish va o'rin olish (xlorlash) reaksiyalarini yozish"
+    ],
+    "keyTerms": [
+      { "term": "Gomologik qator", "definition": "Tuzilishi o'xshash, bir-biridan CH₂ guruhiga (gomologik farq) farq qiluvchi moddalar qatori." },
+      { "term": "sp³ gibridlanish", "definition": "Metandagi bog'lar orasidagi 109,5° burchakli tetraedrik fazoviy shakl." },
+      { "term": "To'yinganlik", "definition": "Barcha uglerod bog'larining maksimal vodorod bilan band bo'lishi." }
+    ],
+    "wikipediaQuery": { "uz": "Alkanlar", "en": "Alkane" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Metan va gomologik qator",
+          "content": "Alkanlar qatori: metan (CH₄), etan (C₂H₆), propan (C₃H₈), butan (C₄H₁₀), pentan (C₅H₁₂)... Har bir keyingi a'zo CH₂ guruhiga ko'payib boradi. C₁–C₄ gaz, C₅–C₁₆ suyuq (benzin, kerosin), C₁₇ dan yuqorisi qattiq (parafin) holatda bo'ladi.",
+          "keyPoints": [
+            "Metan tetraedr shaklida, C–H bog' burchagi 109°28′",
+            "Gomologlarning kimyoviy xossalari o'xshash bo'ladi"
+          ]
+        },
+        {
+          "heading": "Kimyoviy xossalari",
+          "content": "Alkanlar to'yingan bo'lgani uchun birikish reaksiyalariga kirishmaydi, balki yorug'lik ta'sirida galogenlar bilan o'rin olish reaksiyasiga kirishadi (CH₄ + Cl₂ → CH₃Cl + HCl). Kislorodda yonib CO₂, H₂O va ko'p issiqlik beradi.",
+          "keyPoints": [
+            "CH₄ + 2O₂ → CO₂ + 2H₂O + Q",
+            "Yuqori haroratda katalizator bilan alkanlar degidrogenlanib alken beradi"
+          ]
+        },
+        {
+          "heading": "Tabiiy manbalar va qo'llanilishi",
+          "content": "Tabiiy gaz (90%+ metan) va neft alkanlarning asosiy manbaidir. Ular yoqilg'i (metan, propan-butan, benzin), erituvchi va plastmassa ishlab chiqarish uchun xomashyo sifatida ishlatiladi.",
+          "keyPoints": [
+            "Metan hidsiz gaz, sizib chiqishini sezish uchun unga hidli merkaptan qo'shiladi",
+            "Metan va havo aralashmasi (1:2 yoki 5–15%) portlash xavfiga ega"
+          ]
+        }
+      ],
+      "summary": "CₙH₂ₙ₊₂ umumiy formulali alkanlar sp³ gibridlangan tetraedrik tuzilishga ega bo'lib, yonish va o'rin olish reaksiyalarida qatnashadi."
+    },
+    "model3D": {
+      "type": "alkanes",
+      "title": "Metan (CH₄) va Etan (C₂H₆) 3D modeli",
+      "description": "109,5° burchakli mukammal tetraedr shaklidagi metan molekulasi hamda erkin aylanuvchi C–C bog'li etan.",
+      "components": [
+        { "id": "c-sp3", "name": "sp³ Uglerod atomi", "color": "#1E293B", "description": "Tetraedr markazida joylashgan to'rt valentli uglerod." },
+        { "id": "h-atoms", "name": "4 ta Vodorod atomi", "color": "#F8FAFC", "description": "Tetraedr uchlarida 109,5° burchakda joylashgan atomlar." },
+        { "id": "sigma", "name": "Sigma (σ) bog'lar", "color": "#38BDF8", "description": "Mustahkam yakka kovalent bog'lar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Alkanlarning umumiy formulasi qaysi?",
+        "options": ["CₙH₂ₙ", "CₙH₂ₙ₊₂", "CₙH₂ₙ₋₂", "CₙH₂ₙ₋₆"],
+        "correctAnswer": 1,
+        "explanation": "To'yingan ochiq zanjirli uglevodorodlar formulasi CₙH₂ₙ₊₂ dir."
+      },
+      {
+        "question": "Metan molekulasining fazoviy shakli va valent burchagi qanday?",
+        "options": ["Yassi uchburchak, 120°", "Tetraedr, 109,5°", "Chiziqli, 180°", "Kvadrat, 90°"],
+        "correctAnswer": 1,
+        "explanation": "sp³ gibridlanish tufayli metan 109,5° burchakli muntazam tetraedr shaklida bo'ladi."
+      },
+      {
+        "question": "Gomologik qatordagi har bir qo'shni modda bir-biridan qaysi guruhga farq qiladi?",
+        "options": ["CH₃", "CH₂ (gomologik farq)", "CH₄", "OH"],
+        "correctAnswer": 1,
+        "explanation": "CH₄, C₂H₆, C₃H₈ — har safar bitta CH₂ guruhi qo'shiladi."
+      },
+      {
+        "question": "Alkanlarga qaysi kimyoviy reaksiya turi xos?",
+        "options": ["Birikish", "O'rin olish (xlorlash) va yonish", "Polimerlanish", "Sovunlanish"],
+        "correctAnswer": 1,
+        "explanation": "Alkanlarda qo'sh bog' bo'lmagani uchun ular asosan o'rin olish va yonishga kirishadi."
+      },
+      {
+        "question": "Tabiiy gazning asosiy tarkibiy qismi qaysi alkan?",
+        "options": ["Butan", "Metan", "Oktan", "Propan"],
+        "correctAnswer": 1,
+        "explanation": "Tabiiy gazning 90–98 foizini metan (CH₄) tashkil etadi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-10-3",
+    "subject": "kimyo",
+    "grade": 10,
+    "title": "Alkenlar: etilen va qo'sh bog'",
+    "introduction": "Alkenlar — molekulasida bitta qo'sh bog' (C=C) tutgan to'yinmagan uglevodorodlar bo'lib, umumiy formulasi CₙH₂ₙ dir. Eng oddiy vakili — etilen (C₂H₄).",
+    "objectives": [
+      "Alkenlarning sp² gibridlanishi, 120° burchagi va σ/π bog'larini bilish",
+      "Bromli suv va kaliy permanganat yordamida qo'sh bog'ni aniqlash (sifat reaksiyalari)",
+      "Polimerlanish (polietilen olish) va Markovnikov qoidasini tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Qo'sh bog' (C=C)", "definition": "Bitta mustahkam sigma (σ) va bitta oson uziladigan pi (π) bog'dan iborat bog'." },
+      { "term": "Gidrogenlash", "definition": "Qo'sh bog'ga vodorod birikib alkanga aylanish reaksiyasi." },
+      { "term": "Polimerlanish", "definition": "Minglab monomer molekulalarining qo'sh bog' hisobiga uzun zanjirga birikishi." }
+    ],
+    "wikipediaQuery": { "uz": "Alkenlar", "en": "Alkene" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Etilenning tuzilishi",
+          "content": "Etilenda (CH₂=CH₂) uglerod atomlari sp² gibridlangan bo'lib, bir tekislikda 120° burchak ostida joylashadi. Ikkita uglerod orasidagi qo'sh bog'ning biri σ-bog', ikkinchisi esa elektron bulutlari yonlama qoplangan kuchsizroq π-bog'dir.",
+          "keyPoints": [
+            "π-bog' oson uzilgani uchun alkenlar kimyoviy jihatdan juda faol",
+            "Qo'sh bog' atrofida erkin aylanish yo'q (sis-trans izomeriya mumkin)"
+          ]
+        },
+        {
+          "heading": "Birikish va sifat reaksiyalari",
+          "content": "Etilen bromli suvni (Br₂ eritmasi) va binafsha rangli KMnO₄ eritmasini tezda rangsizlantiradi — bu qo'sh bog'ning sifat reaksiyasidir. Shuningdek H₂, H₂O (spirt olish) va HCl ni biriktiradi. Asimmetrik alkenlarga HX birikishida vodorod ko'proq vodorodli uglerodga boradi (Markovnikov qoidasi).",
+          "keyPoints": [
+            "CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br (rangsiz)",
+            "Etilen gidratatsiyasi: CH₂=CH₂ + H₂O → C₂H₅OH"
+          ]
+        },
+        {
+          "heading": "Polietilen ishlab chiqarish",
+          "content": "Bosim, harorat va katalizator ishtirokida minglab etilen molekulalari π-bog'larini uzib, ulkan polietilen makromolekulasini hosil qiladi: n(CH₂=CH₂) → (–CH₂–CH₂–)ₙ.",
+          "keyPoints": [
+            "Polietilen plyonka, quvurlar va idishlar tayyorlashda ishlatiladi",
+            "Etilen mevalarning pishishini tezlashtiruvchi fitogormon vazifasini ham bajaradi"
+          ]
+        }
+      ],
+      "summary": "CₙH₂ₙ formulali alkenlar kuchsiz π-bog'li C=C guruhi tufayli bromli suvni rangsizlantiradi va birikish hamda polimerlanish reaksiyalariga kirishadi."
+    },
+    "model3D": {
+      "type": "alkenes",
+      "title": "Etilen (C₂H₄) va qo'sh bog' 3D modeli",
+      "description": "Bir tekislikdagi 120° sp² bog'lar, markaziy σ-bog' va uning usti-ostidagi binafsha π-elektron buluti.",
+      "components": [
+        { "id": "carbons", "name": "sp² Uglerod atomlari", "color": "#1E293B", "description": "120° burchakli yassi tekislikda joylashgan atomlar." },
+        { "id": "double-bond", "name": "Sigma va Pi (C=C) bog'", "color": "#8B5CF6", "description": "Mustahkam σ-o'q va reaksiyaga kirishuvchi π-bulut." },
+        { "id": "hydrogens", "name": "4 ta Vodorod atomi", "color": "#F8FAFC", "description": "Bir tekislikda joylashgan tashqi atomlar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Alkenlarning umumiy formulasini toping:",
+        "options": ["CₙH₂ₙ₊₂", "CₙH₂ₙ", "CₙH₂ₙ₋₂", "CₙHₙ"],
+        "correctAnswer": 1,
+        "explanation": "Bitta qo'sh bog' borligi uchun alkenlar alkanlardan 2 ta vodorodga kam — CₙH₂ₙ."
+      },
+      {
+        "question": "Etilen molekulasida qo'sh bog'dagi uglerod atomlari orasidagi bog' burchagi necha gradus?",
+        "options": ["90°", "109,5°", "120°", "180°"],
+        "correctAnswer": 2,
+        "explanation": "sp² gibridlanish tekis uchburchak (120°) geometriyasini beradi."
+      },
+      {
+        "question": "To'yinmagan qo'sh bog'ni aniqlash uchun qaysi sifat reaksiyasidan foydalaniladi?",
+        "options": ["Yod bilan ko'karish", "Bromli suv yoki KMnO₄ eritmasini rangsizlantirish", "Lakmusni qizartirish", "Kumush ko'zgu"],
+        "correctAnswer": 1,
+        "explanation": "Qo'sh bog' bromni oson biriktirib, qo'ng'ir bromli suvni rangsizlantiradi."
+      },
+      {
+        "question": "Etilenning suv bilan reaksiyasi (gidratatsiya) natijasida qaysi modda olinadi?",
+        "options": ["Metan", "Etil spirti (etanol)", "Sirka kislota", "Benzol"],
+        "correctAnswer": 1,
+        "explanation": "CH₂=CH₂ + H₂O → CH₃–CH₂OH (etanol)."
+      },
+      {
+        "question": "Propen (CH₂=CH–CH₃) ga HCl birikishida xlor qaysi uglerodga birikadi?",
+        "options": ["Birinchi (CH₂) ga", "Ikkinchi (CH — vodorodi kamroq) ga", "Uchinchi (CH₃) ga", "Birikmaydi"],
+        "correctAnswer": 1,
+        "explanation": "Markovnikov qoidasiga ko'ra H ko'proq vodorodli C ga, Cl esa kamroq vodorodli C ga birikadi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-10-4",
+    "subject": "kimyo",
+    "grade": 10,
+    "title": "Benzol va aromatik birikmalar",
+    "introduction": "Benzol (C₆H₆) — yassi olti burchakli halqa va yagona umumlashgan π-elektron tizimiga ega aromatik uglevodorodlarning (arenlarning) asoschisidir.",
+    "objectives": [
+      "Benzolning tuzilishi (Kekule formulasi va umumlashgan 6π-elektron halqasi) ni bilish",
+      "Nima uchun benzol bromli suvni rangsizlantirmasligini tushunish",
+      "Benzolning o'rin olish (nitrolash, bromlash) va birikish reaksiyalarini o'rganish"
+    ],
+    "keyTerms": [
+      { "term": "Aromatik halqa", "definition": "6 ta uglerod atomidan iborat barqaror yassi oltiburchakli π-tizim." },
+      { "term": "Nitrolash", "definition": "Nitrat va sulfat kislotalar aralashmasi bilan nitrobenzol (C₆H₅NO₂) olish." },
+      { "term": "Toluol", "definition": "Benzolning eng yaqin gomologi — metilbenzol (C₆H₅–CH₃)." }
+    ],
+    "wikipediaQuery": { "uz": "Benzol", "en": "Benzene" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Benzol halqasining tuzilishi",
+          "content": "1865-yilda F. Kekule benzolni uchta qo'sh bog'li oltiburchak sifatida tasvirlagan. Zamonaviy fizika barcha 6 ta C–C bog' uzunligi bir xil (0,140 nm — yakka va qo'sh bog' o'rtasida) ekanligini va 6 ta p-elektron halqa bo'ylab yagona bulut hosil qilishini isbotladi.",
+          "keyPoints": [
+            "Umumlashgan π-bulut benzolga yuqori barqarorlik (aromatiklik) beradi",
+            "Benzol o'ziga xos hidli, suvdan yengil rangsiz suyuqlik (zaharli)"
+          ]
+        },
+        {
+          "heading": "Benzolning kimyoviy xossalari",
+          "content": "Alkenlardan farqli o'laroq, benzol bromli suv va KMnO₄ ni rangsizlantirmaydi! U asosan katalizator ishtirokida o'rin olish reaksiyalariga kirishadi: FeBr₃ ishtirokida brombenzol, H₂SO₄ ishtirokida nitrolanganda nitrobenzol beradi.",
+          "keyPoints": [
+            "Qattiq sharoitda (Ni, t°) H₂ ni biriktirib siklogeksan (C₆H₁₂) beradi",
+            "Benzolning yonishi tutunli alanga bilan kechadi (uglerod ulushi 92,3%)"
+          ]
+        },
+        {
+          "heading": "Qo'llanilishi",
+          "content": "Benzol va toluol bo'yoqlar, dori-darmonlar (aspirin), portlovchi moddalar, erituvchilar va sintetik polimerlar (stirol, kapron) olishda muhim xomashyodir.",
+          "keyPoints": [
+            "Benzol neftni qayta ishlash (reforming) va toshko'mir smolasidan olinadi",
+            "Toluol KMnO₄ ta'sirida benzoy kislotaga oksidlanadi"
+          ]
+        }
+      ],
+      "summary": "Benzol (C₆H₆) barqaror umumlashgan 6π-elektron halqasi tufayli alkenlar kabi oson birikmaydi, balki o'rin olish reaksiyalariga moyil bo'ladi."
+    },
+    "model3D": {
+      "type": "benzene",
+      "title": "Benzol halqasi (C₆H₆) 3D modeli",
+      "description": "Oltita sp² uglerod atomidan tuzilgan yassi oltiburchak, 6 ta vodorod va halqa usti-ostidagi delokalizatsiyalangan π-elektron halqasi.",
+      "components": [
+        { "id": "hex-ring", "name": "6 ta C atomi (Oltiburchak)", "color": "#1E293B", "description": "Teng uzunlikdagi bog'lar hosil qiluvchi yassi halqa." },
+        { "id": "pi-ring", "name": "Umumlashgan π-elektron halqasi", "color": "#8B5CF6", "description": "Halqa bo'ylab tekis taqsimlangan 6 ta delokalizatsiyalangan elektron." },
+        { "id": "hydrogens", "name": "6 ta H atomi", "color": "#F8FAFC", "description": "Oltiburchak tashqi burchaklariga birikkan vodorodlar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Benzolning molekulyar formulasi qaysi?",
+        "options": ["C₆H₁₄", "C₆H₁₂", "C₆H₆", "C₆H₁₀"],
+        "correctAnswer": 2,
+        "explanation": "Benzol 6 ta uglerod va 6 ta vodorod atomidan (C₆H₆) iborat."
+      },
+      {
+        "question": "Benzoldagi uglerod-uglerod bog'lari uzunligi qanday xususiyatga ega?",
+        "options": ["3 tasi qisqa, 3 tasi uzun", "Barcha 6 ta bog' uzunligi mutlaqo bir xil (0,140 nm)", "Har xil uzunlikda", "Faqat bitta qo'sh bog'li"],
+        "correctAnswer": 1,
+        "explanation": "6 ta π-elektronning halqa bo'ylab teng taqsimlanishi barcha bog'larni tenglashtiradi."
+      },
+      {
+        "question": "Benzol oddiy sharoitda bromli suv bilan qanday ta'sirlashadi?",
+        "options": ["Darhol rangsizlantiradi", "Reaksiyaga kirishmaydi (rangsizlantirmaydi)", "Portlaydi", "Cho'kma beradi"],
+        "correctAnswer": 1,
+        "explanation": "Aromatik halqa barqarorligi tufayli benzol bromli suvni rangsizlantirmaydi."
+      },
+      {
+        "question": "Benzolning halqasimon tuzilishini birinchi bo'lib kim taklif qilgan?",
+        "options": ["F. Kekule", "D. Mendeleyev", "A. Butlerov", "M. Faradey"],
+        "correctAnswer": 0,
+        "explanation": "Avgust Kekule 1865-yilda benzolning siklik formulasini taklif etgan."
+      },
+      {
+        "question": "Benzol katalizator ishtirokida to'liq gidrogenlanganda (3H₂ qo'shilsa) qaysi modda hosil bo'ladi?",
+        "options": ["Geksan", "Siklogeksan (C₆H₁₂)", "Toluol", "Etilen"],
+        "correctAnswer": 1,
+        "explanation": "C₆H₆ + 3H₂ → C₆H₁₂ (siklogeksan)."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-10-5",
+    "subject": "kimyo",
+    "grade": 10,
+    "title": "Spirtlar va gidroksil guruhi",
+    "introduction": "Spirtlar — uglevodorod radikali bilan bog'langan bir yoki bir nechta gidroksil (–OH) funksional guruhiga ega organik birikmalardir. Eng mashhur vakillari metanol (CH₃OH) va etanol (C₂H₅OH).",
+    "objectives": [
+      "Funksional –OH guruhi va vodorod bog'ining spirtlar xossasiga ta'sirini bilish",
+      "Bir atomli (etanol) va ko'p atomli (glitserin) spirtlarni farqlash",
+      "Spirtlarning metall natriy bilan reaksiyasi va oksidlanishini tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Gidroksil guruhi (–OH)", "definition": "Spirtlarning kimyoviy xossalarini belgilovchi funksional guruh." },
+      { "term": "Glitserin", "definition": "Uchta –OH guruhiga ega uch atomli shirin ta'mli spirt." },
+      { "term": "Eterifikatsiya", "definition": "Spirt va karbon kislota orasida murakkab efir hosil bo'lish reaksiyasi." }
+    ],
+    "wikipediaQuery": { "uz": "Spirtlar", "en": "Alcohol (chemistry)" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Tuzilishi va vodorod bog'lari",
+          "content": "Bir atomli to'yingan spirtlarning umumiy formulasi CₙH₂ₙ₊₁OH. Spirtlar orasida vodorod bog'lari mavjudligi sababli ular orasida gaz modda yo'q: metanol va etanol suyuqlik (qaynash nuqtasi 64,7 °C va 78,3 °C) bo'lib, suvda yaxshi eriydi.",
+          "keyPoints": [
+            "Metanol (CH₃OH) — o'ta zaharli modda, oz miqdori ham ko'rlik va o'limga olib keladi",
+            "Etanol tibbiyotda antiseptik va sanoatda erituvchi sifatida ishlatiladi"
+          ]
+        },
+        {
+          "heading": "Spirtlarning kimyoviy xossalari",
+          "content": "Spirtlar ishqoriy metallar bilan vodorod ajratib reaksiya beradi: 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂↑. Qizdirilgan mis (II) oksidi (CuO) ta'sirida etanal (aldegid) gacha oksidlanadi. Kislotalar bilan murakkab efirlar, H₂SO₄ ishtirokida suv ajratib alkenlar (degidratatsiya) hosil qiladi.",
+          "keyPoints": [
+            "Alkogolyatlar suv ta'sirida oson gidrolizlanadi",
+            "Etanol havo kislorodida havorang alanga bilan yonadi"
+          ]
+        },
+        {
+          "heading": "Ko'p atomli spirtlar: Etilenglikol va Glitserin",
+          "content": "Etilenglikol (ikki atomli) avtomobillarda antifriz tayyorlashda, glitserin (uch atomli) esa kosmetika, tibbiyot va nitroglitserin ishlab chiqarishda qo'llaniladi. Ko'p atomli spirtlar yangi cho'ktirilgan Cu(OH)₂ ni eritib, tiniq to'q ko'k eritma beradi (sifat reaksiyasi).",
+          "keyPoints": [
+            "Yorqin ko'k eritma — ko'p atomli spirtlarning sifat reaksiyasi",
+            "Glitserin namlikni yaxshi ushlab turadi"
+          ]
+        }
+      ],
+      "summary": "–OH guruhiga ega spirtlar vodorod bog'lari tufayli yuqori qaynash haroratiga ega bo'lib, metallar, kislotalar va oksidlovchilar bilan reaksiyaga kirishadi."
+    },
+    "model3D": {
+      "type": "alcohols",
+      "title": "Etanol (CH₃–CH₂–OH) 3D modeli",
+      "description": "Etil radikali (C₂H₅) va qutbli gidroksil (–OH) funksional guruhining fazoviy tuzilishi.",
+      "components": [
+        { "id": "ethyl", "name": "Uglevodorod zanjiri (C₂H₅)", "color": "#334155", "description": "Ikkita sp³ uglerod va 5 ta vodoroddan iborat qism." },
+        { "id": "hydroxyl-o", "name": "Kislorod atomi (–O–)", "color": "#EF4444", "description": "Vodorod bog'i hosil qilishga mas'ul manfiy qutb." },
+        { "id": "hydroxyl-h", "name": "Gidroksil vodorodi (–H)", "color": "#38BDF8", "description": "Natriy bilan oson almashinadigan harakatchan vodorod." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Spirtlarning asosiy funksional guruhi qaysi?",
+        "options": ["–COOH", "–OH (gidroksil)", "–CHO", "–NH₂"],
+        "correctAnswer": 1,
+        "explanation": "Spirtlar molekulasida uglerod bilan bog'langan –OH gidroksil guruhi mavjud."
+      },
+      {
+        "question": "Ko'p atomli spirtlarni (masalan, glitserinni) aniqlash uchun qaysi reaktiv ishlatiladi?",
+        "options": ["Bromli suv", "Yangi cho'ktirilgan mis (II) gidroksid — Cu(OH)₂", "Yod eritmasi", "Kumush oksidi"],
+        "correctAnswer": 1,
+        "explanation": "Ko'p atomli spirtlar Cu(OH)₂ bilan yorqin to'q ko'k rangli eritma hosil qiladi."
+      },
+      {
+        "question": "Nima uchun etanolning qaynash harorati (+78,3 °C) unga massasi yaqin etannikidan (−88,6 °C) ancha yuqori?",
+        "options": ["Massasi og'ir", "Spirt molekulalari orasida vodorod bog'lari mavjudligi uchun", "Kislorod borligi uchun", "Ion panjarali bo'lgani uchun"],
+        "correctAnswer": 1,
+        "explanation": "–OH guruhlari molekulalararo kuchli vodorod bog'lari hosil qiladi."
+      },
+      {
+        "question": "Etanol metall natriy bilan reaksiyaga kirishganda qaysi gaz ajraladi?",
+        "options": ["Kislorod", "Vodorod (H₂)", "Karbonat angidrid", "Etilen"],
+        "correctAnswer": 1,
+        "explanation": "2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂↑."
+      },
+      {
+        "question": "Qaysi modda uch atomli spirt hisoblanadi?",
+        "options": ["Metanol", "Etilenglikol", "Glitserin", "Etanol"],
+        "correctAnswer": 2,
+        "explanation": "Glitserin (propan-1,2,3-triol) molekulasida 3 ta gidroksil guruhi bor."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-10-6",
+    "subject": "kimyo",
+    "grade": 10,
+    "title": "Uglevodlar: glyukoza va kraxmal",
+    "introduction": "Uglevodlar — tirik organizmlarning asosiy energiya manbai va o'simliklarning tayanch moddasi bo'lib, ko'pchiligining umumiy formulasi Cₙ(H₂O)ₘ ko'rinishida yoziladi.",
+    "objectives": [
+      "Monosaxarid (glyukoza), disaxarid (saxaroza) va polisaxarid (kraxmal, sellyuloza) larni farqlash",
+      "Glyukozaning ikki xil funksional guruhli (aldegid + spirt) xossalarini bilish",
+      "Kraxmal va sellyuloza tuzilishidagi farqni tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Glyukoza (C₆H₁₂O₆)", "definition": "Uzum shakari — hujayralar uchun asosiy energiya manbai bo'lgan monosaxarid." },
+      { "term": "Kraxmal", "definition": "Alfa-glyukoza qoldiqlaridan tuzilgan zaxira polisaxarid (yod bilan ko'karadi)." },
+      { "term": "Sellyuloza", "definition": "Beta-glyukozadan tuzilgan tolali o'simlik hujayra devori polisaxaridi." }
+    ],
+    "wikipediaQuery": { "uz": "Uglevodlar", "en": "Carbohydrate" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Glyukoza — aldegidospirt",
+          "content": "Glyukoza (C₆H₁₂O₆) molekulasida ham 5 ta –OH guruhi (ko'p atomli spirt xossasi: Cu(OH)₂ bilan ko'k eritma), ham 1 ta aldegid –CHO guruhi (kumush ko'zgu reaksiyasi) mavjud. Achitqi ta'sirida glyukoza etanolga (spirtli bijg'ish) yoki sut kislotaga aylanadi.",
+          "keyPoints": [
+            "Suvda eritmada glyukoza halqasimon (α va β) shaklda bo'ladi",
+            "Qonda glyukoza miqdori ~0,1% atrofida saqlanadi"
+          ]
+        },
+        {
+          "heading": "Disaxaridlar: Saxaroza",
+          "content": "Shakarqamish va qand lavlagidan olinadigan oddiy oq shakar — saxaroza (C₁₂H₂₂O₁₁) bir molekula glyukoza va bir molekula fruktozadan tashkil topgan. Kislota ta'sirida gidrolizlanib yana glyukoza va fruktozaga ajraladi.",
+          "keyPoints": [
+            "Sut tarkibidagi disaxarid — laktoza",
+            "Saxaroza suvda juda yaxshi eriydi"
+          ]
+        },
+        {
+          "heading": "Polisaxaridlar: Kraxmal va Sellyuloza",
+          "content": "Ikkalasining ham umumiy formulasi (C₆H₁₀O₅)ₙ, ammo kraxmal α-glyukozadan tarmoqlangan shaklga ega bo'lib, odamda hazm bo'ladi va yod bilan to'q ko'k rang beradi. Sellyuloza esa β-glyukozadan tekis tolalar hosil qiladi (paxta, yog'och, qog'oz).",
+          "keyPoints": [
+            "Kraxmal o'simliklarda energiya zaxirasi (kartoshka, guruch)",
+            "Paxta tolasi 95% dan ortiq toza sellyulozadan iborat"
+          ]
+        }
+      ],
+      "summary": "Uglevodlar oddiy monosaxaridlardan (glyukoza) murakkab biopolimerlargacha (kraxmal, sellyuloza) bo'lgan eng muhim bioorganik moddalardir."
+    },
+    "model3D": {
+      "type": "carbohydrates",
+      "title": "Glyukoza halqasi va Polisaxarid zanjiri 3D modeli",
+      "description": "Olti a'zoli glyukoza halqasi hamda glikozid bog'lar orqali zanjirlangan kraxmal/sellyuloza fragmenti.",
+      "components": [
+        { "id": "pyranose", "name": "Glyukoza halqasi (C₅O)", "color": "#38BDF8", "description": "5 ta uglerod va 1 ta kisloroddan tuzilgan halqa." },
+        { "id": "oh-groups", "name": "Gidroksil guruhlari (–OH)", "color": "#EF4444", "description": "Suvda eruvchanlik va shirin ta'mni ta'minlovchi guruhlar." },
+        { "id": "glycosidic", "name": "Glikozid bog'lari", "color": "#FACC15", "description": "Monosaxaridlarni kraxmal zanjiriga bog'lovchi kislorod ko'prigi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Glyukoza molekulasining tarkibi va formulasi qaysi?",
+        "options": ["C₅H₁₀O₅", "C₆H₁₂O₆", "C₁₂H₂₂O₁₁", "(C₆H₁₀O₅)ₙ"],
+        "correctAnswer": 1,
+        "explanation": "Glyukoza olti uglerodli geksoza — C₆H₁₂O₆."
+      },
+      {
+        "question": "Kraxmalni laboratoriya va uy sharoitida qaysi reaktiv yordamida aniqlash mumkin?",
+        "options": ["Bromli suv", "Yod spirtli eritmasi (ko'k rang)", "Fenolftalein", "Lakmus"],
+        "correctAnswer": 1,
+        "explanation": "Kraxmal spirali ichiga yod molekulalari kirib to'q ko'k rang hosil qiladi."
+      },
+      {
+        "question": "Paxta tolasining asosini tashkil etuvchi polisaxarid qaysi?",
+        "options": ["Kraxmal", "Glikogen", "Sellyuloza", "Saxaroza"],
+        "correctAnswer": 2,
+        "explanation": "Paxta deyarli sof tabiiy sellyulozadan iborat."
+      },
+      {
+        "question": "Saxaroza (C₁₂H₂₂O₁₁) gidrolizlanganda qanday monosaxaridlar hosil bo'ladi?",
+        "options": ["Ikki molekula glyukoza", "Glyukoza va fruktoza", "Glyukoza va galaktoza", "Riboza va dezoksiriboza"],
+        "correctAnswer": 1,
+        "explanation": "C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ (glyukoza) + C₆H₁₂O₆ (fruktoza)."
+      },
+      {
+        "question": "Glyukoza tarkibida bir vaqtning o'zida qaysi funksional guruhlar uchraydi?",
+        "options": ["Amin va karboksil", "Gidroksil (–OH) va aldegid (–CHO)", "Nitro va sulfoguruh", "Faqat efir guruhi"],
+        "correctAnswer": 1,
+        "explanation": "Shu sababli glyukoza ham spirtlar, ham aldegidlar kabi reaksiyaga kirishadi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-11-1",
+    "subject": "kimyo",
+    "grade": 11,
+    "title": "Aminokislotalar va peptid bog'",
+    "introduction": "Aminokislotalar — molekulasida ham asosli amin guruhi (–NH₂), ham kislotali karboksil guruhi (–COOH) saqlovchi amfoter organik birikmalardir. Ular oqsillarning qurilish g'ishtlaridir.",
+    "objectives": [
+      "Aminokislotalarning amfoterlik xususiyatini va bipolyar ion (svitter-ion) shaklini bilish",
+      "Glitsin va alanin tuzilishini yozish",
+      "Peptid (amid) bog'ining hosil bo'lish mexanizmini tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Amfoterlik", "definition": "Ham kislotalar, ham asoslar bilan reaksiyaga kirisha olish xususiyati." },
+      { "term": "Peptid bog'", "definition": "Bir aminokislotaning –COOH va ikkinchisining –NH₂ guruhi orasidagi –CO–NH– bog'i." },
+      { "term": "Bipolyar ion", "definition": "H⁺ protoni –COOH dan –NH₂ ga o'tishi natijasida hosil bo'lgan ichki tuz (⁺H₃N–CH₂–COO⁻)." }
+    ],
+    "wikipediaQuery": { "uz": "Aminokislotalar", "en": "Amino acid" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Aminokislotalarning tuzilishi va amfoterligi",
+          "content": "Tirik organizmlardagi oqsillarni quruvchi 20 ta α-aminokislotaning barchasida markaziy α-uglerod atomiga –NH₂, –COOH, –H va yon radikal (–R) birikkan. Eng oddiy aminokislota — glitsin (aminosirka kislota: NH₂–CH₂–COOH).",
+          "keyPoints": [
+            "–COOH guruhi kislotali (ishqorlar bilan tuz beradi)",
+            "–NH₂ guruhi asosli (HCl kabi kislotalar bilan tuz beradi)"
+          ]
+        },
+        {
+          "heading": "Peptid bog' va dipeptidlar",
+          "content": "Bir aminokislotaning karboksil (–COOH) guruhi ikkinchisining amin (–NH₂) guruhi bilan ta'sirlashganda suv molekulasi ajralib chiqib, peptid bog'i (–CO–NH–) hosil bo'ladi. Shunday qilib dipeptid, tripeptid va polipeptidlar (oqsillar) quriladi.",
+          "keyPoints": [
+            "Reaksiya polikondensatsiya turiga kiradi (H₂O ajraladi)",
+            "N ta aminokislota zanjirida (N−1) ta peptid bog'i bo'ladi"
+          ]
+        },
+        {
+          "heading": "Almashtirib bo'lmaydigan aminokislotalar",
+          "content": "Odam organizmi 20 ta aminokislotaning bir qismini o'zi sintezlay oladi, ammo 8–10 tasini (almashtirib bo'lmaydigan aminokislotalar: lizin, valin, leysin va b.) faqat ovqat (go'sht, tuxum, dukkaklilar) orqali olishi shart.",
+          "keyPoints": [
+            "Oqsil yetishmovchiligi o'sish va immunitetni susaytiradi",
+            "Aminokislotalar o'g'itlar va dori vositalari ishlab chiqarishda qo'llaniladi"
+          ]
+        }
+      ],
+      "summary": "Amfoter aminokislotalar –COOH va –NH₂ guruhlari o'rtasida suv ajratib peptid bog'i hosil qilish orqali polipeptid va oqsillarni yaratadi."
+    },
+    "model3D": {
+      "type": "amino-acids",
+      "title": "Aminokislota va Peptid bog' 3D modeli",
+      "description": "α-uglerod markazi, ko'k amin guruhi (–NH₂), qizil karboksil guruhi (–COOH) va ikki aminokislotani biriktiruvchi peptid ko'prigi.",
+      "components": [
+        { "id": "alpha-c", "name": "Alfa-uglerod (Cα)", "color": "#1E293B", "description": "Aminokislota markazidagi xiral/markaziy uglerod." },
+        { "id": "amino", "name": "Amin guruhi (–NH₂)", "color": "#2563EB", "description": "Asos xossasini beruvchi azotli guruh." },
+        { "id": "carboxyl", "name": "Karboksil guruhi (–COOH)", "color": "#EF4444", "description": "Kislota xossasini beruvchi guruh." },
+        { "id": "peptide-bond", "name": "Peptid bog' (–CO–NH–)", "color": "#FACC15", "description": "Polipeptid zanjirini tutib turuvchi mustahkam bog'." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Aminokislotalarning amfoterlik xossasi qaysi ikki guruh borligiga bog'liq?",
+        "options": ["–OH va –CHO", "–NH₂ (asos) va –COOH (kislota)", "–NO₂ va –Cl", "–CH₃ va –C₆H₅"],
+        "correctAnswer": 1,
+        "explanation": "Amin guruhi asos, karboksil guruhi esa kislota xossasini namoyon qiladi."
+      },
+      {
+        "question": "Aminokislotalarni oqsil zanjiriga birlashtiruvchi bog' qanday ataladi?",
+        "options": ["Efir bog'", "Peptid bog' (–CO–NH–)", "Glikozid bog'", "Ion bog'"],
+        "correctAnswer": 1,
+        "explanation": "Peptid bog' –COOH va –NH₂ guruhlari orasida suv ajralishi bilan hosil bo'ladi."
+      },
+      {
+        "question": "Eng sodda aminokislota — glitsinning formulasi qaysi?",
+        "options": ["CH₃–COOH", "NH₂–CH₂–COOH", "C₂H₅NH₂", "CH₃–CH(NH₂)–COOH"],
+        "correctAnswer": 1,
+        "explanation": "Glitsin (aminosirka kislota) formulasi NH₂–CH₂–COOH dir."
+      },
+      {
+        "question": "10 ta aminokislota qoldig'idan tuzilgan chiziqli polipeptidda nechta peptid bog'i bo'ladi?",
+        "options": ["10 ta", "9 ta", "11 ta", "5 ta"],
+        "correctAnswer": 1,
+        "explanation": "N ta monomer chiziqli zanjirida (N − 1) ta bog' bo'ladi: 10 − 1 = 9."
+      },
+      {
+        "question": "Peptid bog' hosil bo'lishida qaysi kichik molekula ajralib chiqadi?",
+        "options": ["CO₂", "H₂O (Suv)", "NH₃", "H₂"],
+        "correctAnswer": 1,
+        "explanation": "–COOH dan OH va –NH₂ dan H chiqib suv (H₂O) hosil bo'ladi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-11-2",
+    "subject": "kimyo",
+    "grade": 11,
+    "title": "Oqsillarning fazoviy tuzilishi",
+    "introduction": "Oqsillar (proteinlar) — yuqori molekulyar tabiiy polipeptidlar bo'lib, hujayraning qurilish materiali, fermenti, tashuvchisi va himoyachisi vazifasini bajaradi.",
+    "objectives": [
+      "Oqsilning 1-, 2-, 3- va 4-lamchi tuzilishini barqarorlashtiruvchi kimyoviy bog'larni bilish",
+      "Oqsilning sifat reaksiyalari (biuret, ksantoprotein) bilan tanishish",
+      "Gidroliz va denaturatsiya orasidagi farqni tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Disulfid ko'prik (–S–S–)", "definition": "Sistein aminokislotalari orasidagi oqsilning uchlamchi shaklini mustahkamlovchi kovalent bog'." },
+      { "term": "Biuret reaksiyasi", "definition": "Peptid bog'larga Cu(OH)₂ ta'sirida binafsha rang hosil bo'lishi." },
+      { "term": "Ksantoprotein reaksiyasi", "definition": "Aromatik aminokislotali oqsillarning konsentrlangan HNO₃ dan sariq rangga bo'yalishi." }
+    ],
+    "wikipediaQuery": { "uz": "Oqsil tuzilishi", "en": "Protein structure" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Tuzilish darajalari va kimyoviy bog'lar",
+          "content": "Birlamchi tuzilish peptid bog'lar bilan, ikkilamchi (α-spiral, β-varaq) vodorod bog'lari bilan, uchlamchi globula esa disulfid (–S–S–), ion va gidrofob ta'sirlar bilan ushlab turiladi. Gemoglobin 4 ta subbirlikdan iborat to'rtlamchi tuzilishga ega.",
+          "keyPoints": [
+            "Birlamchi ketma-ketlik genetik kod (DNK) bilan belgilanadi",
+            "Temir saqlovchi gemoglobin kislorodni tashiydi"
+          ]
+        },
+        {
+          "heading": "Oqsilning kimyoviy xossalari: Gidroliz va Denaturatsiya",
+          "content": "Denaturatsiyada (qizdirish, spirt, og'ir metall tuzlari) faqat 2-, 3-, 4-lamchi shakllar buziladi, birlamchi zanjir saqlanadi. Gidrolizda esa (kislota yoki ferment ta'sirida) peptid bog'lari uzilib, erkin aminokislotalar hosil bo'ladi.",
+          "keyPoints": [
+            "Og'ir metallardan zaharlanganda sut yoki tuxum oqi ichish ularni bog'lab qolishga yordam beradi",
+            "Gidroliz ovqat hazm qilish jarayonining asosidir"
+          ]
+        },
+        {
+          "heading": "Sifat reaksiyalari",
+          "content": "Oqsillarni aniqlash uchun ikkita asosiy reaksiya bor: Biuret reaksiyasi — ishqoriy muhitda CuSO₄ qo'shilganda to'q binafsha rang chiqishi (barcha oqsillar beradi); Ksantoprotein reaksiyasi — HNO₃ ta'sirida sariq rang berishi (aromatik halqali oqsillar).",
+          "keyPoints": [
+            "Jun va ipak yonganda kuygan pat hidi chiqadi (oqsil tolalar)",
+            "Biuret reaksiyasi peptid bog'lar mavjudligini isbotlaydi"
+          ]
+        }
+      ],
+      "summary": "Oqsillarning biologik faolligi peptid, vodorod va disulfid bog'lari bilan saqlanadigan murakkab fazoviy tuzilishiga bog'liq."
+    },
+    "model3D": {
+      "type": "proteins-chem",
+      "title": "Oqsil tuzilish darajalari 3D modeli",
+      "description": "Peptid zanjiri (1°), vodorod bog'li alfa-spiral (2°), disulfid ko'prikli globula (3°) va gemoglobin tetrameri (4°).",
+      "components": [
+        { "id": "primary", "name": "1° Peptid zanjiri", "color": "#38BDF8", "description": "Aminokislotalarning qat'iy ketma-ketligi." },
+        { "id": "secondary", "name": "2° Alfa-spiral", "color": "#8B5CF6", "description": "Vodorod bog'lari bilan o'ralgan spiral." },
+        { "id": "disulfide", "name": "3° Disulfid ko'priklar (–S–S–)", "color": "#FACC15", "description": "Uchlamchi globulani mahkamlovchi bog'lar." },
+        { "id": "heme", "name": "4° Gem (Fe²⁺) markazi", "color": "#EF4444", "description": "To'rtlamchi oqsil (gemoglobin) dagi kislorod bog'lovchi qism." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Oqsilning ikkilamchi (α-spiral) tuzilishini qaysi bog'lar ushlab turadi?",
+        "options": ["Ion bog'lar", "Vodorod bog'lari", "Metall bog'lar", "Efir bog'lar"],
+        "correctAnswer": 1,
+        "explanation": "Spiralning qo'shni o'ramlari orasidagi –CO...HN– vodorod bog'lari ikkilamchi shaklni saqlaydi."
+      },
+      {
+        "question": "Oqsillardagi peptid bog'larni aniqlovchi binafsha rangli sifat reaksiyasi qaysi?",
+        "options": ["Kumush ko'zgu", "Biuret reaksiyasi", "Yod reaksiyasi", "Bromlash"],
+        "correctAnswer": 1,
+        "explanation": "Ishqoriy muhitda mis (II) ionlari peptid bog'lar bilan binafsha kompleks beradi."
+      },
+      {
+        "question": "Oqsilning to'liq gidrolizi natijasida qanday moddalar hosil bo'ladi?",
+        "options": ["Glyukoza", "Aminokislotalar aralashmasi", "Yog' kislotalari", "Nukleotidlar"],
+        "correctAnswer": 1,
+        "explanation": "Gidrolizda peptid bog'lari suv ishtirokida uzilib, boshlang'ich aminokislotalar ajraladi."
+      },
+      {
+        "question": "Oqsilning uchlamchi tuzilishini mustahkamlovchi kovalent ko'prik qaysi element atomlari orasida hosil bo'ladi?",
+        "options": ["Fosfor (–P–P–)", "Oltingugurt (–S–S– disulfid)", "Xlor", "Kaliy"],
+        "correctAnswer": 1,
+        "explanation": "Sistein qoldiqlari orasida disulfid (–S–S–) bog'i shakllanadi."
+      },
+      {
+        "question": "Konsentrlangan nitrat kislota (HNO₃) oqsilga ta'sir etganda qanday rang hosil bo'ladi?",
+        "options": ["Yashil", "Sariq (Ksantoprotein)", "Qora", "Rangsiz"],
+        "correctAnswer": 1,
+        "explanation": "Aromatik halqa nitrolanishi tufayli sariq rang paydo bo'ladi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-11-3",
+    "subject": "kimyo",
+    "grade": 11,
+    "title": "Polimerlar va polimerlanish reaksiyasi",
+    "introduction": "Polimerlar (yunoncha «poli» — ko'p, «meros» — qism) — minglab kichik monomer zvenolarining birikishidan hosil bo'lgan ulkan makromolekulalardir. Plastmassa, kauchuk va sun'iy tolalar hayotimizning ajralmas qismidir.",
+    "objectives": [
+      "Monomer, strukturaviy zveno va polimerlanish darajasi (n) tushunchalarini bilish",
+      "Polimerlanish va polikondensatsiya reaksiyalarini farqlash",
+      "Termoplastik va termoreaktiv polimerlarni hamda ularni qayta ishlashni tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Monomer", "definition": "Polimer sintezida qatnashadigan boshlang'ich kichik molekula." },
+      { "term": "Polimerlanish darajasi (n)", "definition": "Makromolekulada takrorlanuvchi zvenolar soni." },
+      { "term": "Polikondensatsiya", "definition": "Yon mahsulot (masalan, H₂O) ajralib chiqishi bilan boradigan polimer olish usuli." }
+    ],
+    "wikipediaQuery": { "uz": "Polimerlar", "en": "Polymer" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Asosiy tushunchalar va olish usullari",
+          "content": "Polimerlanishda qo'sh bog'li monomerlar (etilen, propilen, stirol, vinilxlorid) qo'shimcha mahsulot chiqarmasdan birikadi. Polikondensatsiyada esa (kapron, lavsan, fenolformaldegid smola) suv yoki HCl ajralib chiqadi.",
+          "keyPoints": [
+            "Polietilen zvenosi: –CH₂–CH₂–",
+            "Makromolekulalar chiziqli, tarmoqlangan va to'rsimon tuzilishli bo'ladi"
+          ]
+        },
+        {
+          "heading": "Plastmassalar, kauchuklar va tolalar",
+          "content": "Chiziqli polimerlar (polietilen, polipropilen, PVX) qizdirilganda yumshaydi va qayta shakl berilishi mumkin (termoplastik). To'rsimon polimerlar (bakelit, vulkanizatsiyalangan rezina) esa qayta erimaydi (termoreaktiv). Tabiiy kauchukni oltingugurt bilan qizdirib (vulkanizatsiya) mustahkam rezina olinadi.",
+          "keyPoints": [
+            "Teflon (ftoroplast) issiqqa va kislotalarga o'ta chidamli",
+            "Polistirol va PVX qurilish hamda qadoqlashda keng qo'llaniladi"
+          ]
+        },
+        {
+          "heading": "Ekologiya va polimerlarni qayta ishlash",
+          "content": "Sintetik plastiklar tabiatda yuzlab yil chirimaydi. Shu bois plastik chiqindilarni saralash (PET, HDPE, PP belgilari), qayta ishlash va bioparchalanuvchi polimerlar yaratish dolzarb vazifadir.",
+          "keyPoints": [
+            "Termoplastik polimerlarni qayta eritib ishlatish mumkin",
+            "Biopolimerlar atrof-muhit ifloslanishini kamaytiradi"
+          ]
+        }
+      ],
+      "summary": "Polimerlar monomerlardan polimerlanish yoki polikondensatsiya orqali olinadigan yuqori molekulyar materiallardir."
+    },
+    "model3D": {
+      "type": "polymers",
+      "title": "Monomerdan Polimer zanjiriga 3D modeli",
+      "description": "Etilen monomerlarining qo'sh bog'i ochilib, uzun egiluvchan polietilen makromolekulasiga ulanishi.",
+      "components": [
+        { "id": "monomer", "name": "Monomerlar (CH₂=CH₂)", "color": "#F97316", "description": "Reaksiyaga kirishuvchi qo'sh bog'li boshlang'ich molekulalar." },
+        { "id": "chain", "name": "Polimer zanjiri (–CH₂–CH₂–)ₙ", "color": "#2563EB", "description": "Yuzlab takrorlanuvchi zvenolardan iborat makromolekula." },
+        { "id": "crosslink", "name": "Ko'ndalang bog'lar (Vulkanizatsiya)", "color": "#FACC15", "description": "Zanjirlarni elastik to'rga birlashtiruvchi oltingugurt ko'priklari." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Polimer makromolekulasini hosil qiluvchi boshlang'ich kichik molekula nima deyiladi?",
+        "options": ["Zveno", "Monomer", "Izomer", "Katalizator"],
+        "correctAnswer": 1,
+        "explanation": "Ko'p sonli monomerlar birikib polimerni hosil qiladi."
+      },
+      {
+        "question": "Qaysi jarayonda polimer bilan birga suv kabi qo'shimcha kichik molekula ajralib chiqadi?",
+        "options": ["Polimerlanish", "Polikondensatsiya", "Gidrogenlash", "Vulkanizatsiya"],
+        "correctAnswer": 1,
+        "explanation": "Polikondensatsiya funksional guruhlar orasida H₂O yoki NH₃ ajralishi bilan boradi."
+      },
+      {
+        "question": "Kauchukni oltingugurt bilan qizdirib elastik rezinaga aylantirish jarayoni nima?",
+        "options": ["Krekking", "Vulkanizatsiya", "Eterifikatsiya", "Elektroliz"],
+        "correctAnswer": 1,
+        "explanation": "Vulkanizatsiyada oltingugurt atomlari kauchuk zanjirlarini ko'ndalang bog'laydi."
+      },
+      {
+        "question": "Qizdirilganda yumshab, sovutilganda shaklini saqlaydigan qayta ishlanuvchi polimerlar qaysi?",
+        "options": ["Termoreaktiv", "Termoplastik", "Mineral", "Metallar"],
+        "correctAnswer": 1,
+        "explanation": "Polietilen, polipropilen kabi termoplastiklarni qayta eritib shakllash mumkin."
+      },
+      {
+        "question": "Polivinilxlorid (PVX) olish uchun qaysi monomer ishlatiladi?",
+        "options": ["CH₂=CH₂", "CH₂=CH–Cl (Vinilxlorid)", "C₆H₆", "CH₄"],
+        "correctAnswer": 1,
+        "explanation": "Vinilxloridning polimerlanishi natijasida PVX olinadi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-11-4",
+    "subject": "kimyo",
+    "grade": 11,
+    "title": "Elektroliz jarayoni va qo'llanilishi",
+    "introduction": "Elektroliz — elektrolit eritmasi yoki suyuqlanmasidan doimiy elektr toki o'tkazilganda elektrodlarda sodir bo'ladigan oksidlanish-qaytarilish reaksiyalaridir.",
+    "objectives": [
+      "Katod (−) da qaytarilish va Anod (+) da oksidlanish jarayonlarini bilish",
+      "Suyuqlanma va suvli eritma elektrolizining farqini tushunish",
+      "Elektrolizning sanoatda (alyuminiy, xlor, ishqor olish, galvanoplastika) qo'llanilishini o'rganish"
+    ],
+    "keyTerms": [
+      { "term": "Katod (−)", "definition": "Kationlar borib elektron oladigan (qaytarilish ketadigan) manfiy elektrod." },
+      { "term": "Anod (+)", "definition": "Anionlar borib elektron beradigan (oksidlanish ketadigan) musbat elektrod." },
+      { "term": "Elektrolit", "definition": "Suvda eriganda yoki suyuqlanganda ionlarga ajralib tok o'tkazuvchi modda." }
+    ],
+    "wikipediaQuery": { "uz": "Elektroliz", "en": "Electrolysis" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Elektrod jarayonlari",
+          "content": "Doimiy tok manbaiga ulangan idishda (elektrolizyorda) musbat kationlar manfiy katodga harakatlanadi va elektron olib qaytariladi. Manfiy anionlar esa musbat anodga borib elektron beradi va oksidlanadi.",
+          "keyPoints": [
+            "Katodda — qaytarilish, Anodda — oksidlanish",
+            "Suyuqlangan NaCl elektrolizida katodda sof Na, anodda Cl₂ gazi chiqadi"
+          ]
+        },
+        {
+          "heading": "Suvli eritmalar elektrolizi",
+          "content": "Suvli eritmada suv molekulalari ham raqobatlashadi. Katodda: faol metallar (Li dan Al gacha) o'rniga suvdan H₂ gazi ajraladi; o'rtacha metallarda (Zn–Fe) ham metall, ham H₂; passiv metallarda (Cu, Ag) sof metall cho'kadi. Anodda galogenidlar (Cl⁻, Br⁻) oson oksidlanadi, kislorodli kislota qoldiqlari (SO₄²⁻, NO₃⁻) o'rniga suvdan O₂ chiqadi.",
+          "keyPoints": [
+            "NaCl eritmasi elektrolizi: katodda H₂ va NaOH, anodda Cl₂ olinadi",
+            "CuSO₄ eritmasida katod mis bilan qoplanadi, anodda O₂ chiqadi"
+          ]
+        },
+        {
+          "heading": "Sanoatdagi ahamiyati",
+          "content": "Elektrolizsiz alyuminiy, magniy, natriy, xlor, ftor va o'ta toza mis olish imkonsiz. Shuningdek, buyumlarni yupqa oltin, kumush yoki xrom qatlami bilan qoplash (galvanostegiya) elektrolizga asoslangan.",
+          "keyPoints": [
+            "Alyuminiy Al₂O₃ ning kriolitdagi suyuqlanmasini elektroliz qilib olinadi",
+            "Faradey qonuni ajralgan modda massasini tok kuchi va vaqt bilan bog'laydi"
+          ]
+        }
+      ],
+      "summary": "Elektroliz elektr energiyasi hisobiga katodda qaytarilish va anodda oksidlanish jarayonlarini amalga oshirib, eng faol metallar va kimyoviy mahsulotlarni beradi."
+    },
+    "model3D": {
+      "type": "electrolysis",
+      "title": "Elektrolizyor (Katod va Anod) 3D modeli",
+      "description": "Elektrolit eritmasi ichidagi manfiy katod (−), musbat anod (+), ularga intilayotgan ionlar va ajralayotgan gaz pufakchalari.",
+      "components": [
+        { "id": "cathode", "name": "Katod (−)", "color": "#2563EB", "description": "Kationlar qaytariladigan va metall/H₂ ajraladigan elektrod." },
+        { "id": "anode", "name": "Anod (+)", "color": "#EF4444", "description": "Anionlar oksidlanadigan va Cl₂/O₂ chiqadigan elektrod." },
+        { "id": "ions", "name": "Harakatlanuvchi ionlar", "color": "#FACC15", "description": "Elektr maydonda qarama-qarshi qutbga suzuvchi zaryadlar." },
+        { "id": "bubbles", "name": "Ajralayotgan gaz pufakchalari", "color": "#BAE6FD", "description": "Elektrod sirtidan ko'tarilayotgan H₂ yoki Cl₂/O₂ gazlari." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Elektroliz jarayonida katodda qaysi jarayon sodir bo'ladi?",
+        "options": ["Oksidlanish", "Qaytarilish (elektron olish)", "Bug'lanish", "Filtrlash"],
+        "correctAnswer": 1,
+        "explanation": "Manfiy katodda kationlar yoki suv molekulalari elektron biriktirib qaytariladi."
+      },
+      {
+        "question": "Suyuqlangan NaCl elektroliz qilinganda katodda nima hosil bo'ladi?",
+        "options": ["Vodorod gazi", "Sof natriy (Na) metali", "Xlor gazi", "Natriy gidroksid"],
+        "correctAnswer": 1,
+        "explanation": "Suyuqlanmada suv bo'lmagani uchun Na⁺ ionlari qaytarilib metall natriy beradi."
+      },
+      {
+        "question": "NaCl ning suvli eritmasi elektrolizida katodda qaysi gaz ajraladi?",
+        "options": ["Kislorod", "Vodorod (H₂)", "Xlor", "Azot"],
+        "correctAnswer": 1,
+        "explanation": "Natriy faol metall bo'lgani uchun suvli eritmada uning o'rniga suv qaytarilib H₂ chiqadi."
+      },
+      {
+        "question": "CuSO₄ eritmasi elektrolizida anodda (inert elektrod) qaysi gaz ajraladi?",
+        "options": ["Vodorod", "Kislorod (O₂)", "Oltingugurt gazi", "Xlor"],
+        "correctAnswer": 1,
+        "explanation": "Kislorodli SO₄²⁻ anioni o'rniga suv oksidlanib kislorod (O₂) ajratadi."
+      },
+      {
+        "question": "Sanoatda alyuminiy metali qaysi usulda olinadi?",
+        "options": ["Vodorod bilan qaytarish", "Al₂O₃ ning kriolitdagi suyuqlanmasini elektroliz qilish", "Suvda eritish", "Yondirish"],
+        "correctAnswer": 1,
+        "explanation": "Alyuminiy juda faol metall bo'lgani uchun faqat suyuqlanma elektrolizi bilan olinadi."
+      }
+    ]
+  },
+  {
+    "id": "chemistry-11-5",
+    "subject": "kimyo",
+    "grade": 11,
+    "title": "Sanoat kimyoviy jarayonlari",
+    "introduction": "Kimyo sanoati — zamonaviy iqtisodiyotning tayanchi. Sulfat kislota, ammiak, mineral o'g'itlar va neftni qayta ishlash jarayonlari muvozanat, kinetika va kataliz qonunlariga asoslanadi.",
+    "objectives": [
+      "Sulfat kislota ishlab chiqarishning kontakt usuli bosqichlarini bilish",
+      "Ammiak sintezining (Gaber jarayoni) optimal sharoitlarini tushunish",
+      "Yashil kimyo va chiqindisiz texnologiya tamoyillarini izohlash"
+    ],
+    "keyTerms": [
+      { "term": "Kontakt usuli", "definition": "V₂O₅ katalizatorida SO₂ ni SO₃ ga oksidlab H₂SO₄ olish sanoat usuli." },
+      { "term": "Gaber jarayoni", "definition": "Azot va vodoroddan temir katalizatorida yuqori bosimda ammiak olish." },
+      { "term": "Yashil kimyo", "definition": "Atrof-muhitga zararli chiqindilarni kamaytirishga qaratilgan zamonaviy kimyo yo'nalishi." }
+    ],
+    "wikipediaQuery": { "uz": "Kimyo sanoati", "en": "Chemical industry" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Sulfat kislota ishlab chiqarish (Kontakt usuli)",
+          "content": "Jarayon 3 bosqichda boradi: 1) Oltingugurt yoki pirit (FeS₂) ni yoqib SO₂ olish; 2) V₂O₅ katalizatori yordamida 450 °C da SO₂ ni SO₃ ga oksidlash; 3) SO₃ ni suvga emas, konsentrlangan H₂SO₄ ga yuttirib oleum olish va keyin suyultirish (suvda eritilsa kislota tumani hosil bo'ladi).",
+          "keyPoints": [
+            "Sulfat kislota «kimyo sanoatining noni» deb ataladi",
+            "Mineral o'g'itlar, akkumulyatorlar va bo'yoqlar olishda ishlatiladi"
+          ]
+        },
+        {
+          "heading": "Ammiak sintezi va azotli o'g'itlar",
+          "content": "Gaber-Bosh jarayonida havodan olingan N₂ va tabiiy gazdan olingan H₂ 20–30 MPa bosimda, 450–500 °C haroratda g'ovak temir katalizatori ustida NH₃ ga aylanadi. Reaksiyaga kirishmagan gazlar sirkulyatsiya bilan qaytariladi.",
+          "keyPoints": [
+            "Ammiakdan nitrat kislota, selitra va karbamid o'g'itlari ishlab chiqariladi",
+            "Qarshi oqim va issiqlik almashinuvi energiyani tejaydi"
+          ]
+        },
+        {
+          "heading": "Neftni qayta ishlash va Yashil kimyo",
+          "content": "Neft rektifikatsiya kolonnasida qaynash haroratiga qarab benzin, kerosin, dizel va mazutga ajratiladi, og'ir fraksiyalar esa krekking orqali yengillashtiriladi. Zamonaviy zavodlarda chiqindi gazlar ushlab qolinib, suv aylanma tizimda tozalanadi.",
+          "keyPoints": [
+            "Katalitik krekking benzin oktan sonini oshiradi",
+            "Chiqindisiz ishlab chiqarish ekologik xavfsizlikni ta'minlaydi"
+          ]
+        }
+      ],
+      "summary": "Sanoat kimyoviy jarayonlari kataliz, issiqlik almashinuvi, sirkulyatsiya va yashil texnologiyalar orqali yuqori unumdorlikka erishadi."
+    },
+    "model3D": {
+      "type": "industrial-chemistry",
+      "title": "Sanoat reaktori va rektifikatsiya kolonnasi 3D modeli",
+      "description": "Katalitik kontakt reaktori, issiqlik almashinuvchisi va neft fraksiyalari ajraladigan rektifikatsiya minorasi.",
+      "components": [
+        { "id": "furnace", "name": "Xomashyo qizdirish bloki", "color": "#F97316", "description": "Reagentlarni optimal haroratga yetkazuvchi pech." },
+        { "id": "reactor", "name": "Katalitik reaktor (V₂O₅ / Fe)", "color": "#8B5CF6", "description": "Asosiy kimyoviy o'zgarish kechadigan qavatli minora." },
+        { "id": "column", "name": "Rektifikatsiya kolonnasi", "color": "#38BDF8", "description": "Moddalarni qaynash haroratiga ko'ra ajratuvchi minora." },
+        { "id": "recycle", "name": "Sirkulyatsiya quvurlari", "color": "#10B981", "description": "Reaksiyaga kirishmagan gazlarni qaytaruvchi ekologik halqa." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Kontakt usulida SO₂ ni SO₃ ga oksidlashda qaysi katalizator qo'llaniladi?",
+        "options": ["G'ovak temir", "Vanadiy (V) oksidi — V₂O₅", "Mis (II) oksidi", "Nikel"],
+        "correctAnswer": 1,
+        "explanation": "SO₂ + O₂ ⇌ 2SO₃ bosqichida V₂O₅ katalizatori ishlatiladi."
+      },
+      {
+        "question": "Nima uchun sanoatda SO₃ gazi to'g'ridan-to'g'ri suvga emas, konsentrlangan sulfat kislotaga yuttiriladi?",
+        "options": ["Suv qimmat bo'lgani uchun", "Suvda eritilganda zich kislota tumani hosil bo'lishining oldini olish uchun", "Reaksiya ketmagani uchun", "Rang o'zgarmasligi uchun"],
+        "correctAnswer": 1,
+        "explanation": "SO₃ suv bilan ko'p issiqlik chiqarib, tutashmaydigan sulfat kislota tumanini hosil qiladi."
+      },
+      {
+        "question": "Ammiak sintezi (Gaber jarayoni) da qaysi katalizator ishlatiladi?",
+        "options": ["Platina", "G'ovak temir (Fe)", "V₂O₅", "Oltin"],
+        "correctAnswer": 1,
+        "explanation": "N₂ + 3H₂ ⇌ 2NH₃ reaksiyasi uchun promotrli temir katalizatori qo'llaniladi."
+      },
+      {
+        "question": "Neftning og'ir uglevodorodlarini parchalab benzin olish jarayoni nima deyiladi?",
+        "options": ["Distillash", "Krekking", "Elektroliz", "Gidratatsiya"],
+        "correctAnswer": 1,
+        "explanation": "Krekking yuqori haroratda uzun uglevodorod zanjirlarini kalta zanjirlarga uzishdir."
+      },
+      {
+        "question": "«Kimyo sanoatining noni» deb qaysi mahsulotga aytiladi?",
+        "options": ["Osh tuzi", "Sulfat kislota (H₂SO₄)", "Metan", "Polietilen"],
+        "correctAnswer": 1,
+        "explanation": "Sulfat kislota ishlab chiqarish hajmi va qo'llanish ko'lami jihatidan kimyo sanoatining asosidir."
+      }
+    ]
+  }
+]

@@ -1,0 +1,2885 @@
+[
+  {
+    "id": "biology-5-1",
+    "subject": "biologiya",
+    "grade": 5,
+    "title": "O'simlik hujayrasi tuzilishi",
+    "introduction": "Barcha o'simliklar mikroskopik kichik g'ishtchalar — hujayralardan tuzilgan. O'simlik hujayrasi o'zining mustahkam qobig'i, yashil xloroplastlari va katta vakuolasi bilan hayvon hujayrasidan farq qiladi.",
+    "objectives": [
+      "O'simlik hujayrasining asosiy qismlarini bilish",
+      "Xloroplast va hujayra devorining vazifasini tushuntirish",
+      "3D model yordamida organoidlar joylashuvini farqlash"
+    ],
+    "keyTerms": [
+      { "term": "Hujayra devori", "definition": "Sellyulozadan tashkil topgan mustahkam tashqi qobiq." },
+      { "term": "Xloroplast", "definition": "Yorug'lik energiyasi yordamida ozuqa hosil qiluvchi yashil organoid." },
+      { "term": "Vakuola", "definition": "Hujayra shirasi va suvni saqlovchi yirik bo'shliq." }
+    ],
+    "wikipediaQuery": { "uz": "Oʻsimlik hujayrasi", "en": "Plant cell" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Hujayra devori va membrana",
+          "content": "O'simlik hujayrasining eng tashqi qismini sellyulozadan iborat qattiq hujayra devori o'rab turadi. U o'simlikka tayanch va aniq shakl beradi. Devor ostida esa yupqa plazmatik membrana joylashgan bo'lib, u hujayraga suv va foydali moddalarni tanlab o'tkazadi.",
+          "keyPoints": [
+            "Hujayra devori o'simlikka mustahkamlik beradi",
+            "Plazmatik membrana moddalar almashinuvini nazorat qiladi"
+          ]
+        },
+        {
+          "heading": "Yadro va sitoplazma",
+          "content": "Hujayraning ichki muhiti sitoplazma deb ataladigan yarim suyuq moddadan iborat. Unda barcha organoidlar suzib yuradi. Yadro esa hujayraning boshqaruv markazi bo'lib, irsiy axborotni (DNK) saqlaydi va hujayra bo'linishini boshqaradi.",
+          "keyPoints": [
+            "Yadro irsiy ma'lumotni saqlaydi va jarayonlarni boshqaradi",
+            "Sitoplazma organoidlarni o'zaro bog'laydi"
+          ]
+        },
+        {
+          "heading": "Xloroplastlar va markaziy vakuola",
+          "content": "O'simlik hujayralari yashil rangini xlorofill pigmentiga ega xloroplastlar tufayli oladi. Xloroplastlarda fotosintez jarayoni ketadi. Katta markaziy vakuola suv, shakar va tuzlarni to'plab, hujayraning tarang (turgor) holatini ushlab turadi.",
+          "keyPoints": [
+            "Xloroplastlar quyosh nuri yordamida glyukoza ishlab chiqaradi",
+            "Vakuola suv zaxirasi va ichki bosimni ta'minlaydi"
+          ]
+        }
+      ],
+      "summary": "O'simlik hujayrasi hujayra devori, membrana, sitoplazma, yadro, yirik vakuola, xloroplast va mitoxondriyadan tashkil topgan murakkab tirik tizimdir."
+    },
+    "model3D": {
+      "type": "plant-cell",
+      "title": "O'simlik hujayrasi 3D modeli",
+      "description": "O'simlik hujayrasining tashqi devori, yadro, vakuola, xloroplast va mitoxondriyasini 360° da ko'ring.",
+      "components": [
+        { "id": "wall", "name": "Hujayra devori", "color": "#16A34A", "description": "Sellyulozadan tuzilgan mustahkam tashqi qobiq." },
+        { "id": "nucleus", "name": "Yadro", "color": "#8B5CF6", "description": "Irsiy axborotni saqlovchi boshqaruv markazi." },
+        { "id": "vacuole", "name": "Markaziy vakuola", "color": "#06B6D4", "description": "Suv va hujayra shirasini saqlovchi yirik bo'shliq." },
+        { "id": "chloroplast", "name": "Xloroplastlar", "color": "#22C55E", "description": "Fotosintez amalga oshadigan yashil plastidalar." },
+        { "id": "mitochondria", "name": "Mitoxondriya", "color": "#F97316", "description": "Hujayrani energiya (ATF) bilan ta'minlaydi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "O'simlik hujayrasiga mustahkam shakl beruvchi tashqi qobiq qanday ataladi?",
+        "options": ["Hujayra devori", "Vakuola", "Yadro qobig'i", "Sitoplazma"],
+        "correctAnswer": 0,
+        "explanation": "Sellyulozadan iborat hujayra devori o'simlik hujayrasiga qattiqlik va aniq shakl beradi."
+      },
+      {
+        "question": "Fotosintez jarayoni qaysi organoidda kechadi?",
+        "options": ["Mitoxondriyada", "Xloroplastda", "Vakuolada", "Ribosomada"],
+        "correctAnswer": 1,
+        "explanation": "Xloroplastlar tarkibida yashil xlorofill bo'lib, ularda fotosintez amalga oshadi."
+      },
+      {
+        "question": "O'simlik hujayrasining boshqaruv markazi nima?",
+        "options": ["Vakuola", "Sitoplazma", "Yadro", "Membrana"],
+        "correctAnswer": 2,
+        "explanation": "Yadro hujayraning barcha hayotiy faoliyatini va irsiyatini boshqaradi."
+      },
+      {
+        "question": "Hujayrada suv va erigan moddalarni saqlovchi yirik bo'shliq qaysi?",
+        "options": ["Markaziy vakuola", "Xloroplast", "Golji apparati", "Lizosoma"],
+        "correctAnswer": 0,
+        "explanation": "Markaziy vakuola hujayra shirasini saqlaydi va hujayra tarangligini ta'minlaydi."
+      },
+      {
+        "question": "Hujayrani energiya bilan ta'minlaydigan organoidni belgilang:",
+        "options": ["Xlorofill", "Mitoxondriya", "Hujayra devori", "Yadrocha"],
+        "correctAnswer": 1,
+        "explanation": "Mitoxondriya oziq moddalarni parchalab, hujayra uchun energiya ishlab chiqaradi."
+      }
+    ]
+  },
+  {
+    "id": "biology-5-2",
+    "subject": "biologiya",
+    "grade": 5,
+    "title": "Hayvon hujayrasi tuzilishi",
+    "introduction": "Hayvon va odam organizmi milliardlab hujayralardan tashkil topgan. O'simlik hujayrasidan farqli o'laroq, hayvon hujayrasida qattiq hujayra devori va xloroplastlar bo'lmaydi.",
+    "objectives": [
+      "Hayvon hujayrasining asosiy organoidlarini bilish",
+      "Hayvon va o'simlik hujayralari o'rtasidagi farqlarni ajratish",
+      "Membrana va mitoxondriya rolini tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Plazmatik membrana", "definition": "Hujayrani o'rab turuvchi elastik yupqa parda." },
+      { "term": "Sentriola", "definition": "Hujayra bo'linishida ishtirok etuvchi organoid." },
+      { "term": "Lizosoma", "definition": "Hujayra ichidagi hazm qilish vazifasini bajaruvchi pufakcha." }
+    ],
+    "wikipediaQuery": { "uz": "Hayvon hujayrasi", "en": "Animal cell" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Elastik membrana va shakl xilma-xilligi",
+          "content": "Hayvon hujayrasi qattiq sellyuloza devoriga ega emas, uni faqat yupqa va egiluvchan plazmatik membrana qoplaydi. Shu sababli hayvon hujayralari turli shaklga kira oladi va harakatlanish (masalan, leykotsitlar) qobiliyatiga ega bo'ladi.",
+          "keyPoints": [
+            "Qattiq hujayra devori yo'qligi uchun hujayralar egiluvchan bo'ladi",
+            "Membrana moddalarni tanlab o'tkazish vazifasini bajaradi"
+          ]
+        },
+        {
+          "heading": "Yadro, mitoxondriya va endoplazmatik to'r",
+          "content": "Markazda joylashgan yadro genetik dasturni saqlaydi. Mitoxondriyalar nafas olish orqali energiya hosil qiladi. Yadro atrofida joylashgan endoplazmatik to'r esa oqsil va yog'larni sintez qilishda qatnashadi.",
+          "keyPoints": [
+            "Mitoxondriyalar faol hayvon hujayralarida ko'p uchraydi",
+            "Endoplazmatik to'r moddalarni tashiydi"
+          ]
+        },
+        {
+          "heading": "Lizosoma va sentriolalar",
+          "content": "Lizosomalar hujayraga kirgan begona zarrachalar va eskirgan qismlarni parchalaydi. Sentriolalar esa faqat hayvon va quyi o'simlik hujayralariga xos bo'lib, hujayra bo'linishi vaqtida xromosomalarni taqsimlaydi.",
+          "keyPoints": [
+            "Lizosoma — hujayraning hazm qiluvchi pufakchasi",
+            "Sentriolalar bo'linish urchug'ini hosil qiladi"
+          ]
+        }
+      ],
+      "summary": "Hayvon hujayrasi elastik membrana, yadro, mitoxondriya, lizosoma va sentriolalardan iborat bo'lib, tayyor organik moddalar bilan oziqlanadi."
+    },
+    "model3D": {
+      "type": "animal-cell",
+      "title": "Hayvon hujayrasi 3D modeli",
+      "description": "Sferik shakldagi hayvon hujayrasi kesimi va uning ichki organoidlari.",
+      "components": [
+        { "id": "membrane", "name": "Plazmatik membrana", "color": "#38BDF8", "description": "Hujayrani o'rab turuvchi egiluvchan tashqi qobiq." },
+        { "id": "nucleus", "name": "Yadro", "color": "#8B5CF6", "description": "Irsiy ma'lumot va hujayra boshqaruv markazi." },
+        { "id": "mitochondria", "name": "Mitoxondriya", "color": "#F97316", "description": "Hujayraning asosiy energiya stansiyasi." },
+        { "id": "lysosome", "name": "Lizosoma", "color": "#EC4899", "description": "Moddalarni parchalovchi fermentli pufakcha." },
+        { "id": "centriole", "name": "Sentriola", "color": "#FACC15", "description": "Hujayra bo'linishini tashkil qiluvchi juft tuzilma." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Hayvon hujayrasida quyidagi qaysi tuzilma uchramaydi?",
+        "options": ["Yadro", "Xloroplast", "Mitoxondriya", "Plazmatik membrana"],
+        "correctAnswer": 1,
+        "explanation": "Hayvonlar fotosintez qilmaydi, shuning uchun ularning hujayrasida xloroplast bo'lmaydi."
+      },
+      {
+        "question": "Hayvon hujayrasining tashqi chegarasi nima bilan qoplanadi?",
+        "options": ["Sellyuloza devor", "Plazmatik membrana", "Xitin qobiq", "Kraxmal qatlami"],
+        "correctAnswer": 1,
+        "explanation": "Hayvon hujayrasi yupqa va egiluvchan plazmatik membrana bilan o'ralgan."
+      },
+      {
+        "question": "Hujayra ichidagi eskirgan qismlarni parchalovchi organoid qaysi?",
+        "options": ["Lizosoma", "Sentriola", "Yadrocha", "Vakuola"],
+        "correctAnswer": 0,
+        "explanation": "Lizosomalar tarkibidagi fermentlar yordamida moddalarni hazm qiladi."
+      },
+      {
+        "question": "Hujayra bo'linishida xromosomalarni taqsimlashda qaysi tuzilma qatnashadi?",
+        "options": ["Xloroplast", "Sentriola", "Hujayra devori", "Markaziy vakuola"],
+        "correctAnswer": 1,
+        "explanation": "Sentriolalar hayvon hujayrasi bo'linishida bo'linish urchug'ini hosil qiladi."
+      },
+      {
+        "question": "Nima uchun hayvon hujayralari shaklini oson o'zgartira oladi?",
+        "options": ["Yadrosi yo'qligi uchun", "Qattiq hujayra devori yo'qligi uchun", "Suv saqlamagani uchun", "Mitoxondriyasi ko'pligi uchun"],
+        "correctAnswer": 1,
+        "explanation": "Qattiq hujayra devori bo'lmagani sababli hayvon hujayralari egiluvchan bo'ladi."
+      }
+    ]
+  },
+  {
+    "id": "biology-5-3",
+    "subject": "biologiya",
+    "grade": 5,
+    "title": "Ekotizim va oziq zanjiri",
+    "introduction": "Tabiatda tirik organizmlar bir-biri va jonsiz muhit (quyosh, suv, tuproq, havo) bilan uzviy bog'langan holda yashaydi. Bu yaxlit tizim ekotizim deyiladi.",
+    "objectives": [
+      "Ekotizimning tirik va jonsiz tarkibiy qismlarini bilish",
+      "Produtsent, konsument va redutsentlarni farqlash",
+      "Oziq zanjiri orqali energiya oqimini tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Produtsentlar", "definition": "Quyosh nuri yordamida organik modda yaratuvchi yashil o'simliklar." },
+      { "term": "Konsumentlar", "definition": "Tayyor organik moddalar bilan oziqlanuvchi hayvonlar." },
+      { "term": "Redutsentlar", "definition": "Qoldiqlarni chiritib mineral moddalarga aylantiruvchi bakteriya va zamburug'lar." }
+    ],
+    "wikipediaQuery": { "uz": "Ekotizim", "en": "Ecosystem" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Ekotizim tarkibiy qismlari",
+          "content": "Har qanday ekotizim — o'rmon, ko'l yoki cho'l ikki qismdan tashkil topadi: abiotik (jonsiz tabiat: yorug'lik, harorat, suv, tuproq) va biotik (barcha tirik organizmlar). Bu ikki qism o'rtasida doimiy modda va energiya almashinuvi kechadi.",
+          "keyPoints": [
+            "Abiotik omillar tirik organizmlar hayotiga ta'sir qiladi",
+            "Biotik omillar organizmlar o'rtasidagi munosabatlardir"
+          ]
+        },
+        {
+          "heading": "Oziq zanjiri bo'g'inlari",
+          "content": "Oziq zanjiri quyosh energiyasidan boshlanadi. Birinchi bo'g'in — o'simliklar (produtsentlar). Ikkinchi bo'g'in — o'txo'r hayvonlar (1-tartib konsumentlar), masalan quyon yoki chigirtka. Uchinchi bo'g'in — yirtqichlar (tulki, burgut).",
+          "keyPoints": [
+            "Oziq zanjiri doimo produtsentlardan boshlanadi",
+            "Har bir bo'g'inda energiyaning bir qismi sarflanadi"
+          ]
+        },
+        {
+          "heading": "Redutsentlarning tabiatdagi roli",
+          "content": "O'lgan o'simlik va hayvon qoldiqlarini tuproqdagi bakteriyalar va zamburug'lar parchalab, yana o'simliklar o'zlashtira oladigan mineral tuzlarga aylantiradi. Shu tariqa tabiatda moddalar aylanishi uzluksiz davom etadi.",
+          "keyPoints": [
+            "Redutsentlar tabiatning tozalovchilari hisoblanadi",
+            "Moddalar aylanishi ekotizim barqarorligini ta'minlaydi"
+          ]
+        }
+      ],
+      "summary": "Ekotizim — jonsiz muhit va unda oziq zanjiri orqali bog'langan produtsent, konsument hamda redutsentlar majmuidir."
+    },
+    "model3D": {
+      "type": "ecosystem",
+      "title": "Ekotizim va oziq zanjiri 3D modeli",
+      "description": "Quyosh energiyasi, daraxtlar (produtsent), o'txo'r va yirtqichlar hamda tuproq mikroorganizmlari o'rtasidagi bog'liqlik.",
+      "components": [
+        { "id": "sun", "name": "Quyosh energiyasi", "color": "#FACC15", "description": "Ekotizim uchun boshlang'ich energiya manbai." },
+        { "id": "producers", "name": "Produtsentlar (O'simliklar)", "color": "#22C55E", "description": "Fotosintez orqali organik modda yaratadi." },
+        { "id": "consumers", "name": "Konsumentlar (Hayvonlar)", "color": "#F97316", "description": "O'simlik va boshqa hayvonlar bilan oziqlanadi." },
+        { "id": "decomposers", "name": "Redutsentlar (Tuproq)", "color": "#8B5CF6", "description": "Qoldiqlarni parchalab tuproqqa qaytaradi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Oziq zanjirining birinchi bo'g'inida nimalar turadi?",
+        "options": ["Yirtqich hayvonlar", "Yashil o'simliklar", "Bakteriyalar", "O'txo'rlar"],
+        "correctAnswer": 1,
+        "explanation": "Yashil o'simliklar (produtsentlar) quyosh nuri yordamida birlamchi organik modda hosil qiladi."
+      },
+      {
+        "question": "Qoldiqlarni chiritib mineral moddalarga aylantiruvchi organizmlar qanday ataladi?",
+        "options": ["Produtsentlar", "Konsumentlar", "Redutsentlar", "Parazitlar"],
+        "correctAnswer": 2,
+        "explanation": "Redutsentlar (bakteriya va zamburug'lar) organik qoldiqlarni parchalaydi."
+      },
+      {
+        "question": "Quyidagilardan qaysi biri abiotik (jonsiz) omilga kiradi?",
+        "options": ["Daraxt", "Quyon", "Quyosh yorug'ligi", "Zamburug'"],
+        "correctAnswer": 2,
+        "explanation": "Quyosh yorug'ligi, suv va harorat jonsiz tabiat (abiotik) omillaridir."
+      },
+      {
+        "question": "To'g'ri tuzilgan oziq zanjirini toping:",
+        "options": ["Burgut → Quyon → Sabzi", "Maysa → Chigirtka → Qurbaqa → Ilon", "Bo'ri → Bug'u → Daraxt", "Zamburug' → Tulki → O't"],
+        "correctAnswer": 1,
+        "explanation": "Maysa (produtsent) → chigirtka (o'txo'r) → qurbaqa → ilon ketma-ketligi to'g'ri."
+      },
+      {
+        "question": "Ekotizimdagi asosiy energiya manbai nima?",
+        "options": ["Shamol", "Quyosh", "Yomg'ir", "Toshlar"],
+        "correctAnswer": 1,
+        "explanation": "Ekotizimdagi deyarli barcha energiya quyosh nurlaridan keladi."
+      }
+    ]
+  },
+  {
+    "id": "biology-5-4",
+    "subject": "biologiya",
+    "grade": 5,
+    "title": "Tirik organizmlarning xilma-xilligi",
+    "introduction": "Yer yuzida millionlab tirik organizm turlari mavjud. Olimlar ularni tuzilishiga ko'ra beshta asosiy olamga ajratib o'rganadilar.",
+    "objectives": [
+      "Tirik organizmlarning asosiy xususiyatlarini sanash",
+      "Bakteriyalar, zamburug'lar, o'simliklar va hayvonlarni farqlash",
+      "Tirik dunyo tasnifining ahamiyatini tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Prokariot", "definition": "Shakllangan yadrosi bo'lmagan sodda hujayrali organizm (bakteriya)." },
+      { "term": "Eukariot", "definition": "Haqiqiy yadroga ega bo'lgan organizmlar." },
+      { "term": "Sistematika", "definition": "Organizmlarni o'xshashligiga qarab guruhlarga ajratuvchi fan." }
+    ],
+    "wikipediaQuery": { "uz": "Tirik organizmlar", "en": "Organism" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Tiriklikning umumiy belgilari",
+          "content": "Barcha tirik organizmlar hujayradan tuzilgan bo'lib, oziqlanadi, nafas oladi, o'sadi, rivojlanadi, ko'payadi va tashqi ta'sirlarga javob beradi. Aynan shu belgilar ularni jonsiz tabiat jismlaridan ajratib turadi.",
+          "keyPoints": [
+            "Moddalar almashinuvi barcha tirik organizmlarga xos",
+            "Ko'payish hayotning davomiyligini ta'minlaydi"
+          ]
+        },
+        {
+          "heading": "Tirik tabiat olamlari",
+          "content": "Tirik organizmlar bakteriyalar (yadrosiz mikroorganizmlar), protistlar (bir hujayrali eukariotlar), zamburug'lar (xlorofillsiz geterotroflar), o'simliklar (fotosintez qiluvchilar) va hayvonlar olamiga bo'linadi.",
+          "keyPoints": [
+            "Bakteriyalar eng sodda va eng qadimgi organizmlardir",
+            "Zamburug'lar ham o'simlik, ham hayvon belgilariga ega"
+          ]
+        },
+        {
+          "heading": "Viruslarning o'ziga xosligi",
+          "content": "Viruslar hujayrasiz tuzilishga ega bo'lib, faqat boshqa tirik hujayra ichiga kirgandagina ko'paya oladi. Shu sababli ular tirik va jonsiz tabiat chegarasidagi maxsus shakl hisoblanadi.",
+          "keyPoints": [
+            "Viruslar mustaqil oziqlana olmaydi",
+            "Ular hujayra ichida parazitlik qiladi"
+          ]
+        }
+      ],
+      "summary": "Tirik dunyo bakteriya, protist, zamburug', o'simlik va hayvonlar olamlaridan iborat ulkan xilma-xillikni tashkil etadi."
+    },
+    "model3D": {
+      "type": "living-organisms",
+      "title": "Tirik organizmlar olamlari 3D modeli",
+      "description": "Bakteriya, zamburug', o'simlik va hayvon vakillarining tuzilish xilma-xilligi.",
+      "components": [
+        { "id": "bacteria", "name": "Bakteriya", "color": "#06B6D4", "description": "Yadrosiz bir hujayrali mikroskopik organizm." },
+        { "id": "fungi", "name": "Zamburug'", "color": "#F59E0B", "description": "Xitin qobiqli, tayyor modda bilan oziqlanuvchi organizm." },
+        { "id": "plant", "name": "O'simlik", "color": "#22C55E", "description": "Quyosh nuri yordamida ozuqa yaratuvchi avtotrof." },
+        { "id": "animal", "name": "Hayvon", "color": "#EF4444", "description": "Faol harakatlanuvchi geterotrof organizm." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Qaysi organizmlar guruhi shakllangan yadroga ega emas?",
+        "options": ["O'simliklar", "Bakteriyalar", "Zamburug'lar", "Hayvonlar"],
+        "correctAnswer": 1,
+        "explanation": "Bakteriyalar prokariotlar bo'lib, ularda parda bilan o'ralgan yadro bo'lmaydi."
+      },
+      {
+        "question": "Zamburug'lar o'simliklardan qaysi xususiyati bilan farq qiladi?",
+        "options": ["Hujayradan tuzilgani", "Xlorofilli yo'qligi va fotosintez qilmasligi", "O'sishi", "Ko'payishi"],
+        "correctAnswer": 1,
+        "explanation": "Zamburug'larda xlorofill bo'lmagani uchun ular tayyor organik moddalar bilan oziqlanadi."
+      },
+      {
+        "question": "Hujayrasiz tuzilishga ega bo'lgan hayot shakli qaysi?",
+        "options": ["Amyoba", "Bakteriya", "Virus", "Mox"],
+        "correctAnswer": 2,
+        "explanation": "Viruslar hujayrasiz tuzilgan bo'lib, faqat tirik hujayra ichida ko'payadi."
+      },
+      {
+        "question": "Quyidagilardan qaysi biri tiriklik belgisiga kirmaydi?",
+        "options": ["Nafas olish", "Ko'payish", "O'sish", "Shamol ta'sirida siljish"],
+        "correctAnswer": 3,
+        "explanation": "Shamol ta'sirida tosh ham siljishi mumkin, bu tiriklik belgisi emas."
+      },
+      {
+        "question": "Organizmlarni guruhlarga ajratib o'rganuvchi biologiya bo'limi nima deyiladi?",
+        "options": ["Anatomiya", "Sistematika", "Genetika", "Ekologiya"],
+        "correctAnswer": 1,
+        "explanation": "Sistematika tirik organizmlarni tasniflash bilan shug'ullanadi."
+      }
+    ]
+  },
+  {
+    "id": "biology-6-1",
+    "subject": "biologiya",
+    "grade": 6,
+    "title": "O'simliklarning tashqi va ichki tuzilishi",
+    "introduction": "Gullaydigan o'simliklar bir butun organizm bo'lib, vegetativ (ildiz, poya, barg) va generativ (gul, meva, urug') organlardan iborat.",
+    "objectives": [
+      "Vegetativ va generativ organlarni farqlash",
+      "O'simlik to'qimalarining vazifalarini tushunish",
+      "Organlar o'rtasidagi o'zaro bog'liqlikni ko'rish"
+    ],
+    "keyTerms": [
+      { "term": "Vegetativ organ", "definition": "Oziqlanish va o'sishni ta'minlovchi ildiz, poya va barg." },
+      { "term": "Generativ organ", "definition": "Jinsiy ko'payish uchun xizmat qiluvchi gul, meva va urug'." },
+      { "term": "O'tkazuvchi to'qima", "definition": "Suv va oziq moddalarni tashuvchi ksilema va floema naylari." }
+    ],
+    "wikipediaQuery": { "uz": "Oʻsimliklar anatomiyasi", "en": "Plant anatomy" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Vegetativ va generativ organlar",
+          "content": "O'simlikning yer osti qismi — ildiz suv va minerallarni so'radi. Poya barcha organlarni bog'lab turadi, barglar esa fotosintez orqali ozuqa tayyorlaydi. Bular vegetativ organlardir. Gul, meva va urug' esa nasl qoldirishga xizmat qiluvchi generativ organlar sanaladi.",
+          "keyPoints": [
+            "Vegetativ organlar o'simlikning yashashi va o'sishini ta'minlaydi",
+            "Generativ organlar ko'payishni amalga oshiradi"
+          ]
+        },
+        {
+          "heading": "O'simlik to'qimalari",
+          "content": "O'simlik tanasida hosil qiluvchi (meristema), qoplovchi (epidermis), mexanik, asosiy va o'tkazuvchi to'qimalar bo'ladi. Har bir to'qima o'zining maxsus hujayralari yordamida aniq vazifani bajaradi.",
+          "keyPoints": [
+            "Meristema to'qimasi o'simlikning bo'yiga va eniga o'sishini ta'minlaydi",
+            "Qoplovchi to'qima o'simlikni qurib qolishdan saqlaydi"
+          ]
+        },
+        {
+          "heading": "Moddalar transporti",
+          "content": "Ksilema naylari orqali ildizdan barglarga suv va mineral tuzlar ko'tariladi. Floema elaksimon naylari orqali esa bargda hosil bo'lgan shakarlar ildiz va mevalarga tushadi.",
+          "keyPoints": [
+            "Ksilema suvni yuqoriga ko'taradi",
+            "Floema organik moddalarni barcha qismlarga tarqatadi"
+          ]
+        }
+      ],
+      "summary": "O'simlik organizmida vegetativ va generativ organlar o'tkazuvchi to'qimalar orqali yagona tizim sifatida ishlaydi."
+    },
+    "model3D": {
+      "type": "plant-anatomy",
+      "title": "O'simlik organlari 3D modeli",
+      "description": "Ildiz, poya, barg va gul organlarining fazoviy tuzilishi.",
+      "components": [
+        { "id": "root", "name": "Ildiz tizimi", "color": "#A16207", "description": "Tuproqdan suv va mineral tuzlarni so'radi." },
+        { "id": "stem", "name": "Poya", "color": "#15803D", "description": "Organlarni bog'laydi va moddalarni o'tkazadi." },
+        { "id": "leaf", "name": "Barglar", "color": "#22C55E", "description": "Fotosintez va gaz almashinuvini bajaradi." },
+        { "id": "flower", "name": "Gul", "color": "#EC4899", "description": "Ko'payish va urug' hosil qilish organi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Quyidagilardan qaysi biri generativ organ hisoblanadi?",
+        "options": ["Ildiz", "Poya", "Gul", "Barg"],
+        "correctAnswer": 2,
+        "explanation": "Gul, meva va urug' ko'payishda ishtirok etuvchi generativ organlardir."
+      },
+      {
+        "question": "Suv va mineral tuzlarni ildizdan bargga o'tkazuvchi to'qima qaysi?",
+        "options": ["Floema", "Ksilema", "Epidermis", "Meristema"],
+        "correctAnswer": 1,
+        "explanation": "Ksilema naylari suv va erigan minerallarni yuqoriga ko'taradi."
+      },
+      {
+        "question": "O'simlikning o'sishini ta'minlovchi hujayralarga boy to'qima qaysi?",
+        "options": ["Hosil qiluvchi (meristema)", "Mexanik", "Qoplovchi", "Zaxira"],
+        "correctAnswer": 0,
+        "explanation": "Meristema hujayralari doimiy bo'linib, o'simlikning o'sishini ta'minlaydi."
+      },
+      {
+        "question": "Bargda hosil bo'lgan organik moddalar qaysi naylar orqali tarqaladi?",
+        "options": ["Ksilema", "Floema", "Tukchalar", "Ustitsa"],
+        "correctAnswer": 1,
+        "explanation": "Floema elaksimon naylari organik moddalarni ildiz va mevalarga yetkazadi."
+      },
+      {
+        "question": "Vegetativ organlar guruhini belgilang:",
+        "options": ["Gul, meva, urug'", "Ildiz, poya, barg", "Changchi, urug'chi", "Kosachabarg, tojbarg"],
+        "correctAnswer": 1,
+        "explanation": "Ildiz, poya va barg o'simlikning vegetativ organlaridir."
+      }
+    ]
+  },
+  {
+    "id": "biology-6-2",
+    "subject": "biologiya",
+    "grade": 6,
+    "title": "Ildiz tizimi va uning vazifalari",
+    "introduction": "Ildiz o'simlikni tuproqqa mustahkam biriktiradi va yer ostidan suv hamda mineral oziq moddalarni shimib oladi.",
+    "objectives": [
+      "O'q ildiz va popuk ildiz tizimlarini farqlash",
+      "Ildizning o'sish va so'rish zonalarini bilish",
+      "Shakl o'zgartirgan ildizlarga misol keltirish"
+    ],
+    "keyTerms": [
+      { "term": "O'q ildiz", "definition": "Asosiy ildiz yaqqol ajralib turadigan ildiz tizimi (masalan, g'o'za, sabzi)." },
+      { "term": "Popuk ildiz", "definition": "Asosiy ildizi rivojlanmay, yon va qo'shimcha ildizlar tutam hosil qilgan tizim (bug'doy, piyoz)." },
+      { "term": "Ildiz qini", "definition": "Ildiz uchini tuproq zarrachalaridan himoya qiluvchi qalpoqcha." }
+    ],
+    "wikipediaQuery": { "uz": "Ildiz", "en": "Root" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Ildiz tizimi turlari",
+          "content": "Ikki urug'pallali o'simliklarda (no'xat, olma, g'o'za) asosiy ildiz kuchli rivojlanib, o'q ildiz tizimini hosil qiladi. Bir urug'pallali o'simliklarda (bug'doy, makkajo'xori, piyoz) esa bir xil o'lchamdagi ko'plab ildizlardan iborat popuk ildiz tizimi bo'ladi.",
+          "keyPoints": [
+            "O'q ildiz tuproqning chuqur qatlamlariga kirib boradi",
+            "Popuk ildiz tuproqning ustki qatlamini yaxshi ushlab turadi"
+          ]
+        },
+        {
+          "heading": "Ildiz zonalari",
+          "content": "Ildiz uchi ildiz qini bilan himoyalangan. Undan yuqorida bo'linish, o'sish, so'rish (ildiz tukchalari joylashgan qism) va o'tkazish zonalari ketma-ket joylashadi. Suv va tuzlar asosan ildiz tukchalari orqali so'riladi.",
+          "keyPoints": [
+            "Ildiz tukchalari so'rish yuzasini bir necha marta oshiradi",
+            "Bo'linish zonasi yangi hujayralar hosil qiladi"
+          ]
+        },
+        {
+          "heading": "Shakl o'zgartirgan ildizlar",
+          "content": "Ba'zi o'simliklar ildizida ko'p miqdorda oziq modda to'planib, ildizmeva (sabzi, sholg'om, lavlagi) yoki ildiz tugunagi (batat, georgina) hosil qiladi.",
+          "keyPoints": [
+            "Ildizmevalar ikki yillik o'simliklarda zaxira vazifasini bajaradi",
+            "Bakteriyalar bilan hamkorlik qiluvchi tugunak ildizlar azot to'playdi"
+          ]
+        }
+      ],
+      "summary": "Ildiz o'simlikni tuproqqa mahkamlab, ildiz tukchalari yordamida suv va minerallarni so'rishni ta'minlaydi."
+    },
+    "model3D": {
+      "type": "root-system",
+      "title": "Ildiz tizimi va zonalari 3D modeli",
+      "description": "Asosiy o'q ildiz, yon ildizlar, ildiz tukchalari va ildiz qini tuzilishi.",
+      "components": [
+        { "id": "taproot", "name": "Asosiy ildiz", "color": "#92400E", "description": "Vertikal yo'nalishda chuqur o'suvchi markaziy ildiz." },
+        { "id": "lateral", "name": "Yon ildizlar", "color": "#B45309", "description": "Asosiy ildizdan tarmoqlanib chiqqan ildizchalar." },
+        { "id": "hairs", "name": "Ildiz tukchalari", "color": "#FDE047", "description": "Suv va minerallarni faol so'ruvchi mayda o'simtalar." },
+        { "id": "cap", "name": "Ildiz qini", "color": "#F97316", "description": "O'sish nuqtasini shikastlanishdan saqlovchi qobiq." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Bug'doy va makkajo'xorida qanday ildiz tizimi bo'ladi?",
+        "options": ["O'q ildiz", "Popuk ildiz", "Havo ildizi", "So'rg'ich ildiz"],
+        "correctAnswer": 1,
+        "explanation": "Boshoqli o'simliklarda bir xil uzunlikdagi ildizlar tutami — popuk ildiz rivojlanadi."
+      },
+      {
+        "question": "Tuproqdan suv va mineral tuzlar asosan qaysi zonada so'riladi?",
+        "options": ["Ildiz qinida", "Bo'linish zonasida", "So'rish zonasidagi ildiz tukchalarida", "O'sish zonasida"],
+        "correctAnswer": 2,
+        "explanation": "So'rish zonasidagi mayda ildiz tukchalari suv va minerallarni shimib oladi."
+      },
+      {
+        "question": "Ildiz uchini tuproqning qattiq zarrachalaridan nima himoya qiladi?",
+        "options": ["Ildiz qini", "Po'stloq", "Poya", "Ustitsa"],
+        "correctAnswer": 0,
+        "explanation": "Ildiz qini o'sayotgan ildiz uchidagi nozik hujayralarni himoyalaydi."
+      },
+      {
+        "question": "Sabzi va lavlagining iste'mol qilinadigan qismi qanday nomlanadi?",
+        "options": ["Tugunak", "Piyozbosh", "Ildizmeva", "Ildizpoya"],
+        "correctAnswer": 2,
+        "explanation": "Sabzi, sholg'om va lavlagida asosiy ildiz yo'g'onlashib ildizmevaga aylanadi."
+      },
+      {
+        "question": "Ildizning asosiy vazifasi qaysi javobda to'liq ko'rsatilgan?",
+        "options": ["Fotosintez qilish", "O'simlikni tuproqqa biriktirish va suv-minerallarni so'rish", "Changlanish", "Urug' tarqatish"],
+        "correctAnswer": 1,
+        "explanation": "Ildiz tayanch hamda suv va mineral oziqlanish vazifasini bajaradi."
+      }
+    ]
+  },
+  {
+    "id": "biology-6-3",
+    "subject": "biologiya",
+    "grade": 6,
+    "title": "Poya va barg tuzilishi",
+    "introduction": "Poya barglarni yorug'likka qarab ko'tarib turadi va ildiz bilan barglar o'rtasida modda almashinuvini ta'minlaydi. Barg esa fotosintez va nafas olish markazidir.",
+    "objectives": [
+      "Poyaning ichki qatlamlarini (po'stloq, kambiy, yog'ochlik, o'zak) bilish",
+      "Barg plastinkasi va tomirlanish turlarini ajratish",
+      "Barg ustitsasining vazifasini tushuntirish"
+    ],
+    "keyTerms": [
+      { "term": "Kambiy", "definition": "Poyaning eniga o'sishini ta'minlovchi hosil qiluvchi qatlam." },
+      { "term": "Ustitsa", "definition": "Bargdagi gaz almashinuvi va suv bug'lanishini boshqaruvchi tirqish." },
+      { "term": "Yillik halqa", "definition": "Daraxt yog'ochligida bir yil davomida hosil bo'lgan qatlam." }
+    ],
+    "wikipediaQuery": { "uz": "Barg", "en": "Leaf" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Daraxt poyasining ichki tuzilishi",
+          "content": "Poyaning ko'ndalang kesimida tashqaridan ichkariga qarab po'stloq, kambiy, yog'ochlik va o'zak joylashadi. Kambiy hujayralari bahor va yozda bo'linib, daraxtning eniga yo'g'onlashuviga va yillik halqalarning shakllanishiga sabab bo'ladi.",
+          "keyPoints": [
+            "Yillik halqalar soniga qarab daraxt yoshini aniqlash mumkin",
+            "O'zak hujayralari oziq moddalarni zaxiralaydi"
+          ]
+        },
+        {
+          "heading": "Bargning tashqi tuzilishi",
+          "content": "Barg plastinka va banddan iborat. Ikki urug'pallali o'simliklarda barglar to'rsimon tomirlangan, bir urug'pallalilarda esa parallel yoki yoysimon tomirlangan bo'ladi.",
+          "keyPoints": [
+            "Barg plastinkasi quyosh nurini maksimal tutishga moslashgan",
+            "Tomirlar bargga tayanch beradi va suv olib keladi"
+          ]
+        },
+        {
+          "heading": "Bargning ichki tuzilishi va ustitsalar",
+          "content": "Barg usti va osti shaffof epidermis bilan qoplangan. Ostki epidermisda ko'plab ustitsalar joylashgan. Ustitsalar ochilib-yopilishi orqali karbonat angidrid kiradi, kislorod va suv bug'i (transpiratsiya) chiqib ketadi.",
+          "keyPoints": [
+            "Ustitsalar bargning gaz almashinuvini tartibga soladi",
+            "Ustunchasimon to'qima fotosintezda asosiy rol o'ynaydi"
+          ]
+        }
+      ],
+      "summary": "Poya o'tkazuvchi va tayanch organ, barg esa fotosintez hamda transpiratsiya jarayonlarini bajaruvchi asosiy organdir."
+    },
+    "model3D": {
+      "type": "stem-leaf",
+      "title": "Poya kesimi va barg tuzilishi 3D modeli",
+      "description": "Poya qatlamlari (po'stloq, kambiy, yog'ochlik, o'zak) hamda barg plastinkasi va ustitsalar.",
+      "components": [
+        { "id": "bark", "name": "Po'stloq va floema", "color": "#78350F", "description": "Tashqi himoya qatlami va organik modda yo'li." },
+        { "id": "cambium", "name": "Kambiy", "color": "#84CC16", "description": "Poyaning eniga o'sishini ta'minlovchi qatlam." },
+        { "id": "xylem", "name": "Yog'ochlik (Ksilema)", "color": "#FDE68A", "description": "Suv o'tkazuvchi qavat va yillik halqalar." },
+        { "id": "leaf-blade", "name": "Barg plastinkasi", "color": "#22C55E", "description": "Fotosintez va bug'lanish sodir bo'ladigan yashil sirt." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Poyaning eniga yo'g'onlashishini qaysi qatlam ta'minlaydi?",
+        "options": ["O'zak", "Po'stloq", "Kambiy", "Epidermis"],
+        "correctAnswer": 2,
+        "explanation": "Kambiy hujayralari bo'linib, ichkariga yog'ochlik va tashqariga lub qatlamini qo'shadi."
+      },
+      {
+        "question": "Daraxtning yoshini qanday aniqlash mumkin?",
+        "options": ["Barglar soniga qarab", "Yog'ochlikdagi yillik halqalar soniga qarab", "Po'stloq rangiga qarab", "Ildiz uzunligiga qarab"],
+        "correctAnswer": 1,
+        "explanation": "Har yili bitta yillik halqa hosil bo'lgani uchun halqalar soni daraxt yoshini bildiradi."
+      },
+      {
+        "question": "Barg orqali gaz almashinuvi va suv bug'lanishi qayerda sodir bo'ladi?",
+        "options": ["Barg bandida", "Ustitsalarda", "Tomir uchida", "Kurtakda"],
+        "correctAnswer": 1,
+        "explanation": "Ustitsalar ikki yopuvchi hujayradan iborat bo'lib, gaz va suv bug'i chiqishini boshqaradi."
+      },
+      {
+        "question": "O'simlik barglari orqali suv bug'latish jarayoni nima deyiladi?",
+        "options": ["Transpiratsiya", "Diffuziya", "Oziqlanish", "Changlanish"],
+        "correctAnswer": 0,
+        "explanation": "Barglardan suvning bug' holatida ajralishi transpiratsiya deb ataladi."
+      },
+      {
+        "question": "Poyaning eng markazida joylashgan qatlam qaysi?",
+        "options": ["Kambiy", "O'zak", "Po'stloq", "Floema"],
+        "correctAnswer": 1,
+        "explanation": "O'zak poyaning markaziy qismida joylashib, oziq modda to'playdi."
+      }
+    ]
+  },
+  {
+    "id": "biology-6-4",
+    "subject": "biologiya",
+    "grade": 6,
+    "title": "Fotosintez jarayoni",
+    "introduction": "Fotosintez — Yer yuzidagi hayotning asosi bo'lib, yashil o'simliklar quyosh nuri yordamida karbonat angidrid va suvdan organik modda (glyukoza) hamda kislorod hosil qiladi.",
+    "objectives": [
+      "Fotosintez uchun zarur shart-sharoitlarni bilish",
+      "Fotosintez tenglamasini sodda shaklda tushunish",
+      "Jarayonning biosfera uchun ahamiyatini baholash"
+    ],
+    "keyTerms": [
+      { "term": "Xlorofill", "definition": "Quyosh yorug'ligini yutuvchi yashil pigment." },
+      { "term": "Glyukoza", "definition": "Fotosintez natijasida hosil bo'ladigan oddiy shakar." },
+      { "term": "Kislorod", "definition": "Nafas olish uchun zarur bo'lgan, fotosintezda ajraladigan gaz." }
+    ],
+    "wikipediaQuery": { "uz": "Fotosintez", "en": "Photosynthesis" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Fotosintezning mohiyati",
+          "content": "Yashil barg hujayralaridagi xloroplastlarda quyosh energiyasi kimyoviy energiyaga aylanadi. Ildizdan kelgan suv (H₂O) va ustitsa orqali kirgan karbonat angidrid (CO₂) o'zaro ta'sirlashib, glyukoza (C₆H₁₂O₆) va kislorod (O₂) hosil bo'ladi.",
+          "keyPoints": [
+            "Fotosintez faqat yorug'likda amalga oshadi",
+            "Asosiy xomashyo — suv va karbonat angidrid"
+          ]
+        },
+        {
+          "heading": "Kraxmal to'planishi",
+          "content": "Hosil bo'lgan glyukoza bargda zaxira modda — kraxmalga aylanadi, kechasi esa suvda eruvchan shakarga aylanib, poya orqali o'simlikning boshqa qismlariga yetkaziladi.",
+          "keyPoints": [
+            "Bargda kraxmal borligini yod eritmasi yordamida tekshirish mumkin",
+            "Kraxmal yod ta'sirida ko'k rangga kiradi"
+          ]
+        },
+        {
+          "heading": "Fotosintezning global ahamiyati",
+          "content": "O'simliklar atmosferani kislorod bilan boyitib, karbonat angidrid miqdorini kamaytiradi. Shuningdek, sayyoramizdagi barcha tirik organizmlar uchun birlamchi oziq va energiya manbai yaratadi.",
+          "keyPoints": [
+            "O'rmonlar sayyoraning «yashil o'pkasi» hisoblanadi",
+            "Barcha hayvonlar bilvosita fotosintez mahsulotlari hisobiga yashaydi"
+          ]
+        }
+      ],
+      "summary": "Fotosintez jarayonida yashil o'simliklar yorug'lik energiyasidan foydalanib, suv va CO₂ dan glyukoza hamda kislorod hosil qiladi."
+    },
+    "model3D": {
+      "type": "photosynthesis",
+      "title": "Fotosintez jarayoni 3D modeli",
+      "description": "Quyosh nuri, CO₂ va suvning xloroplastli bargga kirishi hamda O₂ va glyukoza ajralishini ko'rsatuvchi dinamik model.",
+      "components": [
+        { "id": "sunlight", "name": "Quyosh nuri", "color": "#FACC15", "description": "Jarayonni boshlab beruvchi yorug'lik energiyasi." },
+        { "id": "chloroplast", "name": "Xloroplast", "color": "#22C55E", "description": "Xlorofill saqlovchi yashil fotosintez zavodi." },
+        { "id": "inputs", "name": "H₂O va CO₂ kirishi", "color": "#38BDF8", "description": "Ildizdan suv va havodan karbonat angidrid keladi." },
+        { "id": "outputs", "name": "O₂ va Glyukoza", "color": "#F97316", "description": "Havoga kislorod chiqadi, o'simlikda shakar to'planadi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Fotosintez jarayoni qachon sodir bo'ladi?",
+        "options": ["Faqat tunda", "Yorug'lik ishtirokida", "Faqat qishda", "Suvsiz muhitda"],
+        "correctAnswer": 1,
+        "explanation": "Fotosintez nomi «foto» (yorug'lik) so'zidan olingan bo'lib, yorug'lik energiyasini talab qiladi."
+      },
+      {
+        "question": "Fotosintez uchun havodan qaysi gaz yutiladi?",
+        "options": ["Kislorod", "Azot", "Karbonat angidrid", "Vodorod"],
+        "correctAnswer": 2,
+        "explanation": "Barg ustitsalari orqali havodan karbonat angidrid (CO₂) qabul qilinadi."
+      },
+      {
+        "question": "Fotosintez natijasida atmosferaga qaysi gaz ajralib chiqadi?",
+        "options": ["Kislorod", "Karbonat angidrid", "Metan", "Ammiak"],
+        "correctAnswer": 0,
+        "explanation": "Suv parchalanishi natijasida havoga sof kislorod (O₂) ajraladi."
+      },
+      {
+        "question": "Bargda kraxmal hosil bo'lganini qaysi reaktiv bilan aniqlash mumkin?",
+        "options": ["Tuz eritmasi", "Yod eritmasi", "Sirka", "Soda"],
+        "correctAnswer": 1,
+        "explanation": "Kraxmal yod eritmasi ta'sirida to'q ko'k rangga bo'yaladi."
+      },
+      {
+        "question": "Quyosh nurini yutuvchi yashil pigment nima deb ataladi?",
+        "options": ["Karotin", "Gemoglobin", "Xlorofill", "Melanin"],
+        "correctAnswer": 2,
+        "explanation": "Xloroplastlardagi xlorofill pigmenti yorug'lik energiyasini tutib qoladi."
+      }
+    ]
+  },
+  {
+    "id": "biology-6-5",
+    "subject": "biologiya",
+    "grade": 6,
+    "title": "Gul tuzilishi va changlanish",
+    "introduction": "Gul — yopiq urug'li o'simliklarning ko'payish organi. Unda changlanish va urug'lanish jarayonlari sodir bo'lib, meva hamda urug' shakllanadi.",
+    "objectives": [
+      "Gulning asosiy qismlarini (kosachabarg, tojbarg, changchi, urug'chi) bilish",
+      "O'z-o'zidan va chetdan changlanishni farqlash",
+      "Meva va urug' hosil bo'lishini tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Changchi", "definition": "Chang donachalarini hosil qiluvchi erkaklik organi." },
+      { "term": "Urug'chi", "definition": "Tuguncha, ustuncha va tumshuqchadan iborat urg'ochilik organi." },
+      { "term": "Changlanish", "definition": "Changning changchidan urug'chi tumshuqchasiga tushishi." }
+    ],
+    "wikipediaQuery": { "uz": "Gul", "en": "Flower" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Gul qismlari",
+          "content": "Gul gulband yordamida poyaga birikadi. Uning kengaygan qismi gulo'rin deyiladi. Yashil kosachabarglar g'unchani himoya qiladi, rang-barang tojbarglar esa hasharotlarni jalb etadi. Markazda changchilar va urug'chi joylashadi.",
+          "keyPoints": [
+            "Tojbarglar yorqin rangi bilan changlatuvchi hasharotlarni chaqiradi",
+            "Changchi chang ipi va changdondan iborat"
+          ]
+        },
+        {
+          "heading": "Changlanish turlari",
+          "content": "Chang bir gulning o'zidan o'z urug'chisiga tushsa — o'z-o'zidan changlanish (bug'doy, no'xat), bir guldan boshqa o'simlik guliga shamol yoki hasharotlar (asalari, kapalak) orqali o'tsa — chetdan changlanish deyiladi.",
+          "keyPoints": [
+            "Hasharotlar orqali changlanadigan gullar xushbo'y va nektariga boy bo'ladi",
+            "Shamol yordamida changlanadigan gullarda chang ko'p va yengil bo'ladi"
+          ]
+        },
+        {
+          "heading": "Urug'lanish va meva hosil bo'lishi",
+          "content": "Urug'chi tugunchasida urug'kurtak joylashgan. Urug'lanishdan so'ng urug'kurtakdan urug', tuguncha devoridan esa meva rivojlanadi.",
+          "keyPoints": [
+            "Urug' ichida bo'lajak o'simlik murtagi bo'ladi",
+            "Meva urug'ni himoya qiladi va tarqalishiga yordam beradi"
+          ]
+        }
+      ],
+      "summary": "Gulning asosiy qismlari bo'lgan changchi va urug'chi changlanish hamda urug'lanish orqali meva va urug' beradi."
+    },
+    "model3D": {
+      "type": "flower-structure",
+      "title": "Gul tuzilishi 3D modeli",
+      "description": "Urug'chi, changchilar, rangli tojbarglar va yashil kosachabarglarning 3D modeli.",
+      "components": [
+        { "id": "pistil", "name": "Urug'chi", "color": "#84CC16", "description": "Markaziy urg'ochilik organi (tuguncha, ustuncha, tumshuqcha)." },
+        { "id": "stamen", "name": "Changchilar", "color": "#FACC15", "description": "Chang donachalari yetiladigan organ." },
+        { "id": "petals", "name": "Tojbarglar", "color": "#EC4899", "description": "Hasharotlarni jalb qiluvchi yorqin gul qismi." },
+        { "id": "sepals", "name": "Kosachabarglar", "color": "#16A34A", "description": "Gulni g'uncha holatida himoya qiladi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Gulning asosiy ko'payish organlari qaysilar?",
+        "options": ["Kosachabarg va tojbarg", "Changchi va urug'chi", "Gulband va gulo'rin", "Barg va poya"],
+        "correctAnswer": 1,
+        "explanation": "Changchi va urug'chi bevosita changlanish va urug'lanishda qatnashadi."
+      },
+      {
+        "question": "Urug'lanishdan keyin urug'chi tugunchasidan nima hosil bo'ladi?",
+        "options": ["Gul", "Meva", "Ildiz", "Barg"],
+        "correctAnswer": 1,
+        "explanation": "Tugunchadan meva, uning ichidagi urug'kurtakdan esa urug' rivojlanadi."
+      },
+      {
+        "question": "Hasharotlar gullarga nima uchun qo'nadi?",
+        "options": ["Uxlash uchun", "Yorqin tojbarg va shirin nektar sababli", "Kosachabarg yeyish uchun", "Suv ichish uchun"],
+        "correctAnswer": 1,
+        "explanation": "Hasharotlar nektar va chang izlab kelib, gulni chetdan changlatadi."
+      },
+      {
+        "question": "Gulni g'uncha davrida tashqi ta'sirlardan himoya qiluvchi qism:",
+        "options": ["Tojbarg", "Changdon", "Kosachabarg", "Tumshuqcha"],
+        "correctAnswer": 2,
+        "explanation": "Yashil kosachabarglar g'uncha ochilguncha ichki qismlarni saqlaydi."
+      },
+      {
+        "question": "Shamol orqali changlanadigan o'simlik gullari qanday xususiyatga ega?",
+        "options": ["Katta va yorqin tojbargli", "Mayda, ko'rimsiz va juda ko'p changli", "Kuchli hidli", "Nektarga boy"],
+        "correctAnswer": 1,
+        "explanation": "Shamol bilan changlanishda rang va hid kerak bo'lmaydi, aksincha yengil chang ko'p bo'ladi."
+      }
+    ]
+  },
+  {
+    "id": "biology-7-1",
+    "subject": "biologiya",
+    "grade": 7,
+    "title": "Umurtqasiz hayvonlar tuzilishi",
+    "introduction": "Yer yuzidagi hayvon turlarining 95 foizdan ortig'i umurtqasizlardir. Ularning ichki umurtqa pog'onasi bo'lmaydi, ko'pchiligida tashqi skelet (xitin qobiq yoki chig'anoq) mavjud.",
+    "objectives": [
+      "Umurtqasizlarning asosiy tiplarini (kovakichlilar, halqali chuvalchanglar, mollyuskalar, bo'g'imoyoqlilar) bilish",
+      "Bo'g'imoyoqlilarning tashqi xitin skeletini tushunish",
+      "Hasharotlarning tabiatdagi ahamiyatini baholash"
+    ],
+    "keyTerms": [
+      { "term": "Xitin qobiq", "definition": "Hasharot va qisqichbaqasimonlarning yengil va mustahkam tashqi skeleti." },
+      { "term": "Metamorfoz", "definition": "Lichinkadan yetuk hasharotga aylanish (rivojlanish) jarayoni." },
+      { "term": "Chig'anoq", "definition": "Mollyuskalar tanasini himoya qiluvchi ohak qobiq." }
+    ],
+    "wikipediaQuery": { "uz": "Umurtqasizlar", "en": "Invertebrate" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Sodda umurtqasizlar va mollyuskalar",
+          "content": "Gidra va meduzalar nurli simmetriyaga ega kovakichlilardir. Yomg'ir chuvalchangi esa halqali tana tuzilishiga ega bo'lib, tuproq unumdorligini oshiradi. Shilliqqurt va ustritsalar yumshoq tanasini himoya qiluvchi chig'anoqqa ega.",
+          "keyPoints": [
+            "Yomg'ir chuvalchangi tuproqni yumshatadi va havo o'tkazuvchanligini yaxshilaydi",
+            "Mollyuskalarda mantiya va chig'anoq bo'ladi"
+          ]
+        },
+        {
+          "heading": "Bo'g'imoyoqlilar — eng ko'p sonli tip",
+          "content": "Qisqichbaqalar, o'rgimchaklar va hasharotlar bo'g'imoyoqlilar tipiga kiradi. Ularning tanasi bo'g'imlarga bo'lingan va xitin qobiq (ekzoskelet) bilan qoplangan. Hasharotlarda tana bosh, ko'krak va qorindan iborat bo'lib, 3 juft oyoqqa ega.",
+          "keyPoints": [
+            "Hasharotlarda 6 ta oyoq va ko'pchiligida qanotlar mavjud",
+            "O'rgimchaksimonlarda 4 juft (8 ta) oyoq bo'ladi"
+          ]
+        },
+        {
+          "heading": "Hasharotlarning rivojlanishi",
+          "content": "Kapalak va qo'ng'izlar to'liq o'zgarish bilan rivojlanadi: tuxum → lichinka → g'umbak → yetuk hasharot. Chigirtkada esa g'umbak bosqichi bo'lmaydi (chala o'zgarish).",
+          "keyPoints": [
+            "Metamorfoz lichinka va yetuk organizm o'rtasidagi oziq raqobatini kamaytiradi",
+            "Asalari va ipak qurti inson xo'jaligida katta ahamiyatga ega"
+          ]
+        }
+      ],
+      "summary": "Umurtqasiz hayvonlar umurtqa pog'onasiga ega emas, lekin chig'anoq, gidrostatik bosim yoki xitin ekzoskelet yordamida harakatlanadi va himoyalanadi."
+    },
+    "model3D": {
+      "type": "invertebrates",
+      "title": "Hasharot (Umurtqasiz) tuzilishi 3D modeli",
+      "description": "Bo'g'imoyoqlilar vakili — hasharotning bosh, ko'krak, qorin, 6 ta bo'g'imli oyoq va qanotlarining 3D tuzilishi.",
+      "components": [
+        { "id": "head", "name": "Bosh va mo'ylovlar", "color": "#F59E0B", "description": "Fasetkali ko'zlar, sezgi mo'ylovlari va og'iz apparati." },
+        { "id": "thorax", "name": "Ko'krak bo'limi", "color": "#EA580C", "description": "3 juft oyoq va qanotlar birikadigan mushakli markaz." },
+        { "id": "abdomen", "name": "Qorin bo'limi", "color": "#78350F", "description": "Hazm, nafas olish (traxeya) va ko'payish organlari." },
+        { "id": "wings", "name": "Qanotlar va oyoqlar", "color": "#38BDF8", "description": "Xitin qobiqli harakatlanish organlari." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Hasharotlarda nechta yurish oyog'i bo'ladi?",
+        "options": ["4 ta", "6 ta (3 juft)", "8 ta", "10 ta"],
+        "correctAnswer": 1,
+        "explanation": "Barcha hasharotlarning ko'krak qismida 3 juft (6 ta) oyoq joylashadi."
+      },
+      {
+        "question": "Bo'g'imoyoqlilarning tashqi skeleti qanday moddadan tuzilgan?",
+        "options": ["Kalsiy suyak", "Xitin", "Sellyuloza", "Kraxmal"],
+        "correctAnswer": 1,
+        "explanation": "Xitin qobiq hasharot va qisqichbaqalarni himoya qiladi va mushaklarga tayanch bo'ladi."
+      },
+      {
+        "question": "To'liq o'zgarish (metamorfoz) bosqichlarini to'g'ri ketma-ketlikda toping:",
+        "options": ["Tuxum → G'umbak → Lichinka → Yetuk", "Tuxum → Lichinka → G'umbak → Yetuk", "Lichinka → Tuxum → Yetuk", "Tuxum → Yetuk"],
+        "correctAnswer": 1,
+        "explanation": "Kapalaklarda tuxumdan lichinka (qurt), undan g'umbak, so'ngra yetuk hasharot chiqadi."
+      },
+      {
+        "question": "Qaysi hayvon halqali chuvalchanglarga kiradi?",
+        "options": ["Meduzalar", "Yomg'ir chuvalchangi", "Asalari", "Shilliqqurt"],
+        "correctAnswer": 1,
+        "explanation": "Yomg'ir chuvalchangining tanasi ko'plab bir xil halqalardan tuzilgan."
+      },
+      {
+        "question": "O'rgimchaklarning hasharotlardan asosiy farqi nimada?",
+        "options": ["Qanoti bor", "4 juft (8 ta) oyog'i bor va mo'ylovi yo'q", "Chig'anog'i bor", "Suvda nafas oladi"],
+        "correctAnswer": 1,
+        "explanation": "O'rgimchaksimonlarda 8 ta oyoq bo'lib, qanot va mo'ylovlar bo'lmaydi."
+      }
+    ]
+  },
+  {
+    "id": "biology-7-2",
+    "subject": "biologiya",
+    "grade": 7,
+    "title": "Umurtqali hayvonlar va skelet tizimi",
+    "introduction": "Umurtqali hayvonlar (baliqlar, suvda hamda quruqlikda yashovchilar, sudralib yuruvchilar, qushlar va sutemizuvchilar) ichki suyak yoki tog'ay skeletiga hamda umurtqa pog'onasiga ega.",
+    "objectives": [
+      "Umurtqalilarning asosiy sinflarini sanash",
+      "Ichki skeletning afzalliklarini tushunish",
+      "Bosh miya va orqa miyaning himoyalanishini bilish"
+    ],
+    "keyTerms": [
+      { "term": "Umurtqa pog'onasi", "definition": "Tana tayanchi va orqa miyani himoya qiluvchi umurtqalar zanjiri." },
+      { "term": "Bosh qutisi", "definition": "Bosh miyani o'rab turuvchi mustahkam suyak quti." },
+      { "term": "Issiqqonlilik", "definition": "Tana haroratini atrof-muhitga bog'liq bo'lmagan holda doimiy saqlash (qushlar, sutemizuvchilar)." }
+    ],
+    "wikipediaQuery": { "uz": "Umurtqalilar", "en": "Vertebrate" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Ichki skelet tuzilishi",
+          "content": "Umurtqalilarning skeleti organizm bilan birga o'sadi va bosh skeleti, umurtqa pog'onasi, ko'krak qafasi hamda oyoq-qo'l (yoki suzgich) kamari skeletlaridan iborat. Umurtqalar kanali ichida nozik orqa miya joylashadi.",
+          "keyPoints": [
+            "Ichki skelet hayvonning kattalashishiga to'sqinlik qilmaydi",
+            "Ko'krak qafasi yurak va o'pkani himoya qiladi"
+          ]
+        },
+        {
+          "heading": "Umurtqalilarning beshta asosiy sinfi",
+          "content": "Sovuq qonli umurtqalilar — baliqlar, amfibiyalar (baqa) va reptiliyalar (kaltakesak, ilon) tana harorati muhitga qarab o'zgaradi. Issiqqonli qushlar va sutemizuvchilar esa yuqori moddalar almashinuvi tufayli doimiy haroratni saqlaydi.",
+          "keyPoints": [
+            "Baliqlar jabralar bilan, quruqlik umurtqalilari esa o'pka bilan nafas oladi",
+            "Qushlar va sutemizuvchilar 4 kamerali yurakka ega"
+          ]
+        },
+        {
+          "heading": "Nerv tizimi rivojlanishi",
+          "content": "Umurtqasizlardan farqli o'laroq, umurtqalilarda bosh miya beshta bo'limga (old, oraliq, o'rta, miyacha, uzunchoq miya) ajralgan va murakkab xatti-harakatlarni boshqaradi.",
+          "keyPoints": [
+            "Sutemizuvchilarda bosh miya yarimsharlari eng yaxshi rivojlangan",
+            "Miyacha muvozanat va harakat uyg'unligini ta'minlaydi"
+          ]
+        }
+      ],
+      "summary": "Umurtqalilar ichki skelet, umurtqa pog'onasi va rivojlangan bosh miya tufayli barcha yashash muhitlarini zabt etgan."
+    },
+    "model3D": {
+      "type": "vertebrates",
+      "title": "Umurtqali hayvon skeleti 3D modeli",
+      "description": "Bosh qutisi, umurtqa pog'onasi, qovurg'alar va oyoq skeleti qismlarining 3D tuzilishi.",
+      "components": [
+        { "id": "skull", "name": "Bosh skeleti", "color": "#F8FAFC", "description": "Bosh miya va sezgi organlarini himoya qiladi." },
+        { "id": "spine", "name": "Umurtqa pog'onasi", "color": "#E2E8F0", "description": "Tana o'qi va orqa miya himoyachisi." },
+        { "id": "ribs", "name": "Ko'krak qafasi", "color": "#CBD5E1", "description": "Ichki organlar (yurak, o'pka) ni saqlaydi." },
+        { "id": "limbs", "name": "Oyoq kamarlari", "color": "#94A3B8", "description": "Quruqlikda tayanch va faol harakatlanishni ta'minlaydi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Orqa miyani qaysi tuzilma himoya qiladi?",
+        "options": ["Ko'krak qafasi", "Umurtqa pog'onasi kanali", "Chanoq suyagi", "Kurak suyagi"],
+        "correctAnswer": 1,
+        "explanation": "Umurtqalarning yoylari birikib, orqa miya joylashadigan kanalni hosil qiladi."
+      },
+      {
+        "question": "Qaysi umurtqali hayvonlar issiqqonli hisoblanadi?",
+        "options": ["Baliqlar va baqalar", "Ilonlar va toshbaqalar", "Qushlar va sutemizuvchilar", "Akulalar va kaltakesaklar"],
+        "correctAnswer": 2,
+        "explanation": "Qushlar va sutemizuvchilar tana haroratini doimiy saqlay oladi."
+      },
+      {
+        "question": "Ichki skeletning tashqi xitin skeletdan asosiy ustunligi nimada?",
+        "options": ["Suvda erishi", "Organizm bilan birga to'xtovsiz o'sishi", "Rangsiz bo'lishi", "Mushakka ehtiyoj yo'qligi"],
+        "correctAnswer": 1,
+        "explanation": "Ichki suyak skelet tulashni talab qilmaydi va organizm bilan birga o'sib boradi."
+      },
+      {
+        "question": "Muvozanat va harakat aniqligini boshqaruvchi bosh miya bo'limi qaysi?",
+        "options": ["Miyacha", "Uzunchoq miya", "Oraliq miya", "Hid bilish bo'limi"],
+        "correctAnswer": 0,
+        "explanation": "Miyacha harakatlar koordinatsiyasi va tana muvozanatini ta'minlaydi."
+      },
+      {
+        "question": "Quruqlikda yashovchi umurtqalilarning asosiy nafas olish organi:",
+        "options": ["Jabra", "Traxeya", "O'pka", "Suzgich pufak"],
+        "correctAnswer": 2,
+        "explanation": "Amfibiyalar, sudralib yuruvchilar, qushlar va sutemizuvchilar o'pka bilan nafas oladi."
+      }
+    ]
+  },
+  {
+    "id": "biology-7-3",
+    "subject": "biologiya",
+    "grade": 7,
+    "title": "Baliqlarning ichki va tashqi tuzilishi",
+    "introduction": "Baliqlar suv muhitida yashashga to'liq moslashgan umurtqali hayvonlardir. Ularning suyrilangan tanasi, jabralari, yon chizig'i va suzgichlari suvda tez suzish imkonini beradi.",
+    "objectives": [
+      "Baliqning tashqi qismlari va suzgich turlarini bilish",
+      "Jabra orqali nafas olish va ikki kamerali yurak ishini tushunish",
+      "Suzgich pufagi va yon chiziqning vazifasini izohlash"
+    ],
+    "keyTerms": [
+      { "term": "Jabralar", "definition": "Suvda erigan kislorodni qonga o'tkazuvchi nafas olish organi." },
+      { "term": "Suzgich pufagi", "definition": "Baliqning suv chuqurligini o'zgartirishga yordam beruvchi havo xaltachasi." },
+      { "term": "Yon chiziq", "definition": "Suv oqimi va tebranishlarni sezuvchi maxsus sezgi organi." }
+    ],
+    "wikipediaQuery": { "uz": "Baliqlar", "en": "Fish" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Tana shakli va suzgichlar",
+          "content": "Baliq tanasi bosh, tana va dum bo'limlaridan iborat bo'lib, tangachalar va shilimshiq bilan qoplangan. Dum suzgichi oldinga harakatlantirsa, juft ko'krak va qorin suzgichlari burilish hamda muvozanatni ta'minlaydi.",
+          "keyPoints": [
+            "Shilimshiq qatlam suv qarshiligini kamaytiradi",
+            "Yon chiziq loyqa suvda ham to'siqlarni sezishga yordam beradi"
+          ]
+        },
+        {
+          "heading": "Nafas olish va qon aylanish",
+          "content": "Baliq og'zi orqali suv yutib, jabra yoriqlaridan chiqaradi; jabra yaproqchalaridagi kapillyarlar suvdan kislorod oladi. Baliq yuragi 2 kamerali (1 bo'lmacha, 1 qorincha) bo'lib, undan faqat venoz qon oqadi.",
+          "keyPoints": [
+            "Baliqlarda bitta qon aylanish doirasi mavjud",
+            "Jabra qopqoqlari suyakli baliqlarda jabralarni himoya qiladi"
+          ]
+        },
+        {
+          "heading": "Suzgich pufagi",
+          "content": "Suyakli baliqlarda gaz bilan to'lgan suzgich pufagi bo'ladi. Pufakdagi gaz hajmi oshsa baliq yuqoriga ko'tariladi, kamaysa chuqurroqqa tushadi.",
+          "keyPoints": [
+            "Suzgich pufagi baliqning zichligini suv zichligiga tenglashtiradi",
+            "Akula kabi tog'ayli baliqlarda suzgich pufagi bo'lmaydi"
+          ]
+        }
+      ],
+      "summary": "Baliqlar jabralar bilan nafas oluvchi, suzgich pufagi va yon chizig'iga ega, ikki kamerali yurakli suv umurtqalilaridir."
+    },
+    "model3D": {
+      "type": "fish-anatomy",
+      "title": "Baliq anatomiyasi 3D modeli",
+      "description": "Baliqning tashqi suzgichlari, jabra qopqog'i ostidagi jabralari, suzgich pufagi, umurtqasi va yuragi.",
+      "components": [
+        { "id": "body", "name": "Tana va suzgichlar", "color": "#0EA5E9", "description": "Suyrilangan shakl va dum/orqa suzgichlar." },
+        { "id": "gills", "name": "Jabralar", "color": "#EF4444", "description": "Suvdan kislorod ajratib oluvchi nafas organi." },
+        { "id": "swim-bladder", "name": "Suzgich pufagi", "color": "#E0F2FE", "description": "Chuqurlikda muallaq turishni ta'minlaydi." },
+        { "id": "heart", "name": "2 kamerali yurak", "color": "#DC2626", "description": "Venoz qonni jabralarga haydaydi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Baliq yuragi nechta kameradan iborat?",
+        "options": ["2 ta", "3 ta", "4 ta", "1 ta"],
+        "correctAnswer": 0,
+        "explanation": "Baliq yuragi 1 ta bo'lmacha va 1 ta qorinchadan (jami 2 kamera) tuzilgan."
+      },
+      {
+        "question": "Baliqning suv oqimi va to'siqlarni sezuvchi organi nima?",
+        "options": ["Suzgich pufagi", "Yon chiziq", "Jabra", "Tangacha"],
+        "correctAnswer": 1,
+        "explanation": "Yon chiziq suvdagi tebranishlar va oqim yo'nalishini sezadi."
+      },
+      {
+        "question": "Suzgich pufagi qaysi vazifani bajaradi?",
+        "options": ["Ovqat hazm qilish", "Suv chuqurligini boshqarish va muvozanat", "Qon ishlab chiqarish", "Ko'payish"],
+        "correctAnswer": 1,
+        "explanation": "Suzgich pufagi gaz miqdorini o'zgartirib baliqning ko'tarilish yoki tushishini ta'minlaydi."
+      },
+      {
+        "question": "Baliqqa oldinga siljishda asosiy turtki beruvchi suzgich qaysi?",
+        "options": ["Ko'krak suzgichi", "Qorin suzgichi", "Dum suzgichi", "Anal suzgich"],
+        "correctAnswer": 2,
+        "explanation": "Dum suzgichi harakatlantiruvchi asosiy «parrak» vazifasini bajaradi."
+      },
+      {
+        "question": "Baliq yuragi orqali qanday qon oqadi?",
+        "options": ["Faqat arterial", "Faqat venoz", "Aralash", "Limfa"],
+        "correctAnswer": 1,
+        "explanation": "Organlardan qaytgan venoz qon yurakka kirib, kislorodga boyish uchun jabralarga yuboriladi."
+      }
+    ]
+  },
+  {
+    "id": "biology-7-4",
+    "subject": "biologiya",
+    "grade": 7,
+    "title": "Qushlarning tuzilishi va uchishga moslashuvi",
+    "introduction": "Qushlar uchishga moslashgan issiqqonli umurtqalilardir. Ularning pat qoplami, ichi bo'sh yengil suyaklari, toj suyagi va havo xaltachalari havoda bemalol parvoz qilish imkonini beradi.",
+    "objectives": [
+      "Qushlarning uchishga moslashuv belgilarini sanash",
+      "Ikki marta nafas olish mexanizmini tushunish",
+      "Pat turlari va ularning vazifasini bilish"
+    ],
+    "keyTerms": [
+      { "term": "Toj suyagi (Kil)", "definition": "Qanotni harakatlantiruvchi kuchli ko'krak mushaklari birikadigan to'sh suyagi qirrasi." },
+      { "term": "Havo xaltachalari", "definition": "O'pka bilan bog'langan bo'lib, uchishda qo'shaloq nafas olishni ta'minlaydi." },
+      { "term": "Qoqish patlari", "definition": "Qanot yuzasini hosil qilib havoga tayanch beruvchi patlar." }
+    ],
+    "wikipediaQuery": { "uz": "Qushlar", "en": "Bird" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Yengil skelet va mushaklar",
+          "content": "Qushlarning naysimon suyaklari ichi havo bilan to'lgan bo'lib, juda yengil va mustahkam. Tishlari yo'q — ularning o'rnini muguz tumshuq egallagan. To'sh suyagidagi baland toj suyagiga kuchli ko'krak mushaklari birikadi.",
+          "keyPoints": [
+            "Ichi bo'sh suyaklar tana vaznini keskin kamaytiradi",
+            "Tishlarning yo'qligi bosh qismini yengillashtiradi"
+          ]
+        },
+        {
+          "heading": "Pat qoplami",
+          "content": "Tashqi kontur patlari tanaga suyrilangan shakl beradi, par patlari esa issiqlikni saqlaydi. Qanotdagi qoqish patlari ko'tarish kuchini yaratadi, dumdagi boshqaruv patlari esa parvoz yo'nalishini o'zgartiradi.",
+          "keyPoints": [
+            "Patlar yengil, elastik va issiqlikni yaxshi saqlaydi",
+            "Dum patlari havoda rul vazifasini o'taydi"
+          ]
+        },
+        {
+          "heading": "Ikki marta nafas olish va 4 kamerali yurak",
+          "content": "Qushlarda o'pkadan tashqari 9 ta havo xaltachasi bor. Nafas olganda ham, nafas chiqarganda ham o'pkadan kislorodga boy havo o'tadi — bu qo'shaloq nafas olish deyiladi. 4 kamerali yurak arterial va venoz qonni aralashtirmaydi.",
+          "keyPoints": [
+            "Havo xaltachalari uchish paytida tanani sovitishda ham qatnashadi",
+            "Doimiy tana harorati taxminan 40–42 °C atrofida bo'ladi"
+          ]
+        }
+      ],
+      "summary": "Qushlar yengil pnevmatik skelet, patlar, kuchli ko'krak mushaklari, 4 kamerali yurak va havo xaltachalari tufayli uchishga mukammal moslashgan."
+    },
+    "model3D": {
+      "type": "bird-anatomy",
+      "title": "Qush anatomiyasi 3D modeli",
+      "description": "Qushning qanot patlari, toj suyagi, o'pka va havo xaltachalari hamda skeletining 3D tuzilishi.",
+      "components": [
+        { "id": "wings", "name": "Qanot va qoqish patlari", "color": "#3B82F6", "description": "Havoda ko'tarish kuchini hosil qiluvchi qanot tuzilmasi." },
+        { "id": "keel", "name": "Toj suyagi va skelet", "color": "#F1F5F9", "description": "Ichi bo'sh yengil suyaklar va mushak birikish qirrasi." },
+        { "id": "air-sacs", "name": "O'pka va havo xaltachalari", "color": "#38BDF8", "description": "Ikki marta nafas olishni ta'minlovchi tizim." },
+        { "id": "heart", "name": "4 kamerali yurak", "color": "#EF4444", "description": "To'qimalarni kislorodga boy arterial qon bilan ta'minlaydi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Qushlarning qaysi suyagiga qanotni tushiruvchi kuchli ko'krak mushaklari birikadi?",
+        "options": ["Bosh suyagi", "Toj suyagi (Kil)", "Chanoq suyagi", "Bo'yin umurtqasi"],
+        "correctAnswer": 1,
+        "explanation": "To'sh suyagining bo'rtib chiqqan qismi — toj suyagiga uchish mushaklari birikadi."
+      },
+      {
+        "question": "Qushlarda qo'shaloq (ikki marta) nafas olish qaysi a'zolar hisobiga sodir bo'ladi?",
+        "options": ["Jabralar", "Havo xaltachalari va o'pka", "Teri", "Oshqozon"],
+        "correctAnswer": 1,
+        "explanation": "Havo xaltachalari nafas chiqarganda ham o'pkaga toza havo haydab turadi."
+      },
+      {
+        "question": "Qush suyaklarining asosiy xususiyati nimada?",
+        "options": ["Juda og'ir va yaxlit", "Ichi havo bilan to'lgan (pnevmatik) va yengil", "Tog'aydan iborat", "Egiluvchan"],
+        "correctAnswer": 1,
+        "explanation": "Naysimon suyaklar ichida havo bo'shliqlari bo'lishi qush vaznini kamaytiradi."
+      },
+      {
+        "question": "Qush yuragi nechta kameradan tashkil topgan?",
+        "options": ["2 ta", "3 ta", "4 ta", "5 ta"],
+        "correctAnswer": 2,
+        "explanation": "4 kamerali yurak arterial va venoz qonning aralashmasligini ta'minlaydi."
+      },
+      {
+        "question": "Parvoz paytida qushga rul vazifasini qaysi patlar bajaradi?",
+        "options": ["Par patlari", "Dum (boshqaruv) patlari", "Ko'krak patlari", "Quloq atrofi patlari"],
+        "correctAnswer": 1,
+        "explanation": "Dum patlari burilish va qo'nishda yo'nalishni boshqaradi."
+      }
+    ]
+  },
+  {
+    "id": "biology-7-5",
+    "subject": "biologiya",
+    "grade": 7,
+    "title": "Sutemizuvchilar anatomiyasi",
+    "introduction": "Sutemizuvchilar — eng yuksak tuzilgan umurtqali hayvonlar bo'lib, bolalarini sut bilan boqadi, tanasi jun bilan qoplangan va bosh miya po'stlog'i kuchli rivojlangan.",
+    "objectives": [
+      "Sutemizuvchilarga xos asosiy belgilarni bilish",
+      "Diafragma va alveolali o'pka tuzilishini tushunish",
+      "Tishlarning ixtisoslashuvini (kurak, qoziq, oziq) izohlash"
+    ],
+    "keyTerms": [
+      { "term": "Diafragma", "definition": "Ko'krak va qorin bo'shlig'ini ajratib, nafas olishda qatnashuvchi mushak to'siq." },
+      { "term": "Sut bezlari", "definition": "Yangi tug'ilgan bolani oziqlantiruvchi maxsus bezlar." },
+      { "term": "Alveola", "definition": "O'pkadagi gaz almashinuvi yuzasini oshiruvchi mayda havo pufakchasi." }
+    ],
+    "wikipediaQuery": { "uz": "Sutemizuvchilar", "en": "Mammal" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Tashqi qoplam va issiqqonlilik",
+          "content": "Sutemizuvchilarning terisi jun (mo'yna) bilan qoplangan hamda ter va yog' bezlariga boy. Ter bezlari tana haroratini sovitishda muhim rol o'ynaydi. Issiqqonlilik ularga qutbdan ekvatorgacha barcha hududlarda yashash imkonini beradi.",
+          "keyPoints": [
+            "Jun qoplami issiqlikni saqlaydi",
+            "Bo'yin umurtqalari deyarli barcha turlarda 7 ta bo'ladi"
+          ]
+        },
+        {
+          "heading": "Tishlar ixtisoslashuvi va hazm tizimi",
+          "content": "Oziq turiga qarab sutemizuvchilarda kurak (kesuvchi), qoziq (yirtuvchi) va oziq (maydalovchi) tishlar shakllangan. Yirtqichlarda qoziq tishlar, o'txo'rlarda esa yassi oziq tishlar kuchli rivojlangan.",
+          "keyPoints": [
+            "Tishlarning vazifaga ko'ra turlanishi oziqni sifatli maydalaydi",
+            "Kavsh qaytaruvchi o'txo'rlar oshqozoni ko'p kamerali bo'ladi"
+          ]
+        },
+        {
+          "heading": "Diafragma va nerv tizimi",
+          "content": "Faqat sutemizuvchilarga xos diafragma mushagi nafas olish chuqurligini oshiradi. Alveolali o'pka va 4 kamerali yurak organizmni kislorod bilan yaxshi ta'minlaydi. Katta yarimsharlar po'stlog'idagi burmalar yuksak aqliy faoliyatni belgilaydi.",
+          "keyPoints": [
+            "Diafragma qisqarganda o'pkaga havo so'riladi",
+            "Ko'pchilik sutemizuvchilar tirik bola tug'adi"
+          ]
+        }
+      ],
+      "summary": "Sutemizuvchilar jun qoplami, sut bezlari, ixtisoslashgan tishlar, diafragma va yuksak rivojlangan bosh miya bilan ajralib turadi."
+    },
+    "model3D": {
+      "type": "mammal-anatomy",
+      "title": "Sutemizuvchi ichki tuzilishi 3D modeli",
+      "description": "Bosh miya, umurtqa, alveolali o'pka, diafragma va 4 kamerali yurakning fazoviy joylashuvi.",
+      "components": [
+        { "id": "brain", "name": "Rivojlangan bosh miya", "color": "#F472B6", "description": "Katta yarimsharlar po'stlog'i va murakkab xatti-harakat markazi." },
+        { "id": "lungs", "name": "Alveolali o'pka", "color": "#FB7185", "description": "Zich kapillyarli nafas olish organi." },
+        { "id": "diaphragm", "name": "Diafragma", "color": "#F59E0B", "description": "Ko'krak va qorin bo'shlig'i orasidagi nafas mushagi." },
+        { "id": "heart", "name": "4 kamerali yurak", "color": "#DC2626", "description": "Ikki qon aylanish doirasini harakatlantiradi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Faqat sutemizuvchilarga xos bo'lgan nafas olish mushagi qaysi?",
+        "options": ["Biceps", "Diafragma", "Trapeziya", "Yurak mushagi"],
+        "correctAnswer": 1,
+        "explanation": "Diafragma ko'krak va qorin bo'shlig'ini ajratib turuvchi xos mushakdir."
+      },
+      {
+        "question": "Deyarli barcha sutemizuvchilarning bo'yin qismida nechta umurtqa bor?",
+        "options": ["5 ta", "7 ta", "12 ta", "24 ta"],
+        "correctAnswer": 1,
+        "explanation": "Jirafada ham, sichqonda ham bo'yin umurtqalari soni 7 ta bo'ladi."
+      },
+      {
+        "question": "Yirtqich sutemizuvchilarda qaysi tishlar eng yaxshi rivojlangan?",
+        "options": ["Kurak tishlar", "Qoziq tishlar", "Aql tishlar", "Sut tishlar"],
+        "correctAnswer": 1,
+        "explanation": "Qoziq tishlar o'ljani ushlash va go'shtni yirtishga moslashgan."
+      },
+      {
+        "question": "O'pkada gaz almashinuvi amalga oshadigan mayda pufakchalar nima deyiladi?",
+        "options": ["Bronxlar", "Alveolalar", "Nefronlar", "Vakuolalar"],
+        "correctAnswer": 1,
+        "explanation": "Alveolalar devoridan qonga kislorod o'tadi va karbonat angidrid chiqadi."
+      },
+      {
+        "question": "Sutemizuvchilar nomining kelib chiqishi qaysi xususiyatga bog'liq?",
+        "options": ["Tuxum qo'yishi", "Bolalarini sut bezlari ajratadigan sut bilan boqishi", "Suvda suzishi", "Uchishi"],
+        "correctAnswer": 1,
+        "explanation": "Urg'ochi sutemizuvchilar bolalarini sut bilan oziqlantiradi."
+      }
+    ]
+  },
+  {
+    "id": "biology-8-1",
+    "subject": "biologiya",
+    "grade": 8,
+    "title": "Odam organizmi va tayanch-harakat tizimi",
+    "introduction": "Odam skeleti 200 dan ortiq suyakdan iborat bo'lib, mushaklar bilan birgalikda tanaga tayanch beradi, ichki organlarni himoyalaydi va harakatni ta'minlaydi.",
+    "objectives": [
+      "Odam skeletining asosiy bo'limlarini bilish",
+      "Suyaklarning birikish turlarini (harakatsiz, yarim harakatchan, bo'g'im) ajratish",
+      "Skelet mushaklarining qisqarish mexanizmini tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Bo'g'im", "definition": "Ikki yoki undan ortiq suyakning harakatchan birikishi." },
+      { "term": "Suyak iligi", "definition": "Qizil qon hujayralarini ishlab chiqaruvchi ichki to'qima." },
+      { "term": "Tendon (Pay)", "definition": "Mushakni suyakka mahkamlovchi mustahkam biriktiruvchi to'qima." }
+    ],
+    "wikipediaQuery": { "uz": "Odam skeleti", "en": "Human skeleton" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Skelet bo'limlari",
+          "content": "Odam skeleti bosh suyagi, gavda skeleti (umurtqa pog'onasi va ko'krak qafasi), yelka va chanoq kamarlari hamda qo'l-oyoq suyaklaridan tashkil topgan. Odam tik yurishga moslashgani sababli umurtqa pog'onasi S-simon egilgan.",
+          "keyPoints": [
+            "S-simon egrilik yurish va yugurishdagi zarbalarni yumshatadi",
+            "Katta yoshli odamda taxminan 206 ta suyak bo'ladi"
+          ]
+        },
+        {
+          "heading": "Suyak tuzilishi va birikishlari",
+          "content": "Suyaklar organik (ossein — egiluvchanlik beradi) va anorganik (kalsiy tuzlari — qattiqlik beradi) moddalardan tuzilgan. Bosh suyaklari chok orqali harakatsiz, umurtqalar tog'ay orqali yarim harakatchan, tizza va tirsak esa bo'g'im orqali harakatchan birikadi.",
+          "keyPoints": [
+            "Bo'g'im xaltachasidagi suyuqlik ishqalanishni kamaytiradi",
+            "Qizil suyak iligida qon tanachalari hosil bo'ladi"
+          ]
+        },
+        {
+          "heading": "Mushaklar ishi",
+          "content": "Skelet mushaklari ko'ndalang-targ'il mushak to'qimasidan iborat. Ular juft holda (biceps — bukuvchi, triceps — yozuvchi) qarama-qarshi ishlaydi. Jismoniy mashqlar suyak va mushaklarni chiniqtiradi.",
+          "keyPoints": [
+            "Paylar mushak kuchini suyakka uzatadi",
+            "To'g'ri qomatni saqlash skoliozning oldini oladi"
+          ]
+        }
+      ],
+      "summary": "Tayanch-harakat tizimi suyaklar, bo'g'imlar va skelet mushaklaridan tashkil topib, himoya, tayanch va harakat vazifalarini bajaradi."
+    },
+    "model3D": {
+      "type": "human-anatomy",
+      "title": "Odam skeleti va tayanch tizimi 3D modeli",
+      "description": "Bosh suyagi, umurtqa pog'onasi, ko'krak qafasi, chanoq va qo'l-oyoq suyaklarining 3D ko'rinishi.",
+      "components": [
+        { "id": "skull", "name": "Bosh suyagi", "color": "#F8FAFC", "description": "Miya va yuz qismini himoyalovchi harakatsiz birikkan suyaklar." },
+        { "id": "spine", "name": "Umurtqa pog'onasi", "color": "#E2E8F0", "description": "33–34 ta umurtqadan iborat S-simon tayanch ustuni." },
+        { "id": "ribcage", "name": "Ko'krak qafasi", "color": "#CBD5E1", "description": "12 juft qovurg'a va to'sh suyagidan iborat." },
+        { "id": "limbs", "name": "Qo'l va oyoq suyaklari", "color": "#94A3B8", "description": "Bo'g'imlar yordamida keng harakatni ta'minlaydi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Katta yoshli odam skeletida taxminan nechta suyak mavjud?",
+        "options": ["106 ta", "206 ta", "350 ta", "500 ta"],
+        "correctAnswer": 1,
+        "explanation": "Katta yoshli odam skeleti 206 ta suyakdan tashkil topgan."
+      },
+      {
+        "question": "Suyaklarga qattiqlik xususiyatini qaysi moddalar beradi?",
+        "options": ["Yog'lar", "Kalsiy va fosforning mineral tuzlari", "Uglevodlar", "Vitaminlar"],
+        "correctAnswer": 1,
+        "explanation": "Anorganik tuzlar suyakka qattiqlik, ossein oqsili esa egiluvchanlik beradi."
+      },
+      {
+        "question": "Tizza va tirsak suyaklari qanday birikish turiga kiradi?",
+        "options": ["Harakatsiz chok", "Yarim harakatchan", "Harakatchan bo'g'im", "Pay orqali"],
+        "correctAnswer": 2,
+        "explanation": "Bo'g'imlar katta amplitudada harakatlanish imkonini beradi."
+      },
+      {
+        "question": "Qizil qon tanachalari asosan qayerda hosil bo'ladi?",
+        "options": ["Mushaklarda", "Qizil suyak iligida", "Bo'g'im suyuqligida", "Paylarda"],
+        "correctAnswer": 1,
+        "explanation": "G'ovak suyaklardagi qizil suyak iligi qon yaratuvchi asosiy organdir."
+      },
+      {
+        "question": "Odam umurtqa pog'onasining S-simon shakli nima uchun zarur?",
+        "options": ["Faqat go'zallik uchun", "Tik yurishda muvozanat va zarbani yumshatish uchun", "Nafasni to'xtatish uchun", "Og'irlikni oshirish uchun"],
+        "correctAnswer": 1,
+        "explanation": "Egriliklar bosh miyani yurish va sakrashdagi silkinishlardan himoya qiladi."
+      }
+    ]
+  },
+  {
+    "id": "biology-8-2",
+    "subject": "biologiya",
+    "grade": 8,
+    "title": "Yurak va qon aylanish tizimi",
+    "introduction": "Yurak — qonni tomirlar bo'ylab tinimsiz haydaydigan to'rt kamerali mushak nasosidir. Qon organizmning har bir hujayrasiga kislorod va oziq moddalarni yetkazadi.",
+    "objectives": [
+      "Yurakning 4 kamerasi va klapanlari ishini tushunish",
+      "Katta va kichik qon aylanish doiralarini farqlash",
+      "Arteriya, vena va kapillyar tomirlarni taqqoslash"
+    ],
+    "keyTerms": [
+      { "term": "Arteriya", "definition": "Qonni yurakdan to'qima va organlarga olib chiquvchi qalin devorli tomir." },
+      { "term": "Vena", "definition": "Qonni organlardan yurakka qaytaruvchi klapanli tomir." },
+      { "term": "Aorta", "definition": "Organizmdagi eng yirik arteriya tomiri." }
+    ],
+    "wikipediaQuery": { "uz": "Yurak", "en": "Heart" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Yurak tuzilishi va avtomatizmi",
+          "content": "Odam yuragi chap ko'krak qismida joylashgan bo'lib, ikkita bo'lmacha (o'ng, chap) va ikkita qorinchadan (o'ng, chap) iborat. Chap qorincha devori eng qalin, chunki u qonni butun tana bo'ylab haydaydi. Klapanlar qonning faqat bir tomonga oqishini ta'minlaydi.",
+          "keyPoints": [
+            "Yurak bir daqiqada o'rtacha 60–80 marta uradi",
+            "Tavaqali va yarimoysimon klapanlar qonning orqaga qaytishiga yo'l qo'ymaydi"
+          ]
+        },
+        {
+          "heading": "Katta va kichik qon aylanish doiralari",
+          "content": "Kichik (o'pka) doira o'ng qorinchadan boshlanib, venoz qonni o'pkaga olib boradi va kislorodga boyib chap bo'lmachaga qaytadi. Katta doira chap qorinchadan aorta orqali chiqib, barcha organlarni ta'minlaydi va o'ng bo'lmachaga qaytadi.",
+          "keyPoints": [
+            "Yurakning o'ng yarmida venoz, chap yarmida arterial qon bo'ladi",
+            "Kapillyarlarda qon va hujayralar o'rtasida gaz almashinuvi kechadi"
+          ]
+        },
+        {
+          "heading": "Qon bosimi va yurak sog'lig'i",
+          "content": "Sog'lom odamning normal arterial qon bosimi taxminan 120/80 mm simob ustuniga teng. Muntazam jismoniy mashqlar va to'g'ri ovqatlanish yurak mushagini (miokardni) mustahkamlaydi.",
+          "keyPoints": [
+            "Puls — arteriya devorlarining ritmik tebranishi",
+            "Chekish va harakatsizlik tomirlarning torayishiga olib keladi"
+          ]
+        }
+      ],
+      "summary": "4 kamerali yurak va ikki qon aylanish doirasi organizmda uzluksiz kislorod va moddalar transportini amalga oshiradi."
+    },
+    "model3D": {
+      "type": "heart-circulatory",
+      "title": "Yurak va asosiy tomirlar 3D modeli",
+      "description": "Pulsatsiyalanuvchi 4 kamerali yurak, aorta, o'pka arteriyasi va kovak venalarning dinamik 3D modeli.",
+      "components": [
+        { "id": "chambers", "name": "Chap va o'ng qorinchalar", "color": "#DC2626", "description": "Qonni katta va kichik doiraga haydaydigan mushak bo'limlari." },
+        { "id": "atria", "name": "Bo'lmachalar", "color": "#F87171", "description": "Venalardan qaytgan qonni qabul qiluvchi kameralar." },
+        { "id": "aorta", "name": "Aorta ravog'i", "color": "#EF4444", "description": "Arterial qonni butun tanaga tarqatuvchi bosh arteriya." },
+        { "id": "veins", "name": "Kovak venalar", "color": "#2563EB", "description": "Venoz qonni o'ng bo'lmachaga olib keluvchi ko'k tomirlar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Yurakning qaysi kamerasi devori eng qalin mushak qatlamiga ega?",
+        "options": ["O'ng bo'lmacha", "Chap bo'lmacha", "O'ng qorincha", "Chap qorincha"],
+        "correctAnswer": 3,
+        "explanation": "Chap qorincha qonni katta doira bo'ylab butun tanaga haydagani uchun devori eng qalin bo'ladi."
+      },
+      {
+        "question": "Kichik qon aylanish doirasi qayerdan boshlanib, qayerda tugaydi?",
+        "options": ["Chap qorinchadan o'ng bo'lmachaga", "O'ng qorinchadan chap bo'lmachaga", "O'ng bo'lmachadan chap qorinchaga", "Aortadan venaga"],
+        "correctAnswer": 1,
+        "explanation": "Kichik doira o'ng qorinchadan boshlanib, o'pka orqali chap bo'lmachada tugaydi."
+      },
+      {
+        "question": "Qonning faqat bir yo'nalishda oqishini nima ta'minlaydi?",
+        "options": ["Kapillyarlar", "Yurak klapanlari", "Perikard", "O'pka"],
+        "correctAnswer": 1,
+        "explanation": "Tavaqali va yarimoysimon klapanlar qonning orqaga qaytishini to'sadi."
+      },
+      {
+        "question": "Qaysi tomirlar devori eng yupqa (bir qavat hujayra) bo'lib, gaz almashinuvida qatnashadi?",
+        "options": ["Arteriyalar", "Venalar", "Kapillyarlar", "Aorta"],
+        "correctAnswer": 2,
+        "explanation": "Kapillyarlarning yupqa devori orqali kislorod va oziq moddalar hujayralarga o'tadi."
+      },
+      {
+        "question": "Sog'lom katta odamning tinch holatdagi yurak urish tezligi qancha?",
+        "options": ["20–30 marta/daq", "60–80 marta/daq", "140–160 marta/daq", "200 marta/daq"],
+        "correctAnswer": 1,
+        "explanation": "Tinch holatda yurak daqiqasiga o'rtacha 60–80 marta uradi."
+      }
+    ]
+  },
+  {
+    "id": "biology-8-3",
+    "subject": "biologiya",
+    "grade": 8,
+    "title": "Nafas olish tizimi",
+    "introduction": "Nafas olish tizimi organizmni kislorod bilan ta'minlaydi va hujayralarda hosil bo'lgan karbonat angidridni tashqariga chiqaradi.",
+    "objectives": [
+      "Havo o'tkazuvchi yo'llarni (burun, halqum, hiqildoq, traxeya, bronxlar) bilish",
+      "Alveolalarda gaz almashinuvini tushunish",
+      "Nafas olish va nafas chiqarish mexanizmini izohlash"
+    ],
+    "keyTerms": [
+      { "term": "Traxeya", "definition": "Tog'ay yarim halqalardan iborat havo o'tkazuvchi nay." },
+      { "term": "Bronxlar", "definition": "Traxeyaning o'ng va chap o'pkalarga tarmoqlangan shoxlari." },
+      { "term": "O'pka tiriklik sig'imi", "definition": "Chuqur nafas olgandan keyin maksimal chiqariladigan havo hajmi." }
+    ],
+    "wikipediaQuery": { "uz": "Nafas olish tizimi", "en": "Respiratory system" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Havo o'tkazuvchi yo'llar",
+          "content": "Burun bo'shlig'ida havo changdan tozalanadi, namlanadi va isitiladi. So'ng halqum va ovoz paychalari joylashgan hiqildoq orqali traxeyaga o'tadi. Traxeya ikkita bosh bronxga bo'linib, o'pkalarga kiradi.",
+          "keyPoints": [
+            "Burun orqali nafas olish og'izdan ko'ra foydaliroq",
+            "Traxeya tog'ay yarim halqalari havo yo'lining yopilib qolishiga yo'l qo'ymaydi"
+          ]
+        },
+        {
+          "heading": "O'pka va alveolalar",
+          "content": "O'ng o'pka 3 bo'lakdan, chap o'pka (yurak uchun joy borligi sababli) 2 bo'lakdan iborat. Bronxlar mayda bronxiolalarga bo'linib, millionlab alveolalar bilan tugaydi. Alveolalarda diffuziya orqali O₂ qonga, CO₂ esa o'pka bo'shlig'iga o'tadi.",
+          "keyPoints": [
+            "O'pkalar plevra pardasi bilan qoplangan",
+            "Alveolalarning umumiy yuzasi 100 m² ga yaqin"
+          ]
+        },
+        {
+          "heading": "Nafas harakatlari boshqaruvi",
+          "content": "Qovurg'alararo mushaklar va diafragma qisqarganda ko'krak qafasi kengayib, nafas olinadi. Uzunchoq miyadagi nafas markazi qondagi CO₂ miqdoriga qarab nafas tezligini boshqaradi.",
+          "keyPoints": [
+            "Tinch holatda odam daqiqasiga 16–18 marta nafas oladi",
+            "Toza havo va sport o'pka tiriklik sig'imini oshiradi"
+          ]
+        }
+      ],
+      "summary": "Nafas olish yo'llari havoni tozalab o'pkaga yetkazadi, alveolalar esa qon bilan kislorod hamda CO₂ almashinuvini amalga oshiradi."
+    },
+    "model3D": {
+      "type": "respiratory-system",
+      "title": "Nafas olish tizimi 3D modeli",
+      "description": "Hiqildoq, traxeya, bronx daraxti, ikkita o'pka bo'lagi va diafragma harakati.",
+      "components": [
+        { "id": "trachea", "name": "Hiqildoq va traxeya", "color": "#CBD5E1", "description": "Tog'ay halqali asosiy havo o'tkazuvchi yo'l." },
+        { "id": "bronchi", "name": "Bronx daraxti", "color": "#60A5FA", "description": "Havoni o'pka bo'laklariga taqsimlovchi shoxchalar." },
+        { "id": "lungs", "name": "O'ng va chap o'pkalar", "color": "#FB7185", "description": "Gaz almashinuvi amalga oshadigan g'ovak organ." },
+        { "id": "diaphragm", "name": "Diafragma", "color": "#F59E0B", "description": "Nafas olish va chiqarishni boshqaruvchi gumbaz mushak." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Nima uchun burun orqali nafas olish tavsiya etiladi?",
+        "options": ["Tezroq bo'lgani uchun", "Burunda havo isitiladi, namlanadi va changdan tozalanadi", "Ovoz chiqarish uchun", "Diafragmani dam oldirish uchun"],
+        "correctAnswer": 1,
+        "explanation": "Burun bo'shlig'idagi tukchalar va qon tomirlari havoni tozalab, ilitib beradi."
+      },
+      {
+        "question": "Ovoz paychalari qaysi a'zoda joylashgan?",
+        "options": ["Traxeyada", "Hiqildoqda", "Bronxda", "Alveolada"],
+        "correctAnswer": 1,
+        "explanation": "Hiqildoq ichidagi ovoz boylamlari havo oqimi ta'sirida tebranib tovush chiqaradi."
+      },
+      {
+        "question": "Alveolalarda gaz almashinuvi qaysi fizik jarayonga asoslanadi?",
+        "options": ["Diffuziyaga", "Bug'lanishga", "Qaynashga", "Kristallanishga"],
+        "correctAnswer": 0,
+        "explanation": "Gazlar yuqori konsentratsiyadan past konsentratsiyaga diffuziya yo'li bilan o'tadi."
+      },
+      {
+        "question": "Nafas olish markazi bosh miyaning qaysi bo'limida joylashgan?",
+        "options": ["Miyachada", "Uzunchoq miyada", "Katta yarimsharlarda", "Ko'rish markazida"],
+        "correctAnswer": 1,
+        "explanation": "Uzunchoq miyadagi nafas markazi qondagi CO₂ darajasiga sezgir bo'ladi."
+      },
+      {
+        "question": "Chap o'pka nima uchun o'ng o'pkadan biroz kichikroq va 2 bo'lakli?",
+        "options": ["Havoni kam olishi uchun", "Chap tomonda yurak joylashgani uchun", "Bronx yo'qligi uchun", "Oshqozon bosimi tufayli"],
+        "correctAnswer": 1,
+        "explanation": "Ko'krak qafasining chap tomonida yurak uchi joylashgani uchun chap o'pka 2 bo'lakdan iborat."
+      }
+    ]
+  },
+  {
+    "id": "biology-8-4",
+    "subject": "biologiya",
+    "grade": 8,
+    "title": "Ovqat hazm qilish tizimi",
+    "introduction": "Ovqat hazm qilish tizimi murakkab oziq moddalarni (oqsillar, yog'lar, uglevodlar) hujayralar o'zlashtira oladigan oddiy eruvchan birikmalargacha parchalaydi.",
+    "objectives": [
+      "Hazm qilish kanali a'zolarini ketma-ketlikda bilish",
+      "Fermentlarning (amilaza, pepsin, lipaza) vazifasini tushunish",
+      "Jigar va oshqozon osti bezining rolini izohlash"
+    ],
+    "keyTerms": [
+      { "term": "Fermentlar", "definition": "Oziq moddalarni parchalovchi biologik katalizatorlar." },
+      { "term": "Vorsinkalar", "definition": "Ingichka ichak devoridagi moddalarni qonga so'ruvchi so'rg'ichlar." },
+      { "term": "O't suyuqligi", "definition": "Jigar ishlab chiqarib, yog'larni emulsiya holiga keltiruvchi suyuqlik." }
+    ],
+    "wikipediaQuery": { "uz": "Ovqat hazm qilish tizimi", "en": "Human digestive system" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Og'iz bo'shlig'i va oshqozon",
+          "content": "Og'izda tishlar ovqatni maydalaydi, so'lak tarkibidagi amilaza fermenti esa kraxmalni parchalashni boshlaydi. Qizilo'ngach orqali oshqozonga tushgan oziq xlorid kislota va pepsin fermenti ta'sirida (oqsillar parchalanishi) qayta ishlanadi.",
+          "keyPoints": [
+            "Xlorid kislota mikroblarni o'ldiradi va pepsinni faollashtiradi",
+            "Oshqozon shilliq qavati o'z-o'zini hazm bo'lishdan saqlaydi"
+          ]
+        },
+        {
+          "heading": "Ingichka ichak, jigar va oshqozon osti bezi",
+          "content": "Asosiy kimyoviy hazm va so'rilish ingichka ichakda kechadi. Jigar ishlab chiqargan o't suyuqligi yog'larni mayda tomchilarga aylantiradi. Oshqozon osti bezi shirasi esa barcha turdagi oziq moddalarni (oqsil, yog', uglevod) parchalaydi.",
+          "keyPoints": [
+            "Ingichka ichak vorsinkalari so'rish yuzasini keskin kengaytiradi",
+            "Glyukoza va aminokislotalar qonga, yog' kislotalari esa limfaga so'riladi"
+          ]
+        },
+        {
+          "heading": "Yo'g'on ichak",
+          "content": "Yo'g'on ichakda suv va mineral tuzlar qayta so'riladi. Bu yerdagi foydali ichak bakteriyalari K va B guruh vitaminlarini sintezlashda yordam beradi.",
+          "keyPoints": [
+            "Yo'g'on ichak mikroflorasi immunitet uchun muhim",
+            "Ovqatlanish gigiyenasi yuqumli ichak kasalliklarining oldini oladi"
+          ]
+        }
+      ],
+      "summary": "Hazm qilish kanali va bezlar fermentlar yordamida ovqatni parchalab, ingichka ichak vorsinkalari orqali qon va limfaga yetkazadi."
+    },
+    "model3D": {
+      "type": "digestive-system",
+      "title": "Ovqat hazm qilish tizimi 3D modeli",
+      "description": "Qizilo'ngach, oshqozon, jigar, ingichka va yo'g'on ichakning fazoviy joylashuvi.",
+      "components": [
+        { "id": "esophagus", "name": "Qizilo'ngach", "color": "#F97316", "description": "Ovqatni og'izdan oshqozonga o'tkazuvchi mushak nay." },
+        { "id": "stomach", "name": "Oshqozon", "color": "#EF4444", "description": "Kislotali muhitda oqsillarni parchalovchi a'zo." },
+        { "id": "liver", "name": "Jigar", "color": "#991B1B", "description": "O't ishlab chiqaruvchi va qonni tozalovchi eng yirik bez." },
+        { "id": "intestines", "name": "Ingichka va yo'g'on ichak", "color": "#FB923C", "description": "Oziq moddalar va suvning so'rilish qismi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Kraxmalning parchalanishi hazm kanalining qaysi qismida boshlanadi?",
+        "options": ["Oshqozonda", "Og'iz bo'shlig'ida", "Yo'g'on ichakda", "Qizilo'ngachda"],
+        "correctAnswer": 1,
+        "explanation": "So'lak tarkibidagi amilaza fermenti og'iz bo'shlig'idayoq kraxmalni parchalay boshlaydi."
+      },
+      {
+        "question": "Oshqozon shirasidagi pepsin fermenti qaysi moddalarni parchalaydi?",
+        "options": ["Yog'larni", "Oqsillarni", "Sellyulozani", "Suvni"],
+        "correctAnswer": 1,
+        "explanation": "Pepsin kislotali muhitda oqsillarni mayda bo'laklarga ajratadi."
+      },
+      {
+        "question": "Yog'larni mayda tomchilarga parchalashda (emulsiyalashda) qaysi bez mahsuloti qatnashadi?",
+        "options": ["So'lak bezi", "Jigar (o't suyuqligi)", "Qalqonsimon bez", "Buyrak usti bezi"],
+        "correctAnswer": 1,
+        "explanation": "Jigarda hosil bo'ladigan o't suyuqligi yog'larni lipaza ta'siriga tayyorlaydi."
+      },
+      {
+        "question": "Oziq moddalarning qonga so'rilishi asosan qayerda yuz beradi?",
+        "options": ["Qizilo'ngachda", "Ingichka ichak vorsinkalarida", "Oshqozonda", "Appendiksda"],
+        "correctAnswer": 1,
+        "explanation": "Ingichka ichak devoridagi millionlab vorsinkalar oziq moddalarni so'rib oladi."
+      },
+      {
+        "question": "Suvning asosiy qismi qaysi bo'limda qayta so'riladi?",
+        "options": ["Yo'g'on ichakda", "Halqumda", "O't pufagida", "Qizilo'ngachda"],
+        "correctAnswer": 0,
+        "explanation": "Yo'g'on ichakda hazm bo'lmagan qoldiqlardan suv qayta so'riladi."
+      }
+    ]
+  },
+  {
+    "id": "biology-8-5",
+    "subject": "biologiya",
+    "grade": 8,
+    "title": "Nerv tizimi va neyron tuzilishi",
+    "introduction": "Nerv tizimi organizmning barcha a'zolari ishini uyg'unlashtiradi va tashqi muhit o'zgarishlariga tezkor javob qaytaradi. Uning asosiy birligi neyron — nerv hujayrasidir.",
+    "objectives": [
+      "Neyronning tana, dendrit va akson qismlarini bilish",
+      "Markaziy va periferik nerv tizimini farqlash",
+      "Refleks yoyi qanday ishlashini tushuntirish"
+    ],
+    "keyTerms": [
+      { "term": "Neyron", "definition": "Elektr va kimyoviy signallarni uzatuvchi maxsus nerv hujayrasi." },
+      { "term": "Akson", "definition": "Signalni neyron tanasidan boshqa hujayralarga uzatuvchi uzun o'simta." },
+      { "term": "Sinaps", "definition": "Ikki neyron o'rtasidagi signal uzatish tutashuvi." }
+    ],
+    "wikipediaQuery": { "uz": "Neyron", "en": "Neuron" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Neyronning tuzilishi",
+          "content": "Neyron tana (soma) va ikki xil o'simtadan iborat: kalta va ko'p tarmoqlangan dendritlar (signal qabul qiladi) hamda bitta uzun akson (signal uzatadi). Ko'pchilik aksonlar tez o'tkazish uchun miyelin qobiq bilan o'ralgan.",
+          "keyPoints": [
+            "Dendritlar impulsni hujayra tanasiga olib keladi",
+            "Miyelin qobiq nerv impulsi tezligini bir necha barobar oshiradi"
+          ]
+        },
+        {
+          "heading": "Markaziy va periferik nerv tizimi",
+          "content": "Markaziy nerv tizimi (MNT) bosh miya va orqa miyadan tashkil topgan. Periferik nerv tizimi esa MNT dan tananing barcha qismlariga boradigan nerv tolalari va tugunlaridir.",
+          "keyPoints": [
+            "Bosh miya fikrlash, xotira va nutq markazidir",
+            "Orqa miya tizzani bukish kabi oddiy reflekslarni boshqaradi"
+          ]
+        },
+        {
+          "heading": "Refleks yoyi",
+          "content": "Organizmning ta'sirlovchiga nerv tizimi ishtirokidagi javob reaksiyasi refleks deyiladi. Impuls retseptor → sezuvchi neyron → oraliq neyron (MNT) → harakatlantiruvchi neyron → ishchi organ (mushak) yo'li bo'ylab o'tadi.",
+          "keyPoints": [
+            "Issiq buyumdan qo'lni tortib olish — shartsiz refleks",
+            "Shartli reflekslar hayot davomida tajriba orqali shakllanadi"
+          ]
+        }
+      ],
+      "summary": "Neyronlar dendrit va aksonlari orqali sinapslar vositasida elektr impulslarini uzatib, refleks va ongli faoliyatni ta'minlaydi."
+    },
+    "model3D": {
+      "type": "nervous-system",
+      "title": "Neyron va signal uzatish 3D modeli",
+      "description": "Neyron tanasi, shoxlangan dendritlar, miyelin qobiqli akson va sinaptik tugunlar.",
+      "components": [
+        { "id": "soma", "name": "Neyron tanasi (Soma) va yadro", "color": "#8B5CF6", "description": "Nerv hujayrasining hayotiy va boshqaruv markazi." },
+        { "id": "dendrites", "name": "Dendritlar", "color": "#06B6D4", "description": "Qo'shni neyronlardan signallarni qabul qiluvchi shoxchalar." },
+        { "id": "myelin", "name": "Akson va miyelin qobiq", "color": "#FACC15", "description": "Impulsni katta tezlikda uzatuvchi uzun tola." },
+        { "id": "synapse", "name": "Sinaps uchlari", "color": "#EC4899", "description": "Keyingi neyron yoki mushakka signal o'tkazuvchi uchlari." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Nerv impulsini neyron tanasidan chiqarib boshqa hujayraga uzatuvchi uzun o'simta qaysi?",
+        "options": ["Dendrit", "Akson", "Miyelin", "Sinaps"],
+        "correctAnswer": 1,
+        "explanation": "Har bir neyronda bitta uzun akson bo'lib, u impulsni uzoq masofaga uzatadi."
+      },
+      {
+        "question": "Ikki neyron o'rtasidagi signal uzatish joyi nima deyiladi?",
+        "options": ["Refleks", "Sinaps", "Receptor", "Soma"],
+        "correctAnswer": 1,
+        "explanation": "Sinapslarda elektr impulsi kimyoviy mediatorlar orqali keyingi hujayraga o'tadi."
+      },
+      {
+        "question": "Markaziy nerv tizimiga qaysi a'zolar kiradi?",
+        "options": ["Faqat nerv tolalari", "Bosh miya va orqa miya", "Yurak va o'pka", "Ko'z va quloq"],
+        "correctAnswer": 1,
+        "explanation": "MNT bosh miya va orqa miyadan tashkil topgan."
+      },
+      {
+        "question": "Aksonni o'rab turuvchi miyelin qobiqning vazifasi nima?",
+        "options": ["Qon quyish", "Nerv impulsini tezlatish va izolyatsiya qilish", "Ovqat hazm qilish", "Suv saqlash"],
+        "correctAnswer": 1,
+        "explanation": "Miyelin qobiq elektr izolyatori bo'lib, impuls tezligini keskin oshiradi."
+      },
+      {
+        "question": "Refleks yoyining birinchi bo'g'ini nima?",
+        "options": ["Mushak", "Retseptor", "Harakatlantiruvchi neyron", "Bez"],
+        "correctAnswer": 1,
+        "explanation": "Ta'sirlovchini birinchi bo'lib sezuvchi retseptorlar qabul qiladi."
+      }
+    ]
+  },
+  {
+    "id": "biology-9-1",
+    "subject": "biologiya",
+    "grade": 9,
+    "title": "Hujayra organoidlari va ularning funksiyalari",
+    "introduction": "Eukariot hujayra — har bir organoid aniq ixtisoslashgan vazifani bajaradigan murakkab molekulyar fabrika. Membranalar tizimi organoidlarni ajratib, bir vaqtning o'zida yuzlab reaksiyalar ketishini ta'minlaydi.",
+    "objectives": [
+      "Ikki membranali, bir membranali va membranasiz organoidlarni tasniflash",
+      "Ribosoma, Golji apparati va endoplazmatik to'r vazifalarini bilish",
+      "Organoidlar o'zaro hamkorligini tushuntirish"
+    ],
+    "keyTerms": [
+      { "term": "Ribosoma", "definition": "Aminokislotalardan oqsil sintezlovchi membranasiz organoid." },
+      { "term": "Golji apparati", "definition": "Oqsillarni saralovchi, qadoqlovchi va tashuvchi bir membranali tizim." },
+      { "term": "Kristalar", "definition": "Mitoxondriya ichki membranasining ATF sintezi uchun katta yuza yaratuvchi burmalari." }
+    ],
+    "wikipediaQuery": { "uz": "Organoid", "en": "Organelle" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Ikki membranali organoidlar",
+          "content": "Yadro, mitoxondriya va plastidalar (xloroplast) ikki qavat membrana bilan o'ralgan. Mitoxondriya va plastidalarning o'z DNK si va ribosomasi bo'lib, bu ularning avtonom bo'linishiga imkon beradi.",
+          "keyPoints": [
+            "Mitoxondriyaning ichki burmalari kristalar deyiladi",
+            "Yadro qobig'ida moddalar chiqishi uchun yadro teshikchalari (poralar) bor"
+          ]
+        },
+        {
+          "heading": "Bir membranali organoidlar",
+          "content": "Endoplazmatik to'r (EPT) silliq (yog' va uglevod sintezi) hamda donador (ribosomali — oqsil sintezi) turlarga bo'linadi. Hosil bo'lgan moddalar Golji apparatiga borib, pufakchalarga qadoqlanadi. Lizosomalar esa gidrolitik fermentlarni saqlaydi.",
+          "keyPoints": [
+            "Donador EPT da sintezlangan oqsillar Golji majmuasiga o'tadi",
+            "Golji apparati lizosomalar hosil bo'lishida ham ishtirok etadi"
+          ]
+        },
+        {
+          "heading": "Membranasiz organoidlar",
+          "content": "Ribosomalar kichik va katta subbirliklardan iborat bo'lib, mRNK matritsasi bo'yicha oqsil yig'adi. Hujayra markazi (sentriola) hamda sitoskelet mikrotrubochkalari membranasiz tuzilmalarga kiradi.",
+          "keyPoints": [
+            "Ribosomalar ham prokariotlarda, ham eukariotlarda uchraydi",
+            "Sitoskelet hujayra shaklini ushlab turuvchi tayanch tarmog'idir"
+          ]
+        }
+      ],
+      "summary": "Hujayra organoidlari membrana tuzilishiga ko'ra uch guruhga bo'linadi va yagona biokimyoviy konveyer sifatida ishlaydi."
+    },
+    "model3D": {
+      "type": "cell-organelles",
+      "title": "Hujayra organoidlari 3D majmuasi",
+      "description": "Yadro, donador endoplazmatik to'r, Golji apparati, mitoxondriya kristallari va ribosomalarning batafsil 3D modeli.",
+      "components": [
+        { "id": "nucleus", "name": "Yadro va yadrocha", "color": "#8B5CF6", "description": "Ikki membranali boshqaruv va rRNK sintezi markazi." },
+        { "id": "er", "name": "Endoplazmatik to'r (EPT)", "color": "#38BDF8", "description": "Oqsil va lipid sintezlovchi kanallar tizimi." },
+        { "id": "golgi", "name": "Golji apparati", "color": "#F59E0B", "description": "Moddalarni qayta ishlash va pufakchalarga qadoqlash." },
+        { "id": "mitochondria", "name": "Mitoxondriya", "color": "#F97316", "description": "Kristalarda ATF energiyasi hosil qiluvchi organoid." },
+        { "id": "ribosome", "name": "Ribosomalar", "color": "#10B981", "description": "Oqsil sintezini amalga oshiruvchi membranasiz donachalar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Membranasiz organoidlarga qaysi tuzilmalar kiradi?",
+        "options": ["Mitoxondriya va xloroplast", "Ribosoma va hujayra markazi", "Lizosoma va vakuola", "Golji apparati va EPT"],
+        "correctAnswer": 1,
+        "explanation": "Ribosoma va sentriolalar membrana pardasiga ega emas."
+      },
+      {
+        "question": "Oqsillarni saralash va pufakchalarga qadoqlash vazifasini qaysi organoid bajaradi?",
+        "options": ["Golji apparati", "Yadrocha", "Vakuola", "Silliq EPT"],
+        "correctAnswer": 0,
+        "explanation": "Golji apparati EPT dan kelgan moddalarni tayyorlab, kerakli joyga yo'naltiradi."
+      },
+      {
+        "question": "Mitoxondriyaning ichki membranasi hosil qiladigan burmalar nima deyiladi?",
+        "options": ["Tilakoidlar", "Kristalar", "Sisternalar", "Poralar"],
+        "correctAnswer": 1,
+        "explanation": "Kristalar nafas olish fermentlari joylashadigan ichki sirtni kengaytiradi."
+      },
+      {
+        "question": "Qaysi organoidlar o'zining xususiy DNK siga ega?",
+        "options": ["Lizosoma va Golji", "Mitoxondriya va xloroplast", "Ribosoma va sentriola", "Vakuola"],
+        "correctAnswer": 1,
+        "explanation": "Mitoxondriya va plastidalarda halqasimon DNK va ribosomalar mavjud."
+      },
+      {
+        "question": "Donador endoplazmatik to'r yuzasida qaysi organoidlar joylashadi?",
+        "options": ["Lizosomalar", "Ribosomalar", "Peroksisomalar", "Sentriolalar"],
+        "correctAnswer": 1,
+        "explanation": "Donador EPT membranasiga yopishgan ribosomalar oqsil sintezlaydi."
+      }
+    ]
+  },
+  {
+    "id": "biology-9-2",
+    "subject": "biologiya",
+    "grade": 9,
+    "title": "Oqsillar va nuklein kislotalar",
+    "introduction": "Oqsillar va nuklein kislotalar (DNK, RNK) tirik hujayraning eng muhim biopolimerlaridir. Oqsillar qurilish va katalizatorlik vazifasini bajarsa, nuklein kislotalar irsiy axborotni saqlaydi.",
+    "objectives": [
+      "Oqsillarning monomerlari (aminokislotalar) va tuzilish darajalarini bilish",
+      "Denaturatsiya hodisasini tushunish",
+      "DNK va RNK tuzilishidagi asosiy farqlarni aytib berish"
+    ],
+    "keyTerms": [
+      { "term": "Peptid bog'", "definition": "Aminokislotalarni oqsil zanjiriga biriktiruvchi kovalent bog'." },
+      { "term": "Denaturatsiya", "definition": "Harorat yoki kislota ta'sirida oqsilning tabiiy fazoviy shakli buzilishi." },
+      { "term": "Nukleotid", "definition": "Azotli asos, pentoza qand va fosfat qoldig'idan iborat DNK/RNK monomeri." }
+    ],
+    "wikipediaQuery": { "uz": "Oqsillar", "en": "Biopolymer" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Oqsillarning tuzilish darajalari",
+          "content": "Oqsillar 20 xil aminokislotadan tuzilgan polimerlardir. Ular to'rt xil tuzilish darajasiga ega: birlamchi (polipeptid zanjir), ikkilamchi (alfa-spiral va beta-varaq), uchlamchi (globula) va to'rtlamchi (bir nechta globulaning birikishi, masalan gemoglobin).",
+          "keyPoints": [
+            "Oqsilning funksiyasi uning uchlamchi fazoviy shakliga bog'liq",
+            "Fermentlar, antitanachalar va gormonlarning ko'pi oqsil tabiatli"
+          ]
+        },
+        {
+          "heading": "Denaturatsiya va renaturatsiya",
+          "content": "Yuqori harorat, kuchli kislota yoki nurlanish ta'sirida vodorod bog'lari uzilib, oqsilning to'rtlamchi, uchlamchi va ikkilamchi tuzilishi buziladi (denaturatsiya). Agar birlamchi zanjir saqlansa, sharoit tiklanganda shakl qaytishi (renaturatsiya) mumkin.",
+          "keyPoints": [
+            "Tuxumni pishirganda oqsilning qaytmas denaturatsiyasi yuz beradi",
+            "Tana haroratining 42 °C dan oshishi oqsillar uchun xavflidir"
+          ]
+        },
+        {
+          "heading": "DNK va RNK biopolimerlari",
+          "content": "DNK qo'sh zanjirli bo'lib, tarkibida dezoksiriboza qandi va A, T, G, C azotli asoslari bor. RNK esa bir zanjirli bo'lib, riboza qandi va Timin o'rniga Uratsil (U) tutadi. RNK turlari (iRNK, tRNK, rRNK) oqsil sintezini amalga oshiradi.",
+          "keyPoints": [
+            "Chargaff qoidasiga ko'ra A=T va G=C",
+            "iRNK genetik axborotni yadrodan ribosomaga olib chiqadi"
+          ]
+        }
+      ],
+      "summary": "Aminokislotalardan tuzilgan oqsillar hujayra ishini bajarsa, nukleotidlar zanjiri bo'lgan DNK va RNK irsiy axborotni saqlab uzatadi."
+    },
+    "model3D": {
+      "type": "proteins-nucleic-acids",
+      "title": "Oqsil globulasi va nuklein kislota 3D modeli",
+      "description": "Alfa-spiral va polipeptid zanjirli oqsil strukturasi hamda nuklein kislota zanjirining fazoviy modeli.",
+      "components": [
+        { "id": "alpha-helix", "name": "Alfa-spiral (Ikkilamchi)", "color": "#8B5CF6", "description": "Vodorod bog'lari bilan barqarorlashgan spiral qism." },
+        { "id": "polypeptide", "name": "Polipeptid halqalar", "color": "#06B6D4", "description": "Uchlamchi globulani hosil qiluvchi aminokislota zanjiri." },
+        { "id": "rna-strand", "name": "Nuklein kislota (RNK) zanjiri", "color": "#F59E0B", "description": "A, U, G, C nukleotidlaridan tuzilgan axborot tashuvchi zanjir." },
+        { "id": "active-site", "name": "Faol markaz", "color": "#EF4444", "description": "Ferment substrat bilan bog'lanadigan maxsus cho'ntak." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Oqsillarning monomerlari nima deb ataladi?",
+        "options": ["Monosaxaridlar", "Aminokislotalar", "Nukleotidlar", "Yog' kislotalari"],
+        "correctAnswer": 1,
+        "explanation": "Tabiatdagi barcha oqsillar 20 xil asosiy aminokislotalarning birikishidan hosil bo'ladi."
+      },
+      {
+        "question": "RNK tarkibida Timin (T) o'rnida qaysi azotli asos bo'ladi?",
+        "options": ["Adenin (A)", "Guanin (G)", "Uratsil (U)", "Sitozin (C)"],
+        "correctAnswer": 2,
+        "explanation": "RNK da A, U, G, C azotli asoslari mavjud."
+      },
+      {
+        "question": "Oqsilning tabiiy fazoviy tuzilishining buzilishi qanday ataladi?",
+        "options": ["Replikatsiya", "Denaturatsiya", "Transkripsiya", "Polimerlanish"],
+        "correctAnswer": 1,
+        "explanation": "Harorat yoki kimyoviy ta'sirda oqsil shaklining buzilishi denaturatsiya deyiladi."
+      },
+      {
+        "question": "Bir nechta uchlamchi globulaning birikishi (masalan, gemoglobin) oqsilning qaysi darajasi?",
+        "options": ["Birlamchi", "Ikkilamchi", "Uchlamchi", "To'rtlamchi"],
+        "correctAnswer": 3,
+        "explanation": "To'rtlamchi struktura bir nechta polipeptid subbirliklarning birikishidan hosil bo'ladi."
+      },
+      {
+        "question": "DNK va RNK nukleotididagi qand qoldig'i qanday farqlanadi?",
+        "options": ["DNK da glyukoza, RNK da fruktoza", "DNK da dezoksiriboza, RNK da riboza", "Ikkisida ham saxaroza", "DNK da qand yo'q"],
+        "correctAnswer": 1,
+        "explanation": "Nomidan ko'rinib turibdiki, DNK — dezoksiribonuklein, RNK — ribonuklein kislotadir."
+      }
+    ]
+  },
+  {
+    "id": "biology-9-3",
+    "subject": "biologiya",
+    "grade": 9,
+    "title": "Mitoz bo'linish bosqichlari",
+    "introduction": "Mitoz — somatik (tana) hujayralarning bo'linish usuli bo'lib, natijada ona hujayraga aynan o'xshash, xromosomalar soni saqlangan (2n) ikkita qiz hujayra hosil bo'ladi.",
+    "objectives": [
+      "Interfaza va mitozning to'rt bosqichini (profaza, metafaza, anafaza, telofaza) bilish",
+      "Har bir bosqichdagi xromosoma harakatini tushuntirish",
+      "Mitozning biologik ahamiyatini izohlash"
+    ],
+    "keyTerms": [
+      { "term": "Profaza", "definition": "Xromosomalar spirallashib ko'rinadigan va yadro qobig'i eriydigan bosqich." },
+      { "term": "Metafaza", "definition": "Xromosomalar hujayra ekvatori bo'ylab tekis joylashadigan bosqich." },
+      { "term": "Anafaza", "definition": "Qiz xromatidalarning qarama-qarshi qutblarga ajralishi." }
+    ],
+    "wikipediaQuery": { "uz": "Mitoz", "en": "Mitosis" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Interfaza — bo'linishga tayyorgarlik",
+          "content": "Mitozdan oldin hujayra interfazani o'taydi. Uning S (sintetik) davrida DNK molekulalari ikki hissa ko'payadi (replikatsiya), natijada har bir xromosoma ikkita qiz xromatidadan iborat bo'lib qoladi.",
+          "keyPoints": [
+            "Interfaza hujayra siklining eng uzun (90%) qismidir",
+            "G1, S va G2 davrlari ketma-ket kechadi"
+          ]
+        },
+        {
+          "heading": "Profaza va Metafaza",
+          "content": "Profazada xromatin zichlashib X-simon xromosomalarga aylanadi, sentriolalar qutblarga tarqalib bo'linish urchug'ini hosil qiladi va yadro qobig'i yo'qoladi. Metafazada xromosomalar hujayra markaziy tekisligiga (ekvatorga) tiziladi.",
+          "keyPoints": [
+            "Metafazada xromosomalar mikroskopda eng aniq ko'rinadi",
+            "Urchuq iplari xromosomalarning sentromerasiga birikadi"
+          ]
+        },
+        {
+          "heading": "Anafaza, Telofaza va Sitokinez",
+          "content": "Anafazada urchuq iplari qisqarib, qiz xromatidalarni qarama-qarshi qutblarga tortadi. Telofazada xromosomalar yoyiladi, ikkita yangi yadro qobig'i shakllanadi va sitokinez orqali sitoplazma ikki hujayraga bo'linadi.",
+          "keyPoints": [
+            "Mitoz o'sish, to'qima yangilanishi va jinssiz ko'payish asosidir",
+            "Hosila hujayralar genetik jihatdan bir xil (2n) bo'ladi"
+          ]
+        }
+      ],
+      "summary": "Mitoz profaza, metafaza, anafaza va telofaza bosqichlari orqali irsiy axborotni ikki qiz hujayraga teng va aniq taqsimlaydi."
+    },
+    "model3D": {
+      "type": "mitosis",
+      "title": "Mitoz bo'linish bosqichlari 3D modeli",
+      "description": "Sentriolalar, bo'linish urchug'i iplari va qutblarga ajralayotgan xromosomalarning animatsiyali 3D modeli.",
+      "components": [
+        { "id": "chromosomes", "name": "Xromosomalar (Xromatidalar)", "color": "#EC4899", "description": "Ekvatorga tizilib, qutblarga ajraluvchi irsiy tuzilmalar." },
+        { "id": "spindle", "name": "Bo'linish urchug'i iplari", "color": "#38BDF8", "description": "Xromosomalarni qutblarga tortuvchi mikrotrubochkalar." },
+        { "id": "centrosome", "name": "Sentriolalar (Qutblar)", "color": "#FACC15", "description": "Urchuq iplari chiqadigan ikki qarama-qarshi markaz." },
+        { "id": "cell-body", "name": "Bo'linayotgan sitoplazma", "color": "#A78BFA", "description": "Sitokinezga tayyorlanayotgan hujayra qobig'i." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "DNK ning ikki baravar ko'payishi hujayra siklining qaysi davrida sodir bo'ladi?",
+        "options": ["Profazada", "Metafazada", "Interfazada", "Telofazada"],
+        "correctAnswer": 2,
+        "explanation": "Interfazaning S-davrida DNK replikatsiyasi ro'y beradi."
+      },
+      {
+        "question": "Xromosomalar hujayra ekvatoriga tekis tiziladigan mitoz bosqichi qaysi?",
+        "options": ["Profaza", "Metafaza", "Anafaza", "Telofaza"],
+        "correctAnswer": 1,
+        "explanation": "Metafazada xromosomalar markaziy tekislikda metafaza plastinkasini hosil qiladi."
+      },
+      {
+        "question": "Qiz xromatidalar qarama-qarshi qutblarga qaysi bosqichda ajraladi?",
+        "options": ["Profazada", "Metafazada", "Anafazada", "Interfazada"],
+        "correctAnswer": 2,
+        "explanation": "Anafazada sentromeralar ajralib, mustaqil xromosomalar qutblarga tortiladi."
+      },
+      {
+        "question": "Ona hujayrada 46 ta xromosoma bo'lsa, mitozdan keyin har bir qiz hujayrada nechta xromosoma bo'ladi?",
+        "options": ["23 ta", "46 ta", "92 ta", "12 ta"],
+        "correctAnswer": 1,
+        "explanation": "Mitoz xromosomalar sonini (2n) o'zgartirmasdan teng taqsimlaydi."
+      },
+      {
+        "question": "Sitoplazmaning ikkiga bo'linishi qanday ataladi?",
+        "options": ["Kariokinez", "Sitokinez", "Replikatsiya", "Krossingover"],
+        "correctAnswer": 1,
+        "explanation": "Telofaza oxirida sitokinez ro'y berib, ikkita alohida hujayra ajraladi."
+      }
+    ]
+  },
+  {
+    "id": "biology-9-4",
+    "subject": "biologiya",
+    "grade": 9,
+    "title": "Meyoz bo'linish va jinsiy hujayralar",
+    "introduction": "Meyoz — jinsiy hujayralar (gametalar: spermatozoid va tuxum hujayra) hosil bo'lishidagi reduksion bo'linish bo'lib, xromosomalar soni ikki marta kamayadi (2n → n).",
+    "objectives": [
+      "Meyoz I va Meyoz II bosqichlarini farqlash",
+      "Konyugatsiya va krossingover jarayonlarining genetik ahamiyatini bilish",
+      "Mitoz va meyoz o'rtasidagi farqlarni tushuntirish"
+    ],
+    "keyTerms": [
+      { "term": "Gaploid to'plam (n)", "definition": "Jinsiy hujayralarga xos bo'lgan toq xromosoma to'plami." },
+      { "term": "Krossingover", "definition": "Gomologik xromosomalar o'rtasida gen qismlarining almashinuvi." },
+      { "term": "Gametalar", "definition": "Gaploid jinsiy hujayralar (spermatozoid va tuxum hujayra)." }
+    ],
+    "wikipediaQuery": { "uz": "Meyoz", "en": "Meiosis" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Meyoz I — reduksion bo'linish",
+          "content": "Meyoz ketma-ket ikki bo'linishdan iborat. Profaza I da gomologik xromosomalar juftlashadi (konyugatsiya) va o'zaro gen qismlarini almashadi (krossingover). Anafaza I da esa butun gomologik xromosomalar qutblarga ajraladi.",
+          "keyPoints": [
+            "Krossingover naslda genetik xilma-xillikni ta'minlaydi",
+            "Meyoz I yakunida xromosoma soni ikki baravar kamayadi"
+          ]
+        },
+        {
+          "heading": "Meyoz II va 4 ta gameta hosil bo'lishi",
+          "content": "Meyoz II DNK replikatsiyasisiz darhol boshlanadi va mitoz kabi kechadi: ikkita xromatidali xromosomalar qutblarga ajraladi. Natijada bitta diploid (2n) hujayradan 4 ta genetik jihatdan turlicha gaploid (n) hujayra hosil bo'ladi.",
+          "keyPoints": [
+            "4 ta gaploid hujayra hosil bo'ladi",
+            "Urug'lanishda ikki gaploid gameta qo'shilib, diploid zigota (2n) tiklanadi"
+          ]
+        },
+        {
+          "heading": "Meyozning biologik ahamiyati",
+          "content": "Agar meyoz bo'lmaganida, har avlodda xromosomalar soni ikki baravar ortib ketardi. Meyoz tur xromosoma sonining avloddan-avlodga doimiy saqlanishini va kombinativ o'zgaruvchanlikni ta'minlaydi.",
+          "keyPoints": [
+            "Odam jinsiy hujayralarida 23 ta xromosoma (n) bo'ladi",
+            "Tur ichidagi irsiy xilma-xillikni boyitadi"
+          ]
+        }
+      ],
+      "summary": "Meyoz ikki bosqichli bo'linish va krossingover orqali 4 ta gaploid jinsiy hujayra yaratib, turning irsiy barqarorligi va xilma-xilligini ta'minlaydi."
+    },
+    "model3D": {
+      "type": "meiosis",
+      "title": "Meyoz va krossingover 3D modeli",
+      "description": "Gomologik xromosomalarning juftlashishi, gen almashinuvi (krossingover) va 4 ta gaploid hujayra hosil bo'lishi.",
+      "components": [
+        { "id": "homolog-a", "name": "Ona xromosomasi", "color": "#EC4899", "description": "Gomologik juftning birinchi vakili." },
+        { "id": "homolog-b", "name": "Ota xromosomasi", "color": "#3B82F6", "description": "Gomologik juftning ikkinchi vakili." },
+        { "id": "crossover", "name": "Krossingover nuqtasi", "color": "#FACC15", "description": "Xromosoma yelkalari kesishib gen almashadigan joy." },
+        { "id": "gametes", "name": "4 ta gaploid hujayra (n)", "color": "#10B981", "description": "Meyoz yakunida hosil bo'ladigan genetik xilma-xil gametalar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Bitta diploid hujayradan meyoz natijasida nechta hujayra hosil bo'ladi?",
+        "options": ["2 ta diploid", "4 ta gaploid", "2 ta gaploid", "4 ta diploid"],
+        "correctAnswer": 1,
+        "explanation": "Meyozning ikki bo'linishidan so'ng 4 ta gaploid (n) hujayra hosil bo'ladi."
+      },
+      {
+        "question": "Gomologik xromosomalar o'rtasida qismlar almashinuvi (krossingover) qaysi bosqichda ketadi?",
+        "options": ["Profaza I", "Metafaza II", "Anafaza I", "Telofaza II"],
+        "correctAnswer": 0,
+        "explanation": "Konyugatsiya va krossingover Meyoz I ning profazasida yuz beradi."
+      },
+      {
+        "question": "Odamning tuxum hujayrasida nechta xromosoma mavjud?",
+        "options": ["46 ta", "23 ta", "92 ta", "44 ta"],
+        "correctAnswer": 1,
+        "explanation": "Somatik hujayrada 46 ta (2n), gametada esa 23 ta (n) xromosoma bo'ladi."
+      },
+      {
+        "question": "Meyoz I va Meyoz II o'rtasida qaysi jarayon sodir bo'lmaydi?",
+        "options": ["Sitoplazma bo'linishi", "DNK replikatsiyasi", "Yadro qobig'i erishi", "Xromosoma harakati"],
+        "correctAnswer": 1,
+        "explanation": "Meyoz I va II oralig'ida DNK ikki hissa ko'paymaydi, shuning uchun to'plam n gacha kamayadi."
+      },
+      {
+        "question": "Meyozning asosiy evolyutsion ahamiyati nimada?",
+        "options": ["Hujayralarni kattalashtirish", "Xromosoma sonini doimiy saqlash va genetik xilma-xillik", "Organlarni tiklash", "Qon ishlab chiqarish"],
+        "correctAnswer": 1,
+        "explanation": "Krossingover va xromosomalarning tasodifiy tarqalishi avlodlarda yangi belgilar kombinatsiyasini beradi."
+      }
+    ]
+  },
+  {
+    "id": "biology-9-5",
+    "subject": "biologiya",
+    "grade": 9,
+    "title": "Hujayra metabolizmi va ATF sintezi",
+    "introduction": "Hujayrada kechadigan barcha kimyoviy reaksiyalar majmui metabolizm (moddalar va energiya almashinuvi) deyiladi. ATF molekulasi esa hujayraning universal energetik «valyutasi»dir.",
+    "objectives": [
+      "Anabolizm (plastik) va katabolizm (energetik almashinuv) ni farqlash",
+      "Energetik almashinuvning 3 bosqichini (tayyorgarlik, glikoliz, kislorodli bosqich) bilish",
+      "ATF molekulasining tuzilishi va ahamiyatini tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Anabolizm", "definition": "Energiya sarflab murakkab moddalar sintezlanishi (oqsil sintezi, fotosintez)." },
+      { "term": "Katabolizm", "definition": "Moddalar parchalanib, energiya (ATF) ajralib chiqishi." },
+      { "term": "ATF", "definition": "Adenozintrifosfat — energiyaga boy makroergik bog'larga ega molekula." }
+    ],
+    "wikipediaQuery": { "uz": "Metabolizm", "en": "Cellular respiration" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Anabolizm va katabolizm birligi",
+          "content": "Tirik hujayrada ikki qarama-qarshi, lekin uzviy bog'liq jarayon bor: anabolizm (assimilatsiya — oddiy moddalardan murakkab modda qurish) va katabolizm (dissimilatsiya — murakkab moddalarni parchalab ATF olish).",
+          "keyPoints": [
+            "Anabolizm jarayonida ATF energiyasi sarflanadi",
+            "Katabolizmda ajralgan energiyaning bir qismi issiqlikka, bir qismi ATF ga aylanadi"
+          ]
+        },
+        {
+          "heading": "Energetik almashinuvning uch bosqichi",
+          "content": "1-bosqich (tayyorgarlik): oqsillar, yog'lar, uglevodlar lizosoma yoki hazm kanalida monomerlarga parchalanadi (ATF hosil bo'lmaydi). 2-bosqich (glikoliz — kislorodsiz): sitoplazmada 1 mol glyukozadan 2 mol sut kislota va 2 mol ATF hosil bo'ladi.",
+          "keyPoints": [
+            "Glikoliz sitoplazmada kislorodsiz ketadi",
+            "Glikolizda 2 ta ATF sintezi yuz beradi"
+          ]
+        },
+        {
+          "heading": "Kislorodli bosqich (Mitoxondriya)",
+          "content": "3-bosqich mitoxondriya kristalarida kislorod ishtirokida boradi. Sut kislota CO₂ va H₂O gacha to'liq oksidlanib, qo'shimcha 36 mol ATF hosil bo'ladi. Jami 1 mol glyukozadan 38 mol ATF olinadi!",
+          "keyPoints": [
+            "Kislorodli bosqich eng samarali energiya manbaidir (36 ATF)",
+            "Jami 1 glyukoza = 38 ATF + CO₂ + H₂O"
+          ]
+        }
+      ],
+      "summary": "Hujayra metabolizmi anabolizm va katabolizm uyg'unligidan iborat bo'lib, mitoxondriyadagi kislorodli nafas olish asosiy ATF manbaidir."
+    },
+    "model3D": {
+      "type": "cellular-metabolism",
+      "title": "Hujayra energetikasi va ATF sintezi 3D modeli",
+      "description": "Glyukozaning glikoliz va mitoxondriyadagi Krebs sikli orqali ATF molekulalariga aylanish sxemasi.",
+      "components": [
+        { "id": "glucose", "name": "Glyukoza (C₆H₁₂O₆)", "color": "#38BDF8", "description": "Energiya almashinuviga kiruvchi asosiy yoqilg'i molekulasi." },
+        { "id": "glycolysis", "name": "Sitoplazma (Glikoliz)", "color": "#A78BFA", "description": "Kislorodsiz bosqich — 2 ta ATF hosil bo'ladi." },
+        { "id": "mitochondria", "name": "Mitoxondriya (Krebs sikli)", "color": "#F97316", "description": "Kislorod ishtirokida 36 ta ATF ishlab chiqariladigan markaz." },
+        { "id": "atp", "name": "ATF molekulalari", "color": "#FACC15", "description": "Makroergik fosfat bog'larida energiya saqlovchi molekulalar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "1 mol glyukoza to'liq kislorodli parchalanganda jami nechta ATF hosil bo'ladi?",
+        "options": ["2 ta", "18 ta", "38 ta", "100 ta"],
+        "correctAnswer": 2,
+        "explanation": "Glikolizda 2 ta va kislorodli bosqichda 36 ta, jami 38 ta ATF sintezlanadi."
+      },
+      {
+        "question": "Energetik almashinuvning kislorodsiz (glikoliz) bosqichi qayerda kechadi?",
+        "options": ["Yadroda", "Sitoplazmada", "Golji apparatida", "Xloroplastda"],
+        "correctAnswer": 1,
+        "explanation": "Glikoliz fermentlari hujayra sitoplazmasida joylashgan."
+      },
+      {
+        "question": "Hujayraning asosiy energetik molekulasi qaysi?",
+        "options": ["DNK", "ATF", "Kraxmal", "Xolesterin"],
+        "correctAnswer": 1,
+        "explanation": "ATF (adenozintrifosfat) makroergik bog'larida energiya tashiydi."
+      },
+      {
+        "question": "Oddiy moddalardan murakkab moddalar sintezlanishi qanday nomlanadi?",
+        "options": ["Katabolizm", "Anabolizm", "Glikoliz", "Denaturatsiya"],
+        "correctAnswer": 1,
+        "explanation": "Anabolizm (plastik almashinuv) energiya sarflab yangi moddalar qurish jarayonidir."
+      },
+      {
+        "question": "Kislorodli bosqichning oxirgi mahsulotlari qaysilar?",
+        "options": ["Sut kislota va spirt", "CO₂ va H₂O", "Ammiak va metan", "Glyukoza va kislorod"],
+        "correctAnswer": 1,
+        "explanation": "To'liq oksidlanish natijasida karbonat angidrid va suv hosil bo'ladi."
+      }
+    ]
+  },
+  {
+    "id": "biology-10-1",
+    "subject": "biologiya",
+    "grade": 10,
+    "title": "DNK qo'sh spirali va replikatsiya",
+    "introduction": "DNK (dezoksiribonuklein kislota) — barcha tirik organizmlarning irsiy dasturi. Uning qo'sh spiral tuzilishi 1953-yilda Uotson va Krik tomonidan kashf etilgan.",
+    "objectives": [
+      "DNK qo'sh spiralining komplementarlik tamoyilini (A–T, G–C) bilish",
+      "DNK replikatsiyasi qanday yarim konservativ usulda borishini tushuntirish",
+      "Genetik kodning xususiyatlarini izohlash"
+    ],
+    "keyTerms": [
+      { "term": "Komplementarlik", "definition": "Adeninning Timin bilan (2 bog'), Guaninning Sitozin bilan (3 bog') juftlashishi." },
+      { "term": "Replikatsiya", "definition": "DNK molekulasining o'zidan aniq nusxa ko'chirish jarayoni." },
+      { "term": "DNK-polimeraza", "definition": "Yangi DNK zanjirini yig'uvchi asosiy ferment." }
+    ],
+    "wikipediaQuery": { "uz": "Dezoksiribonuklein kislota", "en": "DNA" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Qo'sh spiral tuzilishi",
+          "content": "DNK ikkita antiparallel polinukleotid zanjirdan iborat qo'sh spiraldir. Spiralning tashqi tayanchini shakar-fosfat o'qi tashkil etsa, ichkarida vodorod bog'lari orqali juftlashgan azotli asoslar (A=T, G≡C) turadi.",
+          "keyPoints": [
+            "Har doim purin (A, G) pirimidin (T, C) bilan juftlashadi",
+            "G–C jufti 3 ta vodorod bog'i tufayli mustahkamroqdir"
+          ]
+        },
+        {
+          "heading": "Replikatsiya mexanizmi",
+          "content": "Helikaza fermenti DNK zanjirlarini vodorod bog'laridan ajratadi (replikatsiya ayrisi). So'ng DNK-polimeraza har bir eski zanjirga komplementar yangi zanjirni quradi. Har bir hosil bo'lgan DNK da bitta eski va bitta yangi zanjir bo'ladi (yarim konservativ usul).",
+          "keyPoints": [
+            "Replikatsiya juda yuqori aniqlikda kechadi",
+            "DNK-polimeraza xatolarni tekshirib tuzatish qobiliyatiga ega"
+          ]
+        },
+        {
+          "heading": "Gen va genetik kod",
+          "content": "DNK ning bitta oqsil yoki RNK tuzilishini belgilovchi qismi gen deyiladi. Har bir aminokislota uchta nukleotid (triplet yoki kodon) bilan kodlanadi.",
+          "keyPoints": [
+            "Genetik kod barcha tirik organizmlar uchun universaldir",
+            "Bitta aminokislotani bir nechta triplet kodlashi mumkin"
+          ]
+        }
+      ],
+      "summary": "DNK komplementar qo'sh spiral shaklida irsiy axborotni saqlaydi va yarim konservativ replikatsiya orqali avlodlarga bexato uzatadi."
+    },
+    "model3D": {
+      "type": "dna-helix",
+      "title": "DNK qo'sh spirali 3D modeli",
+      "description": "Shakar-fosfat o'qlari va A–T, G–C komplementar juftliklaridan tashkil topgan aylanuvchi DNK qo'sh spirali.",
+      "components": [
+        { "id": "backbone", "name": "Shakar-fosfat o'qi", "color": "#2563EB", "description": "Dezoksiriboza va fosfat qoldiqlaridan tuzilgan spiral tayanch." },
+        { "id": "at-pair", "name": "Adenin — Timin (A=T)", "color": "#22C55E", "description": "2 ta vodorod bog'i bilan bog'langan azotli asoslar jufti." },
+        { "id": "gc-pair", "name": "Guanin — Sitozin (G≡C)", "color": "#F97316", "description": "3 ta vodorod bog'i bilan bog'langan mustahkam juftlik." },
+        { "id": "h-bonds", "name": "Vodorod bog'lari", "color": "#E2E8F0", "description": "Ikkala zanjirni markazda tutib turuvchi kuchsiz bog'lar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "DNK zanjirida Adenin (A) ga komplementar asos qaysi?",
+        "options": ["Guanin (G)", "Sitozin (C)", "Timin (T)", "Uratsil (U)"],
+        "correctAnswer": 2,
+        "explanation": "DNK da Adenin har doim Timin bilan ikkita vodorod bog'i orqali juftlashadi."
+      },
+      {
+        "question": "Guanin (G) va Sitozin (C) o'rtasida nechta vodorod bog'i hosil bo'ladi?",
+        "options": ["1 ta", "2 ta", "3 ta", "4 ta"],
+        "correctAnswer": 2,
+        "explanation": "G va C juftligi uchta vodorod bog'i bilan bog'lanadi."
+      },
+      {
+        "question": "DNK ikki hissalanishida eski va yangi zanjirlar qanday taqsimlanadi?",
+        "options": ["Faqat yangi zanjirlardan hosil bo'ladi", "Har bir yangi DNK da 1 ta eski va 1 ta yangi zanjir bo'ladi", "Tasodifiy bo'linadi", "Faqat eski zanjir saqlanadi"],
+        "correctAnswer": 1,
+        "explanation": "Bu yarim konservativ replikatsiya prinsipi deb ataladi."
+      },
+      {
+        "question": "DNK zanjirlarini bir-biridan ajratuvchi (yoyuvchi) ferment qaysi?",
+        "options": ["Amilaza", "Helikaza", "Lipaza", "Pepsin"],
+        "correctAnswer": 1,
+        "explanation": "Helikaza vodorod bog'larini uzib, replikatsiya ayrisini hosil qiladi."
+      },
+      {
+        "question": "Bitta aminokislota nechta nukleotid (kodon) bilan kodlanadi?",
+        "options": ["1 ta", "2 ta", "3 ta", "4 ta"],
+        "correctAnswer": 2,
+        "explanation": "Genetik kod tripletli bo'lib, 3 ta nukleotid bitta aminokislotani belgilaydi."
+      }
+    ]
+  },
+  {
+    "id": "biology-10-2",
+    "subject": "biologiya",
+    "grade": 10,
+    "title": "Mendel qonunlari va genetik chatishtirish",
+    "introduction": "Gregor Mendel no'xat o'simligi ustida o'tkazgan tajribalari orqali belgilarning avloddan-avlodga o'tish qonuniyatlarini ochib, genetika faniga asos solgan.",
+    "objectives": [
+      "Dominant va retsessiv, gomozigota va geterozigota tushunchalarini bilish",
+      "Mendelning 1-, 2- va 3-qonunlarini tushuntirish",
+      "Pennet katagi yordamida genotip va fenotip nisbatini hisoblash"
+    ],
+    "keyTerms": [
+      { "term": "Dominant belgi", "definition": "Geterozigota holatda ustunlik qilib namoyon bo'luvchi belgi (A)." },
+      { "term": "Retsessiv belgi", "definition": "Faqat gomozigota (aa) holatdagina yuzaga chiquvchi belgi." },
+      { "term": "Fenotip", "definition": "Organizmning tashqi ko'rinadigan barcha belgilari yig'indisi." }
+    ],
+    "wikipediaQuery": { "uz": "Mendel qonunlari", "en": "Mendelian inheritance" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Bir xillilik (1-qonun)",
+          "content": "Bir juft qarama-qarshi belgi bilan farq qiluvchi toza liniyalar (AA — sariq va aa — yashil no'xat) chatishtirilganda, birinchi avlod (F₁) ning barchasi bir xil (Aa — sariq) bo'ladi.",
+          "keyPoints": [
+            "Dominant belgi F₁ da yashil belgini bosib turadi",
+            "Barcha F₁ individlari geterozigota (Aa) bo'ladi"
+          ]
+        },
+        {
+          "heading": "Ajralish qonuni (2-qonun)",
+          "content": "F₁ duragaylari (Aa × Aa) o'zaro chatishtirilganda, ikkinchi avlod (F₂) da belgilar ajralishi yuz beradi: fenotip bo'yicha 3:1 (3 sariq : 1 yashil), genotip bo'yicha esa 1 AA : 2 Aa : 1 aa nisbat olinadi.",
+          "keyPoints": [
+            "Gametalar sofligi gipotezasi asosida tushuntiriladi",
+            "Retsessiv belgi F₂ da 25% ehtimol bilan qaytadan chiqadi"
+          ]
+        },
+        {
+          "heading": "Mustaqil taqsimlanish (3-qonun)",
+          "content": "Ikki juft belgi (digibrid chatishtirish: rang va shakl) bo'yicha F₁ (AaBb × AaBb) chatishtirilganda, F₂ da belgilar bir-biridan mustaqil taqsimlanib, 9:3:3:1 fenotipik nisbatni hosil qiladi.",
+          "keyPoints": [
+            "Bu qonun genlar turli xromosomalarda joylashganda amal qiladi",
+            "Yangi belgi kombinatsiyalari paydo bo'ladi"
+          ]
+        }
+      ],
+      "summary": "Mendel qonunlari belgilarning dominantlik, ajralish (3:1) va mustaqil irsiylanish (9:3:3:1) qonuniyatlarini matematik aniqlikda izohlaydi."
+    },
+    "model3D": {
+      "type": "mendelian-genetics",
+      "title": "Mendel chatishtirish va Pennet matritsasi 3D modeli",
+      "description": "Dominant (AA, Aa) va retsessiv (aa) allellarning F₁ va F₂ avlodlardagi 3:1 taqsimlanishini ko'rsatuvchi 3D vizualizatsiya.",
+      "components": [
+        { "id": "parent-dom", "name": "Dominant liniya (AA)", "color": "#FACC15", "description": "Sariq no'xat — dominant allellar gomozigotasi." },
+        { "id": "parent-rec", "name": "Retsessiv liniya (aa)", "color": "#22C55E", "description": "Yashil no'xat — retsessiv allellar gomozigotasi." },
+        { "id": "f1-hybrid", "name": "F₁ duragaylar (Aa)", "color": "#F59E0B", "description": "Birinchi avloddagi bir xil sariq geterozigotalar." },
+        { "id": "f2-grid", "name": "F₂ taqsimlanishi (3:1)", "color": "#8B5CF6", "description": "1 AA : 2 Aa : 1 aa genotipik nisbat." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "AA va aa genotipli organizmlar chatishtirilganda F₁ avlod genotipi qanday bo'ladi?",
+        "options": ["100% AA", "100% Aa", "50% AA, 50% aa", "100% aa"],
+        "correctAnswer": 1,
+        "explanation": "Har bir ota-onadan bittadan A va a gameta kelib, 100% Aa geterozigota hosil qiladi."
+      },
+      {
+        "question": "Monoduragay chatishtirishda (Aa × Aa) F₂ avloddagi fenotipik nisbat qanday?",
+        "options": ["1 : 1", "3 : 1", "9 : 3 : 3 : 1", "2 : 1"],
+        "correctAnswer": 1,
+        "explanation": "Mendelning 2-qonuniga ko'ra 3 qism dominant va 1 qism retsessiv belgi chiqadi."
+      },
+      {
+        "question": "Digibrid chatishtirishda (AaBb × AaBb) fenotipik ajralish nisbati qanday bo'ladi?",
+        "options": ["3 : 1", "1 : 2 : 1", "9 : 3 : 3 : 1", "4 : 4"],
+        "correctAnswer": 2,
+        "explanation": "Ikkita mustaqil belgi bo'yicha F₂ da 9:3:3:1 nisbat kuzatiladi."
+      },
+      {
+        "question": "Organizmning barcha genlari yig'indisi nima deb ataladi?",
+        "options": ["Fenotip", "Genotip", "Kariotip", "Mutatsiya"],
+        "correctAnswer": 1,
+        "explanation": "Genotip organizmning genetik konstitutsiyasini anglatadi."
+      },
+      {
+        "question": "Faqat bir xil allellardan iborat organizm (masalan, AA yoki aa) qanday ataladi?",
+        "options": ["Geterozigota", "Gomozigota", "Duragay", "Mutant"],
+        "correctAnswer": 1,
+        "explanation": "Bir xil allelli organizm gomozigota, har xil allelli (Aa) esa geterozigota deyiladi."
+      }
+    ]
+  },
+  {
+    "id": "biology-10-3",
+    "subject": "biologiya",
+    "grade": 10,
+    "title": "Xromosomalar tuzilishi va kariotip",
+    "introduction": "Xromosoma — hujayra bo'linishi davrida zich o'ralgan DNK va giston oqsillaridan iborat irsiyat tashuvchisidir. Har bir biologik tur o'ziga xos xromosomalar to'plamiga (kariotipga) ega.",
+    "objectives": [
+      "Xromosomaning tuzilish qismlarini (xromatida, sentromera, telomera) bilish",
+      "Autosomalar va jinsiy xromosomalarni farqlash",
+      "Odam kariotipini (46, XX va 46, XY) tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Sentromera", "definition": "Ikkita qiz xromatidani birlashtiruvchi birlamchi tortma." },
+      { "term": "Telomera", "definition": "Xromosoma uchlaridagi himoya qalpoqchalari." },
+      { "term": "Kariotip", "definition": "Turning xromosomalar soni, shakli va o'lchami bo'yicha to'liq pasporti." }
+    ],
+    "wikipediaQuery": { "uz": "Xromosoma", "en": "Chromosome" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Xromosoma anatomiyasi",
+          "content": "Metafaza xromosomasi ikkita qiz xromatidadan iborat bo'lib, ular sentromera sohasida birikadi. DNK giston oqsillari atrofiga o'ralib, nukleosomalarni va zich xromatin ipini hosil qiladi. Xromosoma uchlari — telomeralar DNK ni yemirilishdan saqlaydi.",
+          "keyPoints": [
+            "Sentromera joylashuviga ko'ra teng va har xil yelkali xromosomalar farqlanadi",
+            "Telomeralar har bo'linishda biroz qisqaradi"
+          ]
+        },
+        {
+          "heading": "Odam kariotipi",
+          "content": "Odamning somatik hujayralarida 46 ta (23 juft) xromosoma bo'ladi. Shundan 22 jufti erkak va ayollarda bir xil — autosomalar, 1 jufti esa jinsni belgilovchi jinsiy xromosomalardir (ayollarda XX, erkaklarda XY).",
+          "keyPoints": [
+            "Bolaning jinsi otadan keladigan X yoki Y spermatozoidga bog'liq",
+            "Kariotip tahlili irsiy xromosoma kasalliklarini aniqlaydi"
+          ]
+        },
+        {
+          "heading": "Xromosoma anomaliyalari",
+          "content": "Meyozda xromosomalar noto'g'ri tarqalsa, xromosoma soni o'zgarishi mumkin (masalan, 21-juftda uchta xromosoma — Daun sindromi, jami 47 ta xromosoma).",
+          "keyPoints": [
+            "Kariotipning doimiyligi turning muhim belgisidir",
+            "Prenatal diagnostika xromosoma sonini tekshirish imkonini beradi"
+          ]
+        }
+      ],
+      "summary": "Xromosomalar DNK ning zichlashgan shakli bo'lib, odam kariotipi 22 juft autosoma va 1 juft jinsiy xromosomadan tashkil topgan."
+    },
+    "model3D": {
+      "type": "chromosomes",
+      "title": "Xromosoma va nukleosoma tuzilishi 3D modeli",
+      "description": "Metafaza X-xromosomasi, sentromera, telomeralar va giston oqsillariga o'ralgan xromatin iplari.",
+      "components": [
+        { "id": "chromatids", "name": "Qiz xromatidalar", "color": "#8B5CF6", "description": "Bir xil DNK nusxalaridan iborat ikki yelka." },
+        { "id": "centromere", "name": "Sentromera", "color": "#FACC15", "description": "Urchuq iplari birikadigan markaziy tortma." },
+        { "id": "telomeres", "name": "Telomeralar", "color": "#06B6D4", "description": "Xromosoma uchlaridagi himoya qismlari." },
+        { "id": "histones", "name": "Giston va DNK o'rami", "color": "#EC4899", "description": "DNK ni zichlashtiruvchi nukleosoma majmuasi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Xromosomaning ikki xromatidasini bog'lab turuvchi qism qanday ataladi?",
+        "options": ["Telomera", "Sentromera", "Nukleosoma", "Ribosoma"],
+        "correctAnswer": 1,
+        "explanation": "Sentromera birlamchi tortma bo'lib, urchuq iplari aynan shu yerga birikadi."
+      },
+      {
+        "question": "Odam kariotipida nechta autosoma jufti mavjud?",
+        "options": ["23 juft", "22 juft", "1 juft", "46 juft"],
+        "correctAnswer": 1,
+        "explanation": "46 ta xromosomadan 44 tasi (22 jufti) autosoma, 2 tasi (1 jufti) jinsiy xromosomadir."
+      },
+      {
+        "question": "DNK ni zich o'rashda qaysi oqsillar ishtirok etadi?",
+        "options": ["Albuminlar", "Gistonlar", "Gemoglobin", "Aktin"],
+        "correctAnswer": 1,
+        "explanation": "Musbat zaryadli giston oqsillari manfiy zaryadli DNK ni o'rab nukleosoma hosil qiladi."
+      },
+      {
+        "question": "Erkak kishining jinsiy xromosomalari qanday belgilanadi?",
+        "options": ["XX", "XY", "YY", "XO"],
+        "correctAnswer": 1,
+        "explanation": "Ayollarda XX, erkaklarda esa XY jinsiy xromosomalari bo'ladi."
+      },
+      {
+        "question": "Xromosoma uchlarini himoya qiluvchi qismlar nima deyiladi?",
+        "options": ["Sentromeralar", "Telomeralar", "Kodonlar", "Intronlar"],
+        "correctAnswer": 1,
+        "explanation": "Telomeralar xromosomalarning uchidan yemirilib ketishi va o'zaro yopishishining oldini oladi."
+      }
+    ]
+  },
+  {
+    "id": "biology-10-4",
+    "subject": "biologiya",
+    "grade": 10,
+    "title": "Genetik irsiyat va mutatsiyalar",
+    "introduction": "Organizmlar o'z belgilarini avlodlarga uzatishi irsiyat, yangi belgilar hosil qilish xususiyati esa o'zgaruvchanlik deyiladi. Mutatsiyalar DNK dagi tasodifiy va irsiy o'zgarishlardir.",
+    "objectives": [
+      "Modifikatsion va irsiy (kombinativ, mutatsion) o'zgaruvchanlikni ajratish",
+      "Gen, xromosoma va genom mutatsiyalarini tushunish",
+      "Mutagen omillar va genetik xavfsizlikni bilish"
+    ],
+    "keyTerms": [
+      { "term": "Mutatsiya", "definition": "Genetik materialdagi irsiylanuvchi to'satdan o'zgarish." },
+      { "term": "Mutagenlar", "definition": "Mutatsiya chaqiruvchi omillar (radiatsiya, ultrabinafsha nur, kimyoviy moddalar)." },
+      { "term": "Poliploidiya", "definition": "Xromosomalar to'plamining karrali (3n, 4n) ortishi." }
+    ],
+    "wikipediaQuery": { "uz": "Mutatsiya", "en": "Mutation" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "O'zgaruvchanlik turlari",
+          "content": "Tashqi muhit (quyosh nuri, oziqlanish) ta'sirida yuzaga kelib, genotipni o'zgartirmaydigan va naslga o'tmaydigan o'zgarishlar modifikatsion o'zgaruvchanlik deyiladi. Kombinativ o'zgaruvchanlik esa krossingover va urug'lanish natijasidir.",
+          "keyPoints": [
+            "Reaksiya normasi — belgining muhit ta'sirida o'zgarish chegarasi",
+            "Mutatsion o'zgaruvchanlik irsiylanadi va yangi allellar beradi"
+          ]
+        },
+        {
+          "heading": "Mutatsiyalar tasnifi",
+          "content": "Gen (nuqtaviy) mutatsiyalar bitta gen ichida nukleotidlar almashinuvi yoki tushib qolishidir. Xromosoma mutatsiyalari xromosoma qismlarining uzilishi, o'rin almashishidir. Genom mutatsiyalarida esa xromosomalar soni o'zgaradi (poliploidiya, aneuploidiya).",
+          "keyPoints": [
+            "Poliploid o'simliklar yirik hosil va chidamlilikka ega bo'ladi",
+            "Ko'pchilik zararli mutatsiyalar retsessiv holatda yashirin yuradi"
+          ]
+        },
+        {
+          "heading": "Mutagenlardan himoyalanish",
+          "content": "Rentgen nurlari, og'ir metall tuzlari, ba'zi viruslar va pestitsidlar mutatsiya chastotasini oshiradi. Sog'lom turmush tarzi va ekologik muhofaza irsiy salomatlikni asraydi.",
+          "keyPoints": [
+            "Hujayralarda DNK ni tuzatuvchi (reparatsiya) fermentlar tizimi bor",
+            "Qarindoshlar o'rtasidagi nikohda retsessiv kasalliklar ehtimoli ortadi"
+          ]
+        }
+      ],
+      "summary": "Irsiy o'zgaruvchanlik (kombinativ va mutatsion) genotipni o'zgartirib, seleksiya va evolyutsiya uchun boshlang'ich material beradi."
+    },
+    "model3D": {
+      "type": "genetic-inheritance",
+      "title": "Irsiyat va mutatsiya turlari 3D modeli",
+      "description": "Oddiy gen zanjiri, nuqtaviy mutatsiya, xromosoma uzilishi va irsiy uzatish daraxti.",
+      "components": [
+        { "id": "normal-gene", "name": "Asl DNK ketma-ketligi", "color": "#22C55E", "description": "Me'yoriy oqsil sintezini ta'minlovchi nukleotidlar qatori." },
+        { "id": "point-mut", "name": "Nuqtaviy mutatsiya", "color": "#EF4444", "description": "Bitta nukleotid juftining o'zgarishi natijasida yuzaga kelgan mutatsiya." },
+        { "id": "polyploid", "name": "Genom (Poliploidiya)", "color": "#8B5CF6", "description": "Xromosomalar sonining karrali ortishi." },
+        { "id": "pedigree", "name": "Irsiy uzatish shajarasi", "color": "#06B6D4", "description": "Avlodlar bo'ylab dominant va retsessiv belgilarning o'tishi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Tashqi muhit ta'sirida paydo bo'lib, naslga o'tmaydigan o'zgaruvchanlik qaysi?",
+        "options": ["Mutatsion", "Modifikatsion", "Kombinativ", "Genom"],
+        "correctAnswer": 1,
+        "explanation": "Modifikatsion o'zgaruvchanlik faqat fenotipga ta'sir qiladi va genotipni o'zgartirmaydi."
+      },
+      {
+        "question": "Xromosomalar to'plamining karrali (3n, 4n) ortishi qaysi mutatsiya turiga kiradi?",
+        "options": ["Gen mutatsiyasi", "Xromosoma mutatsiyasi", "Genom mutatsiyasi (poliploidiya)", "Sitoplazmatik mutatsiya"],
+        "correctAnswer": 2,
+        "explanation": "Xromosoma sonining o'zgarishi genom mutatsiyasi hisoblanadi."
+      },
+      {
+        "question": "Mutatsiyalarni keltirib chiqaruvchi fizik yoki kimyoviy omillar nima deyiladi?",
+        "options": ["Fermentlar", "Mutagenlar", "Vitaminlar", "Gormonlar"],
+        "correctAnswer": 1,
+        "explanation": "Radiatsiya, ultrabinafsha nurlar va zaharli kimyoviy moddalar mutagenlardir."
+      },
+      {
+        "question": "Bitta nukleotidning boshqasiga almashinishi qanday mutatsiya?",
+        "options": ["Gen (nuqtaviy) mutatsiyasi", "Poliploidiya", "Aneuploidiya", "Translokatsiya"],
+        "correctAnswer": 0,
+        "explanation": "Bitta gen darajasidagi kichik o'zgarish gen mutatsiyasi deb ataladi."
+      },
+      {
+        "question": "Qaysi o'zgaruvchanlik krossingover va gametalar qo'shilishi natijasida yuzaga keladi?",
+        "options": ["Modifikatsion", "Kombinativ", "Ontogenetik", "Somatik"],
+        "correctAnswer": 1,
+        "explanation": "Kombinativ o'zgaruvchanlik mavjud genlarning yangi kombinatsiyalaridan kelib chiqadi."
+      }
+    ]
+  },
+  {
+    "id": "biology-11-1",
+    "subject": "biologiya",
+    "grade": 11,
+    "title": "Organik olam evolyutsiyasi",
+    "introduction": "Evolyutsiya — tirik tabiatning uzoq tarixiy davrlar mobaynida soddadan murakkabga, sharoitga moslashib o'zgarib borish jarayonidir.",
+    "objectives": [
+      "Charlz Darvin nazariyasining harakatlantiruvchi kuchlarini bilish",
+      "Tabiiy tanlanish turlarini (barqarorlashtiruvchi, harakatlantiruvchi, dizruptiv) farqlash",
+      "Evolyutsiya dalillarini (gomologik, analogik, rudiment organlar) tushuntirish"
+    ],
+    "keyTerms": [
+      { "term": "Tabiiy tanlanish", "definition": "Muhitga yaxshi moslashgan individlarning yashab qolib, nasl qoldirishi." },
+      { "term": "Gomologik organlar", "definition": "Kelib chiqishi bir xil, lekin vazifasi turlicha bo'lgan organlar (odam qo'li va qush qanoti)." },
+      { "term": "Divergensiya", "definition": "Bir umumiy ajdoddan belgilarning tarqalib yangi turlar hosil bo'lishi." }
+    ],
+    "wikipediaQuery": { "uz": "Evolyutsiya", "en": "Evolution" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Evolyutsiyaning harakatlantiruvchi kuchlari",
+          "content": "Darvin ta'limotiga ko'ra, har bir tur ko'p nasl qoldirishga intiladi, ammo resurslar cheklanganligi sababli yashash uchun kurash kechadi. Irsiy o'zgaruvchanlik tufayli foydali belgilarga ega individlar tabiiy tanlanish orqali saqlanib qoladi.",
+          "keyPoints": [
+            "Yashash uchun kurash turlararo, tur ichida va abiotik muhitga qarshi bo'ladi",
+            "Tabiiy tanlanish evolyutsiyaning bosh yo'naltiruvchi kuchidir"
+          ]
+        },
+        {
+          "heading": "Tabiiy tanlanish shakllari",
+          "content": "Sharoit o'zgarmaganda o'rtacha belgini saqlovchi barqarorlashtiruvchi tanlanish ishlaydi. Muhit o'zgarganda harakatlantiruvchi tanlanish belgini bir tomonga siljitadi. Dizruptiv tanlanish esa ikki chekka belgini saqlab, o'rtachasini yo'qotadi.",
+          "keyPoints": [
+            "Sanoat melanizmi — harakatlantiruvchi tanlanishga misol",
+            "Tiriklik qazilmalari (latimeriya, ginkgo) barqarorlashtiruvchi tanlanish natijasidir"
+          ]
+        },
+        {
+          "heading": "Evolyutsiya dalillari",
+          "content": "Embriologik, paleontologik va qiyosiy-anatomik dalillar barcha organizmlarning umumiy kelib chiqishini tasdiqlaydi. Masalan, kit suzgichi, ko'rshapalak qanoti va ot oyog'i gomologik tuzilishga ega.",
+          "keyPoints": [
+            "Rudimentlar ajdodlardan qolgan, ahamiyatini yo'qotgan a'zolardir",
+            "Molekulyar biologiya DNK o'xshashligiga qarab qarindoshlikni aniq o'lchaydi"
+          ]
+        }
+      ],
+      "summary": "Irsiy o'zgaruvchanlik, yashash uchun kurash va tabiiy tanlanish natijasida turlar muhitga moslashib, organik olam xilma-xilligini yaratadi."
+    },
+    "model3D": {
+      "type": "evolution",
+      "title": "Evolyutsiya daraxti va divergensiya 3D modeli",
+      "description": "Umumiy ajdoddan shoxlanib chiquvchi filogenetik daraxt va moslashuv bosqichlari.",
+      "components": [
+        { "id": "ancestor", "name": "Umumiy ajdod o'zagi", "color": "#92400E", "description": "Evolyutsion tarmoqlar boshlanadigan boshlang'ich shakl." },
+        { "id": "branches", "name": "Divergensiya shoxlari", "color": "#22C55E", "description": "Turli muhitlarga moslashib ajralgan tarmoqlar." },
+        { "id": "selection", "name": "Tabiiy tanlanish bosqichlari", "color": "#F59E0B", "description": "Foydali mutatsiyalar mustahkamlanadigan tugunlar." },
+        { "id": "modern", "name": "Zamonaviy turlar", "color": "#3B82F6", "description": "Hozirgi davrgacha yetib kelgan moslashgan turlar." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Evolyutsiyaning asosiy yo'naltiruvchi (harakatlantiruvchi) kuchi nima?",
+        "options": ["Sun'iy tanlanish", "Tabiiy tanlanish", "Iqlim o'zgarishi", "Mashq qilish"],
+        "correctAnswer": 1,
+        "explanation": "Tabiiy tanlanish foydali irsiy o'zgarishlarga ega individlarni saqlab qoladi."
+      },
+      {
+        "question": "Kelib chiqishi bir xil, lekin bajaradigan vazifasi turlicha bo'lgan organlar qanday ataladi?",
+        "options": ["Analogik", "Gomologik", "Rudiment", "Atavizm"],
+        "correctAnswer": 1,
+        "explanation": "Odam qo'li, mushuk panjasi va qush qanoti umumiy skelet rejasiga ega gomologik organlardir."
+      },
+      {
+        "question": "Yashash uchun kurashning qaysi shakli eng keskin kechadi?",
+        "options": ["Turlararo kurash", "Tur ichidagi kurash", "Noqulay iqlimga qarshi", "Yirtqich va o'lja"],
+        "correctAnswer": 1,
+        "explanation": "Bir tur individlarining ozuqa, hudud va juft uchun ehtiyojlari bir xil bo'lgani uchun tur ichidagi kurash eng keskin bo'ladi."
+      },
+      {
+        "question": "O'zgarmas muhitda o'rtacha belgini saqlab qoluvchi tanlanish turi qaysi?",
+        "options": ["Harakatlantiruvchi", "Barqarorlashtiruvchi", "Dizruptiv", "Jinsiy"],
+        "correctAnswer": 1,
+        "explanation": "Barqarorlashtiruvchi tanlanish chetga og'gan shakllarni yo'qotib, me'yorni saqlaydi."
+      },
+      {
+        "question": "Umumiy ajdoddan belgilarning tarqalib yangi turlar hosil qilishi nima deyiladi?",
+        "options": ["Konvergensiya", "Divergensiya", "Parallelizm", "Modifikatsiya"],
+        "correctAnswer": 1,
+        "explanation": "Divergensiya turlarning bir manbadan tarmoqlanib xilma-xillashishidir."
+      }
+    ]
+  },
+  {
+    "id": "biology-11-2",
+    "subject": "biologiya",
+    "grade": 11,
+    "title": "Populyatsiya genetikasi va Xardi-Vaynberg qonuni",
+    "introduction": "Evolyutsiya alohida individlarda emas, balki populyatsiyada kechadi. Populyatsiya genetikasi populyatsiya genofondidagi allel chastotalarining o'zgarishini matematik o'rganadi.",
+    "objectives": [
+      "Populyatsiya va genofond tushunchalarini bilish",
+      "Xardi-Vaynberg muvozanat tenglamasini (p + q = 1; p² + 2pq + q² = 1) qo'llash",
+      "Allel chastotasini o'zgartiruvchi omillarni (genlar dreyfi, migratsiya) tushunish"
+    ],
+    "keyTerms": [
+      { "term": "Genofond", "definition": "Populyatsiyadagi barcha individlarning genlari yig'indisi." },
+      { "term": "Genlar dreyfi", "definition": "Kichik populyatsiyalarda allel chastotasining tasodifiy o'zgarishi." },
+      { "term": "Xardi-Vaynberg qonuni", "definition": "Ideal populyatsiyada allel va genotip chastotalarining doimiy saqlanishi." }
+    ],
+    "wikipediaQuery": { "uz": "Populyatsiya genetikasi", "en": "Hardy–Weinberg principle" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Populyatsiya — evolyutsiyaning boshlang'ich birligi",
+          "content": "Populyatsiya — muayyan hududda uzoq vaqt birga yashab, o'zaro erkin chatisha oladigan bir tur individlari guruhidir. Barcha individlarning allellari yig'indisi populyatsiyaning umumiy genofondini tashkil etadi.",
+          "keyPoints": [
+            "Populyatsiya o'z-o'zini qayta tiklay oladi",
+            "Genofondning boyligi populyatsiya chidamliligini oshiradi"
+          ]
+        },
+        {
+          "heading": "Xardi-Vaynberg muvozanat tenglamasi",
+          "content": "Agar dominant allel chastotasi p, retsessiv allel chastotasi q bo'lsa, p + q = 1 bo'ladi. Ideal (katta, erkin chatishuvchi, mutatsiya va tanlanishsiz) populyatsiyada genotiplar nisbati p² (AA) + 2pq (Aa) + q² (aa) = 1 tenglamasiga bo'ysunadi.",
+          "keyPoints": [
+            "q² — retsessiv gomozigot individlar ulushini ko'rsatadi",
+            "2pq — geterozigota tashuvchilar ulushidir"
+          ]
+        },
+        {
+          "heading": "Muvozanatni buzuvchi omillar",
+          "content": "Tabiatda mutatsiyalar, tabiiy tanlanish, individlar migratsiyasi (genlar oqimi) va kichik populyatsiyalarda tasodifiy genlar dreyfi allel chastotalarini o'zgartirib, mikroevolyutsiyaga olib keladi.",
+          "keyPoints": [
+            "Genlar dreyfi «shisha bo'g'zi» effektida yaqqol ko'rinadi",
+            "Izolyatsiya populyatsiyalar o'rtasidagi gen almashinuvini to'xtatadi"
+          ]
+        }
+      ],
+      "summary": "Xardi-Vaynberg qonuni ideal populyatsiya genofondi barqarorligini ko'rsatadi; uning buzilishi esa evolyutsiya ketayotganidan dalolat beradi."
+    },
+    "model3D": {
+      "type": "population-genetics",
+      "title": "Populyatsiya genofondi va Xardi-Vaynberg 3D modeli",
+      "description": "AA (p²), Aa (2pq) va aa (q²) genotiplarining populyatsiyadagi fazoviy taqsimoti va genlar oqimi.",
+      "components": [
+        { "id": "p2", "name": "Dominant gomozigota (p²)", "color": "#2563EB", "description": "Ikkita dominant allelga ega individlar ulushi." },
+        { "id": "2pq", "name": "Geterozigota (2pq)", "color": "#8B5CF6", "description": "Retsessiv allelni yashirin saqlovchi tashuvchilar." },
+        { "id": "q2", "name": "Retsessiv gomozigota (q²)", "color": "#10B981", "description": "Retsessiv belgi namoyon bo'lgan individlar ulushi." },
+        { "id": "drift", "name": "Genlar dreyfi / Migratsiya", "color": "#F97316", "description": "Allel chastotalarini o'zgartiruvchi tashqi oqim." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Evolyutsiyaning eng kichik (boshlang'ich) birligi nima?",
+        "options": ["Individ", "Populyatsiya", "Tur", "Biosfera"],
+        "correctAnswer": 1,
+        "explanation": "Alohida individ evolyutsiya qilmaydi; genofond o'zgarishi populyatsiya darajasida boradi."
+      },
+      {
+        "question": "Xardi-Vaynberg formulasida geterozigota (Aa) individlar ulushini qaysi had ifodalaydi?",
+        "options": ["p²", "q²", "2pq", "p + q"],
+        "correctAnswer": 2,
+        "explanation": "p² + 2pq + q² = 1 formulasida 2pq geterozigota chastotasidir."
+      },
+      {
+        "question": "Agar populyatsiyada retsessiv allel chastotasi q = 0,2 bo'lsa, dominant allel p nechaga teng?",
+        "options": ["0,2", "0,4", "0,8", "0,64"],
+        "correctAnswer": 2,
+        "explanation": "p + q = 1 bo'lgani uchun p = 1 - 0,2 = 0,8 ga teng."
+      },
+      {
+        "question": "Kichik populyatsiyalarda allel chastotasining tasodifiy o'zgarishi nima deyiladi?",
+        "options": ["Modifikatsiya", "Genlar dreyfi", "Gibridizatsiya", "Metabolizm"],
+        "correctAnswer": 1,
+        "explanation": "Genlar dreyfi tasodifiy hodisalar (ofat, kichik son) tufayli allellarning yo'qolishi yoki ko'payishidir."
+      },
+      {
+        "question": "Qaysi shart Xardi-Vaynberg muvozanati uchun zarur EMAS?",
+        "options": ["Populyatsiya juda katta bo'lishi", "Erkin chatishish", "Kuchli tabiiy tanlanish bo'lishi", "Mutatsiya bo'lmasligi"],
+        "correctAnswer": 2,
+        "explanation": "Muvozanat saqlanishi uchun tabiiy tanlanish bo'lmasligi kerak."
+      }
+    ]
+  },
+  {
+    "id": "biology-11-3",
+    "subject": "biologiya",
+    "grade": 11,
+    "title": "Ekotizimlar energetikasi va ekologik piramida",
+    "introduction": "Ekotizimda energiya bir trofik darajadan keyingi darajaga 10% qoidasi bo'yicha o'tadi. Bu qonuniyat ekologik piramida shaklida ifodalanadi.",
+    "objectives": [
+      "Trofik darajalar va 10% energiya qoidasini (Lindeman qoidasi) bilish",
+      "Son, biomassa va energiya piramidalarini tahlil qilish",
+      "Ekologik suksessiya jarayonini tushuntirish"
+    ],
+    "keyTerms": [
+      { "term": "Trofik daraja", "definition": "Oziq zanjirida bir xil oziqlanish usuliga ega organizmlar pog'onasi." },
+      { "term": "10% qoidasi", "definition": "Keyingi trofik darajaga oldingi daraja energiyasining o'rtacha 10% i o'tishi." },
+      { "term": "Suksessiya", "definition": "Vaqt o'tishi bilan bir ekotizimning boshqasi bilan qonuniy almashinishi." }
+    ],
+    "wikipediaQuery": { "uz": "Ekologik piramida", "en": "Ecological pyramid" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Energiya oqimi va 10% qoidasi",
+          "content": "Produtsentlar to'plagan quyosh energiyasining taxminan 90% i o'simlikning o'z hayotiy jarayonlariga va issiqlik sifatida tarqalishga sarflanadi. O'txo'rlarga faqat ~10% energiya o'tadi. Shu bois oziq zanjiri odatda 4–5 bo'g'indan oshmaydi.",
+          "keyPoints": [
+            "Energiya piramidasi doimo pastdan yuqoriga torayib boradi",
+            "Energiya ekotizimda aylanmaydi, bir yo'nalishda oqadi"
+          ]
+        },
+        {
+          "heading": "Biomassa va son piramidalari",
+          "content": "Quruqlik ekotizimlarida produtsentlar biomassasi konsumentlardan ancha katta. Okeanlarda esa tez ko'payuvchi fitoplankton biomassasi bir lahzada zooplanktonnikidan kichik bo'lishi (teskari biomassa piramidasi) mumkin, lekin energiya piramidasi baribir to'g'ri bo'ladi.",
+          "keyPoints": [
+            "Biomassa — ma'lum maydondagi tirik moddaning umumiy massasi",
+            "Yirtqichlar soni doimo o'txo'rlar sonidan kam bo'ladi"
+          ]
+        },
+        {
+          "heading": "Ekologik suksessiya",
+          "content": "Quruq qoya yoki yong'indan keyingi bo'sh yerlarda avval lishayniklar, keyin o'tlar, butalar va nihoyat barqaror o'rmon (klimaks) jamoasi shakllanadi.",
+          "keyPoints": [
+            "Birlamchi suksessiya hayot bo'lmagan joyda boshlanadi",
+            "Ikkilamchi suksessiya buzilgan ekotizimning qayta tiklanishidir"
+          ]
+        }
+      ],
+      "summary": "10% energiya qoidasi ekotizimdagi trofik darajalar sonini cheklaydi va ekologik piramida qonuniyatini belgilaydi."
+    },
+    "model3D": {
+      "type": "ecosystems-energy",
+      "title": "Ekologik energiya piramidasi 3D modeli",
+      "description": "Produtsentlar (100%), birlamchi konsumentlar (10%), ikkilamchi (1%) va uchinchi darajali (0.1%) pog'onalarning 3D piramidasi.",
+      "components": [
+        { "id": "tier-1", "name": "1-pog'ona: Produtsentlar (100%)", "color": "#16A34A", "description": "Quyosh energiyasini to'plovchi eng keng asos." },
+        { "id": "tier-2", "name": "2-pog'ona: O'txo'rlar (10%)", "color": "#84CC16", "description": "Produtsentlar energiyasining 10 foizini o'zlashtiradi." },
+        { "id": "tier-3", "name": "3-pog'ona: 1-yirtqichlar (1%)", "color": "#F59E0B", "description": "O'txo'rlar hisobiga yashovchi konsumentlar." },
+        { "id": "tier-4", "name": "4-pog'ona: Oliy yirtqichlar (0,1%)", "color": "#EF4444", "description": "Eng kam sonli va eng yuqori trofik pog'ona." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Bir trofik darajadan keyingisiga energiyaning o'rtacha necha foizi o'tadi?",
+        "options": ["90%", "50%", "10%", "1%"],
+        "correctAnswer": 2,
+        "explanation": "Lindemanning 10% qoidasiga ko'ra energiyaning qariyb 90% i issiqlik va nafas olishga sarflanadi."
+      },
+      {
+        "question": "1000 kg o'simlik biomassasidan o'txo'r hayvonlar qancha biomassa hosil qila oladi?",
+        "options": ["500 kg", "100 kg", "10 kg", "900 kg"],
+        "correctAnswer": 1,
+        "explanation": "1000 kg ning 10 foizi = 100 kg ga teng."
+      },
+      {
+        "question": "Qaysi ekologik piramida hech qachon teskari (to'ntarilgan) bo'lmaydi?",
+        "options": ["Son piramidasi", "Biomassa piramidasi", "Energiya piramidasi", "O'lcham piramidasi"],
+        "correctAnswer": 2,
+        "explanation": "Termodinamika qonunlariga ko'ra energiya har pog'onada kamayib boradi."
+      },
+      {
+        "question": "Bir ekotizimning vaqt o'tishi bilan boshqasiga qonuniy almashinishi nima deyiladi?",
+        "options": ["Evolyutsiya", "Suksessiya", "Divergensiya", "Transpiratsiya"],
+        "correctAnswer": 1,
+        "explanation": "Suksessiya ekotizimning barqaror klimaks holatigacha rivojlanish jarayonidir."
+      },
+      {
+        "question": "Oziq zanjiri nima uchun odatda 4–5 bo'g'indan uzun bo'lmaydi?",
+        "options": ["Hayvonlar yo'qligi uchun", "Yuqori pog'onalarda energiya keskin kamayib ketishi sababli", "Quyosh botishi uchun", "Suv yetishmasligi uchun"],
+        "correctAnswer": 1,
+        "explanation": "Har pog'onada 10 baravar kamayish oziq zanjirini tabiiy ravishda cheklaydi."
+      }
+    ]
+  },
+  {
+    "id": "biology-11-4",
+    "subject": "biologiya",
+    "grade": 11,
+    "title": "Biosfera va moddalarning aylanishi",
+    "introduction": "Biosfera — Yer sharining barcha tirik organizmlar tarqalgan va ularning faoliyati bilan o'zgartirilgan qobig'idir. Vladimir Vernadskiy biosferani sayyoramizdagi eng qudratli geologik kuch deb ta'riflagan.",
+    "objectives": [
+      "Biosfera chegaralarini (atmosfera, gidrosfera, litosfera) bilish",
+      "Uglerod va azotning biosferadagi aylanishini tushunish",
+      "Inson faoliyatining biosferaga ta'siri va noosfera g'oyasini baholash"
+    ],
+    "keyTerms": [
+      { "term": "Biosfera", "definition": "Yerning tirik organizmlar yashaydigan qobig'i." },
+      { "term": "Ozon ekrani", "definition": "Atmosferada zararli ultrabinafsha nurlarni tutib qoluvchi O₃ qatlami." },
+      { "term": "Noosfera", "definition": "Inson aql-zakovati va ilmiy faoliyati boshqaruvchi biosfera bosqichi." }
+    ],
+    "wikipediaQuery": { "uz": "Biosfera", "en": "Biosphere" },
+    "lesson": {
+      "sections": [
+        {
+          "heading": "Biosferaning chegaralari va tarkibi",
+          "content": "Biosfera atmosferaning quyi qismi (ozon qatlamigacha — 20–25 km), butun gidrosfera (okeanlar 11 km chuqurlikkacha) va litosferaning ustki qatlamini (3–4 km gacha) qamrab oladi. Tirik modda, biogen modda (ko'mir, ohaktosh) va kosik moddalar biosferani tashkil etadi.",
+          "keyPoints": [
+            "Eng zich hayot qatlami quruqlik yuzasi va okeanning ustki qismidadir",
+            "Ozon qatlami quruqlikda hayot rivojlanishini ta'minlagan"
+          ]
+        },
+        {
+          "heading": "Uglerod va azotning biogen aylanishi",
+          "content": "O'simliklar atmosferadan CO₂ ni yutib organik modda yaratadi, nafas olish va yonish natijasida u yana havoga qaytadi. Azot esa tugunak bakteriyalari yordamida o'simliklar o'zlashtiradigan nitratlarga aylanib, oqsillar tarkibiga kiradi.",
+          "keyPoints": [
+            "Tugunak bakteriyalar dukkakli o'simliklar ildizida yashaydi",
+            "Qazib olinadigan yoqilg'ini yoqish uglerod balansini buzmoqda"
+          ]
+        },
+        {
+          "heading": "Global ekologik muammolar va noosfera",
+          "content": "Issiqxona effekti, o'rmonlarning kesilishi, Orol dengizi qurishi kabi muammolar biosfera barqarorligiga tahdid soladi. Barqaror rivojlanish va «yashil» texnologiyalar noosfera — aql-idrok boshqaradigan uyg'un dunyoni qurishga xizmat qiladi.",
+          "keyPoints": [
+            "Qayta tiklanuvchi energiya CO₂ chiqindilarini kamaytiradi",
+            "Biologik xilma-xillikni saqlash biosfera barqarorligining kalitidir"
+          ]
+        }
+      ],
+      "summary": "Biosfera atmosfera, gidrosfera va litosferani bog'lab, uglerod, azot va suvning uzluksiz biogen aylanishi orqali Yerdagi hayotni saqlab turadi."
+    },
+    "model3D": {
+      "type": "biosphere",
+      "title": "Biosfera qobiqlari va moddalar aylanishi 3D modeli",
+      "description": "Yer shari yadrosi, litosfera, gidrosfera, atmosfera (ozon qatlami) hamda uglerod/azot aylanishi halqalari.",
+      "components": [
+        { "id": "lithosphere", "name": "Litosfera (Quruqlik)", "color": "#16A34A", "description": "Tuproq va ustki tog' jinslari qatlami." },
+        { "id": "hydrosphere", "name": "Gidrosfera (Okeanlar)", "color": "#2563EB", "description": "Suv muhiti va okean ekotizimlari." },
+        { "id": "atmosphere", "name": "Atmosfera va ozon qatlami", "color": "#38BDF8", "description": "Gaz qobig'i va UV nuridan himoya ekrani." },
+        { "id": "cycles", "name": "Uglerod va azot aylanishi", "color": "#FACC15", "description": "Qobiqlar o'rtasidagi uzluksiz modda oqimi." }
+      ]
+    },
+    "quiz": [
+      {
+        "question": "Biosfera haqidagi yaxlit ta'limotni qaysi olim yaratgan?",
+        "options": ["Ch. Darvin", "V.I. Vernadskiy", "G. Mendel", "L. Paster"],
+        "correctAnswer": 1,
+        "explanation": "Akademik V.I. Vernadskiy biosferaning zamonaviy ta'limotini ishlab chiqqan."
+      },
+      {
+        "question": "Atmosferada tirik organizmlarni zararli ultrabinafsha nurlardan nima himoya qiladi?",
+        "options": ["Karbonat angidrid", "Ozon ekrani (O₃)", "Azot gazi", "Bulutlar"],
+        "correctAnswer": 1,
+        "explanation": "Stratosferadagi ozon qatlami quyoshning qattiq ultrabinafsha nurlarini yutadi."
+      },
+      {
+        "question": "Atmosferadagi erkin azotni o'simliklar o'zlashtira oladigan shaklga qaysi organizmlar o'tkazadi?",
+        "options": ["Viruslar", "Azot to'plovchi (tugunak) bakteriyalar", "Qushlar", "Lishayniklar"],
+        "correctAnswer": 1,
+        "explanation": "Tugunak bakteriyalari molekulyar azotni (N₂) ammiak va nitratlarga aylantiradi."
+      },
+      {
+        "question": "Biosferaning inson aql-zakovati va fan bilan uyg'un boshqariladigan oliy bosqichi qanday ataladi?",
+        "options": ["Litosfera", "Noosfera", "Troposfera", "Ekotizim"],
+        "correctAnswer": 1,
+        "explanation": "Noosfera — «aql qobig'i» degan ma'noni anglatadi."
+      },
+      {
+        "question": "Atmosferada CO₂ miqdorining keskin ortishi qaysi global hodisaga olib keladi?",
+        "options": ["Muzlik davriga", "Issiqxona effekti va global isishga", "Okeanlar muzlashiga", "Gravitatsiya ortishiga"],
+        "correctAnswer": 1,
+        "explanation": "CO₂ issiqlik nurlarini ushlab qolib, sayyora o'rtacha haroratini oshiradi."
+      }
+    ]
+  }
+]
